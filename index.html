@@ -1,0 +1,2076 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>심리학개론 2 · 기말 학습 노트</title><style>
+:root{color-scheme:light;--bg:#f5f7fa;--paper:#fff;--ink:#18263a;--muted:#5e6f83;--line:#dce3eb;--accent:#23669d;--panel:#edf3f8;--strong:#ac571f;--good:#166d54}html[data-theme=dark]{color-scheme:dark;--bg:#111923;--paper:#192532;--ink:#e7edf5;--muted:#adbdcd;--line:#344456;--accent:#92c6f5;--panel:#233748;--strong:#f3be83;--good:#82d5ae}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 -apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:8px;padding:7px 13px;background:var(--paper);color:var(--ink)}button:hover{border-color:var(--accent)}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}header.top{background:var(--paper);border-bottom:1px solid var(--line);padding:12px 22px;display:flex;gap:12px;align-items:center;position:sticky;top:0;z-index:10;flex-wrap:wrap}.brand{font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--accent);margin-right:auto}.top input[type=search]{width:min(250px,100%);padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}.top select{background:var(--paper);color:var(--ink);padding:8px;border:1px solid var(--line);border-radius:8px}.layout{display:grid;grid-template-columns:235px minmax(0,1fr);max-width:1330px;margin:auto;gap:34px;padding:24px}.sidebar{position:sticky;top:90px;align-self:start;max-height:calc(100vh - 105px);overflow:auto;padding:6px 8px 16px 0}.sidebar a{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 8px;padding:10px 12px;border-radius:8px;color:var(--ink);margin-bottom:2px}.sidebar a:hover{background:var(--panel);text-decoration:none}.sidebar small{grid-row:2;color:var(--muted);font-size:11px}.sidebar .nav-count{grid-column:2;grid-row:1 / span 2;font-size:12px;color:var(--muted)}.progress{background:var(--line);height:8px;border-radius:12px;overflow:hidden;margin:8px 0}.progress div{height:100%;background:#23866c;width:0%;transition:width .25s}.progress-info{font-size:13px;color:var(--muted)}.hero{padding:28px 0 20px;border-bottom:1px solid var(--line);margin-bottom:30px}.kicker{font-size:12px;letter-spacing:.14em;font-weight:800;color:var(--accent)}h1{font-size:clamp(30px,4vw,48px);line-height:1.22;letter-spacing:-.05em;margin:12px 0}h2{font-size:29px;letter-spacing:-.04em;margin:0}h3{font-size:20px;margin:27px 0 12px;color:var(--muted)}h4{font-size:19px;margin:0;line-height:1.4;letter-spacing:-.025em}.hero p{color:var(--muted);margin:10px 0}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:13px}.stars{font-size:14px;color:var(--strong);white-space:nowrap}.weekhead{padding:20px 0 13px;border-bottom:2px solid var(--accent)}.weekhead>span{color:var(--accent);font-weight:800;font-size:12px;letter-spacing:.15em}.week{margin-bottom:45px}.concept{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin:13px 0;scroll-margin-top:85px}.concepthead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}.concepthead>div{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.num{color:var(--muted);font-weight:700;font-size:12px}.check{font-size:13px;color:var(--muted);white-space:nowrap;cursor:pointer}input[type=checkbox]{accent-color:#23866c;width:16px;height:16px;vertical-align:middle;cursor:pointer}.concept.done{border-left:4px solid #23866c;padding-left:21px}.content p{margin:12px 0}.content strong{font-weight:800;color:var(--ink)}table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14px;line-height:1.65;overflow-wrap:anywhere}th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}th{background:var(--panel);font-weight:750}tbody tr:nth-child(even){background:color-mix(in srgb,var(--panel) 36%,var(--paper))}.note{border:1px dashed var(--line);border-radius:10px;padding:8px 14px;color:var(--muted);font-size:14px;margin:10px 0}.viz{margin:16px 0;background:var(--bg);border:1px solid var(--line);padding:16px;border-radius:10px}.viz svg{display:block;width:100%;max-width:610px;height:auto;margin:auto;font:13px/1.2 inherit;color:var(--ink)}svg text{fill:currentColor;font-family:Arial,"Malgun Gothic",sans-serif;font-size:13px}svg text[fill]{fill:attr(fill type(<color>),currentColor)}.axis{fill:none;stroke:currentColor;opacity:.45;stroke-width:1.4}.dash{stroke:currentColor;opacity:.4;stroke-dasharray:5 5;fill:none}.caption{font-size:12px;color:var(--muted);margin-top:7px}.chain{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}.chain>span:not(.arr),.node{padding:10px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);font-size:14px}.arr{color:var(--accent);font-weight:bold}.mini-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.mini-grid>div{padding:13px;background:var(--paper);border:1px solid var(--line);border-radius:8px}.mini-grid p{margin:4px 0}.center{text-align:center}.node{margin:10px auto 0;max-width:350px}.bars{display:grid;gap:9px}.bar-row{display:grid;grid-template-columns:minmax(100px,155px) 1fr auto;gap:10px;align-items:center;font-size:13px}.bar-bg{height:22px;background:var(--line);border-radius:4px;overflow:hidden}.bar-bg>div{height:100%;border-radius:4px}.stack{display:flex;color:white;text-align:center;overflow:hidden;border-radius:8px;font-size:14px;font-weight:bold}.stack span{padding:13px 3px}.pyramid{display:flex;flex-direction:column;gap:3px;align-items:center;max-width:480px;margin:auto}.pyramid>div{border-radius:4px;text-align:center;padding:10px 0;font-weight:bold}.sliderline{display:grid;grid-template-columns:140px 1fr;gap:12px;align-items:center;margin:9px 0}.sliderline output{font-weight:bold;color:var(--accent)}input[type=range]{width:100%;accent-color:#3074bd}.options{display:grid;gap:8px;margin-top:10px}.choice{text-align:left}.choice.selected,button.active{border:2px solid var(--accent);background:var(--panel)}.feedback{font-size:14px;font-weight:650;color:var(--accent);min-height:24px;margin:10px 0 0!important}.matrix td button{width:100%;font-weight:bold}.cycle{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;text-align:center}.cycle>div{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:12px}.cycle>span{color:var(--accent);font-weight:bold}.cycle>span:nth-child(4){grid-column:3}.cycle>div:nth-child(5){grid-column:1}.review{padding:24px;background:var(--paper);border:1px solid var(--line);border-radius:14px}.review label{display:flex;gap:9px;align-items:baseline;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}.review label:has(input:checked) a{text-decoration:line-through;color:var(--muted)}.foot{font-size:13px;color:var(--muted);margin:24px 0}#results{font-size:13px;color:var(--muted);margin:0 0 10px}#empty{padding:40px 0;text-align:center;color:var(--muted)}[hidden]{display:none!important}@media(max-width:760px){.layout{display:block;padding:16px}.sidebar{position:static;max-height:none;overflow:visible;display:flex;flex-wrap:wrap;gap:6px;padding:0}.sidebar .progress-wrap{width:100%}.sidebar a{display:inline-flex;background:var(--paper);border:1px solid var(--line);padding:5px 9px;font-size:13px}.sidebar small,.nav-count{display:none}.top{padding:9px!important}.brand{width:100%}.concept{padding:16px 13px}.concept.done{padding-left:10px}.concepthead{gap:6px}.concepthead>div{gap:6px}h4{font-size:17px}th,td{padding:6px;font-size:13px}.viz{padding:10px}.chain{font-size:12px}.hero{padding-top:8px}.mini-grid{grid-template-columns:1fr}.sliderline{grid-template-columns:1fr}.bar-row{grid-template-columns:100px 1fr auto}}@media print{body{background:white;color:black;font-size:11pt}.top,.sidebar,.check,.review,.foot button{display:none!important}.layout{display:block;padding:0;max-width:none}.concept{break-inside:avoid;border:1px solid #ccc;padding:10px}.weekhead{break-after:avoid}.viz{break-inside:avoid}.hero{padding:0}.week{margin-bottom:12px}.concept[hidden],.week[hidden],.lesson[hidden]{display:block!important}a{color:black}.note{color:#333}}
+</style></head><body><header class="top"><div class="brand">PSYCHOLOGY II / FINAL REVIEW</div><input id="search" type="search" placeholder="개념·실험·영어 용어 검색" aria-label="개념 검색"><select id="filter" aria-label="중요도 필터"><option value="all">전체 개념</option><option value="top">★★★ 교수님 강조</option><option value="important">★★ 이상</option><option value="todo">미학습만</option></select><button id="theme" aria-label="화면 테마 전환">◐ 테마</button><button id="print">인쇄</button></header><div class="layout"><aside class="sidebar"><div class="progress-wrap"><b>학습 진도</b><div class="progress"><div id="progress-fill"></div></div><div id="progress-info" class="progress-info"></div></div><nav><a href="#w7"><span>7주차</span><small>제10장 발달</small><span class="nav-count" data-nav="7"></span></a><a href="#w8"><span>8주차</span><small>제10장 발달</small><span class="nav-count" data-nav="8"></span></a><a href="#w9"><span>9주차</span><small>제10장 발달 / 제11장 성격</small><span class="nav-count" data-nav="9"></span></a><a href="#w10"><span>10주차</span><small>제11장 성격</small><span class="nav-count" data-nav="10"></span></a><a href="#w11"><span>11주차</span><small>제12장 사회심리학</small><span class="nav-count" data-nav="11"></span></a><a href="#w12"><span>12주차</span><small>제12장 사회심리학</small><span class="nav-count" data-nav="12"></span></a><a href="#w13"><span>13주차</span><small>제14장 정신장애</small><span class="nav-count" data-nav="13"></span></a><a href="#w14"><span>14주차</span><small>제14장 정신장애</small><span class="nav-count" data-nav="14"></span></a><a href="#review">★★★ 최우선 체크</a><a href="#sources">자료 범위</a></nav></aside><main><div class="hero"><div class="kicker">7–14주차 · 제10장 / 제11장 / 제12장 / 제14장</div><h1>심리학개론 2<br>기말고사 통합 학습 노트</h1><p>기존 7~11주차 개념 정리를 바탕으로 10주차 1차시와 12~14주차를 보강했다. 제9장 제외. 강의 개념과 대표 실험, 비교표, 시각적 학습 자료를 한 파일에서 확인할 수 있다.</p><div class="legend"><span><b class="stars">★★★</b> 교수님 반복·직접 강조 중심</span><span><b class="stars">★★</b> 중요 개념·비교·실험</span><span>별 없음: 일반 학습</span></div><p>중요도는 출제 확정이 아닌 강의 강조와 개념 중요도에 따른 학습용 판단이다. 체크는 브라우저에 저장된다(브라우저 설정에 따라 파일 간 저장이 제한될 수 있음).</p></div><p id="results"></p><p id="empty" hidden>검색 또는 필터에 해당하는 개념이 없습니다.</p><section class="week" id="w7" data-week="7"><header class="weekhead"><span>WEEK 07</span><h2>7주차 — 제10장 발달</h2></header><h3 class="lesson" id="w7l1">1차시 후반부 · 49:10~</h3><article class="concept" id="c1" data-stars="3" data-week="7"><header class="concepthead"><div><span class="num">01</span><h4>발달심리학의 정의</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c1" aria-label="발달심리학의 정의 학습 완료"> 완료</label></header><div class="content"><p><strong>발달심리학(developmental psychology)</strong> : 인간의 일생 동안 나타나는 연속성과 변화를 연구하는 심리학 분야. 교수님은 발달을 반드시 능력의 향상으로 이해해서는 안 된다고 반복해서 강조했다.</p>
+<table>
+<thead>
+<tr>
+  <th>잘못된 이해</th>
+  <th>올바른 이해</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>발달은 능력의 향상이다.</td>
+  <td>발달은 능력의 변화이다.</td>
+</tr>
+<tr>
+  <td>발달은 아동기에 이루어진다.</td>
+  <td>발달은 태내기부터 죽음까지 이루어진다.</td>
+</tr>
+<tr>
+  <td>나이가 들수록 능력이 향상된다.</td>
+  <td>향상과 쇠퇴가 모두 나타난다.</td>
+</tr>
+</tbody>
+</table>
+<p>신체적 능력, 인지적 능력, 사회적·정서적 능력은 일생 동안 변화하며 서로 영향을 주고받는다. <strong>시험 핵심: 발달 = 향상(X), 변화(O)</strong></p>
+</div></article><article class="concept" id="c2" data-stars="2" data-week="7"><header class="concepthead"><div><span class="num">02</span><h4>태내 발달의 세 단계</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c2" aria-label="태내 발달의 세 단계 학습 완료"> 완료</label></header><div class="content"><div class="viz"><div class="chain"><span>접합기·수정~2주</span><span class="arr">→</span><span>배아기·2~8주</span><span class="arr">→</span><span>태아기·9주~출생</span></div></div><table>
+<thead>
+<tr>
+  <th>단계</th>
+  <th>기간</th>
+  <th>주요 특징</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>접합기</td>
+  <td>수정~2주</td>
+  <td>세포분열, 자궁벽 착상</td>
+</tr>
+<tr>
+  <td>배아기</td>
+  <td>2~8주</td>
+  <td>심장, 팔다리 등 주요 기관 형성</td>
+</tr>
+<tr>
+  <td>태아기</td>
+  <td>9주~출생</td>
+  <td>골격과 근육 발달, 태동, 신경계 발달</td>
+</tr>
+</tbody>
+</table>
+<p><strong>접합체(zygote)</strong> : 정자와 난자가 결합하여 만들어진 수정란. <strong>배아(embryo)</strong> : 자궁벽에 착상한 이후 배아기에 해당하는 개체. <strong>태아(fetus)</strong> : 배아기를 지나 출생하기 전까지 발달하는 개체. <strong>수초화(myelination)</strong> : 뉴런의 축색을 둘러싸는 지방성 덮개인 수초가 형성되는 과정.</p>
+</div></article><h3 class="lesson" id="w7l2">2차시</h3><article class="concept" id="c3" data-stars="0" data-week="7"><header class="concepthead"><div><span class="num">03</span><h4>인간의 뇌와 태내 환경</h4></div><label class="check"><input type="checkbox" data-check="c3" aria-label="인간의 뇌와 태내 환경 학습 완료"> 완료</label></header><div class="content"><p>인간은 다른 영장류에 비해 상대적으로 덜 발달한 뇌를 가지고 태어난다. 출생 무렵 뇌 크기(성체 대비, 이전 정리 기준): 침팬지 약 65%, 인간 약 25%. 산도를 통과해야 한다는 신체적 제약과 출생 이후 환경에 적응하면서 뇌가 발달한다는 특징으로 설명했다.</p>
+<p><strong>태반</strong> : 태아에게 영양을 공급하는 기관. 산모와 태아의 혈액이 직접 섞이지는 않지만 여러 물질이 태반을 통과할 수 있다. <strong>테라토겐(teratogen)</strong> : 태아의 정상적인 발달을 저해하는 물질. 알코올, 담배의 유해 물질, 일부 약물 등이 예이다. 산모의 스트레스와 영양 부족도 태내 발달에 영향을 줄 수 있다. <strong>태아알코올증후군</strong> : 태내 알코올 노출로 인해 신체적·인지적 발달에 문제가 나타나는 증후군.</p>
+</div></article><article class="concept" id="c4" data-stars="3" data-week="7"><header class="concepthead"><div><span class="num">04</span><h4>영아기의 지각 발달 — 습관화</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c4" aria-label="영아기의 지각 발달 — 습관화 학습 완료"> 완료</label></header><div class="content"><p>영아기는 출생부터 약 18~24개월까지의 시기이다. 신생아는 시각 능력이 제한적이지만 얼굴 자극을 선호하며 약 20~30cm 거리에 있는 대상을 비교적 잘 볼 수 있다.</p>
+<p><strong>습관화(habituation)</strong> : 동일한 자극이 반복적으로 제시될수록 그 자극에 대한 반응이 감소하는 현상. 영아는 자신의 경험을 언어로 설명할 수 없으므로 응시 시간과 반응 강도의 변화를 통해 지각 능력과 인지 능력을 연구할 수 있다. 이 방법은 이후 대상 영속성 실험에서도 사용된다.</p>
+<div class="viz"><svg role="img" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg"><path d="M55 15 V175 H520" class="axis"/><text x="288" y="208" text-anchor="middle">자극 제시</text><text x="17" y="95" transform="rotate(-90 17 95)" text-anchor="middle">반응 강도</text><path d="M60 35 Q125 135 235 153 T345 155" fill="none" stroke="#3074bd" stroke-width="3.5" stroke-linecap="round"/><text x="165" y="112" fill="#3074bd">습관화</text><path d="M345 155 L410 35 Q450 81 505 110" fill="none" stroke="#be6332" stroke-width="3.5" stroke-linecap="round"/><text x="325" y="25" fill="#be6332">새 자극 → 반응 회복</text><path d="M365 15 V175" class="dash"/></svg><div class="caption">개념도 · 실제 측정값 아님</div></div></div></article><article class="concept" id="c5" data-stars="2" data-week="7"><header class="concepthead"><div><span class="num">05</span><h4>영아기의 운동 발달</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c5" aria-label="영아기의 운동 발달 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>반사</th>
+  <th>의미</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>빨기 반사</td>
+  <td>입에 닿는 대상을 빠는 반응</td>
+</tr>
+<tr>
+  <td>근원 반사</td>
+  <td>볼에 자극이 닿으면 그 방향으로 입을 돌리는 반응</td>
+</tr>
+<tr>
+  <td>잡기 반사</td>
+  <td>손바닥에 닿는 대상을 움켜쥐는 반응</td>
+</tr>
+</tbody>
+</table>
+<p>태어나서 학습하는 행동이 아니라 선천적으로 갖추어진 반응이다.</p>
+<table>
+<thead>
+<tr>
+  <th>운동 발달 법칙</th>
+  <th>발달 방향</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>두미 법칙</td>
+  <td>머리 → 몸통 → 다리</td>
+</tr>
+<tr>
+  <td>중심말단 법칙</td>
+  <td>몸통 → 팔·다리 → 손·발 → 손가락 등</td>
+</tr>
+</tbody>
+</table>
+<p>두 법칙은 모든 영아에게 동일하게 적용되는 절대적인 순서가 아니라 평균적인 발달 경향이다.</p>
+</div></article><article class="concept" id="c6" data-stars="3" data-week="7"><header class="concepthead"><div><span class="num">06</span><h4>피아제의 인지 발달 이론</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c6" aria-label="피아제의 인지 발달 이론 학습 완료"> 완료</label></header><div class="content"><p>피아제(Piaget)는 아동의 인지 발달을 최초로 체계적으로 연구하고 인지 능력이 네 가지 단계를 거쳐 발달한다고 보았다. 여기서 <strong>조작(operation)</strong> 이란 논리적 사고 능력을 의미한다.</p>
+<table>
+<thead>
+<tr>
+  <th>단계</th>
+  <th>연령(강의 기준)</th>
+  <th>핵심 특징</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>감각운동기</td>
+  <td>0~2세</td>
+  <td>감각과 신체 활동, 대상 영속성</td>
+</tr>
+<tr>
+  <td>전조작기</td>
+  <td>2~6세</td>
+  <td>자아중심적 사고, 후기 마음이론 획득</td>
+</tr>
+<tr>
+  <td>구체적 조작기</td>
+  <td>6~11세</td>
+  <td>구체적 대상에 대한 논리적 사고, 보존</td>
+</tr>
+<tr>
+  <td>형식적 조작기</td>
+  <td>11세 이후</td>
+  <td>추상적 개념에 대한 논리적 사고</td>
+</tr>
+</tbody>
+</table>
+<p>특히 <strong>구체적 조작기와 형식적 조작기의 차이</strong>는 논리적 사고의 대상이 구체적 사물에 한정되는지, 추상적인 개념까지 포함하는지에 있다.</p>
+</div></article><article class="concept" id="c7" data-stars="3" data-week="7"><header class="concepthead"><div><span class="num">07</span><h4>도식, 동화, 조절</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c7" aria-label="도식, 동화, 조절 학습 완료"> 완료</label></header><div class="content"><p>교수님이 도식의 의미를 다양한 일상생활 사례를 들어 반복해서 설명한 부분이다.</p>
+<table>
+<thead>
+<tr>
+  <th>개념</th>
+  <th>정의</th>
+  <th>예시</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>도식(schema)</td>
+  <td>세상을 이해하는 인지적 틀</td>
+  <td>물건을 당기면 가까이 온다는 이해</td>
+</tr>
+<tr>
+  <td>동화(assimilation)</td>
+  <td>기존 도식을 새로운 대상에 적용</td>
+  <td>인형을 당겨 본 아이가 딸랑이도 당김</td>
+</tr>
+<tr>
+  <td>조절(accommodation)</td>
+  <td>기존 도식을 수정하거나 새로운 도식을 형성</td>
+  <td>고양이 꼬리를 당겼다가 기존 도식을 수정함</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><div class="chain"><span>기존 도식</span><span class="arr">→</span><span>새로운 대상에 적용</span><span class="arr">→</span><span>일치: 동화 / 불일치: 조절</span></div></div><p>도식은 한 번 형성되면 고정되는 것이 아니라 새로운 경험을 통해 지속적으로 변화한다.</p>
+</div></article><article class="concept" id="c8" data-stars="3" data-week="7"><header class="concepthead"><div><span class="num">08</span><h4>대상 영속성</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c8" aria-label="대상 영속성 학습 완료"> 완료</label></header><div class="content"><p><strong>대상 영속성(object permanence)</strong> : 대상이 감각적으로 경험되지 않더라도 여전히 존재한다는 것을 이해하는 능력. 대표적인 예는 까꿍놀이다. 대상 영속성이 형성되지 않은 영아는 눈앞에서 사라진 대상이 존재하지 않는 것처럼 행동한다.</p>
+<p>먼저 가림판이 움직이는 모습에 영아를 습관화시킨 후 가능한 사건과 불가능한 사건을 제시한다. 4개월 영아는 가림판이 장애물을 통과하는 불가능한 사건을 더 오래 응시했다. 이는 눈에 보이지 않더라도 장애물이 존재한다는 사실을 영아가 어느 정도 이해하고 있음을 보여준다. <strong>실험의 의의:</strong> 대상 영속성이 피아제가 주장했던 것보다 이른 시기에 나타날 수 있다.</p>
+<div class="viz"><svg role="img" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" fill="none" stroke-width="2"><path d="M20 150 H250 M290 150 H520"/><path d="M112 150 L163 55" stroke="#3074bd" stroke-width="10" stroke-linecap="round"/><path d="M382 150 H498" stroke="#3074bd" stroke-width="10" stroke-linecap="round"/><rect x="156" y="112" width="42" height="38" fill="#d2a262"/><rect x="426" y="112" width="42" height="38" fill="#d2a262" opacity=".5"/><path d="M112 150 L55 55 M382 150 L325 55" stroke-dasharray="5 5" opacity=".5"/></g><g text-anchor="middle"><text x="135" y="25" font-weight="bold">가능한 사건</text><text x="405" y="25" font-weight="bold">불가능한 사건</text><text x="135" y="177">가림판이 장애물에서 멈춤</text><text x="405" y="177">장애물을 통과한 듯 보임</text><text x="135" y="202" fill="#3074bd">짧은 응시</text><text x="405" y="202" fill="#be6332">긴 응시</text></g></svg><div class="caption">가림판 실험의 개념도</div></div></div></article><article class="concept" id="c9" data-stars="3" data-week="7"><header class="concepthead"><div><span class="num">09</span><h4>보존의 법칙</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c9" aria-label="보존의 법칙 학습 완료"> 완료</label></header><div class="content"><p><strong>보존(conservation)</strong> : 대상의 외형이 변하더라도 양적인 속성은 변하지 않는다는 것을 이해하는 능력.</p>
+<div class="viz"><svg role="img" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" fill="none" stroke-width="2"><path d="M38 40 L46 150 H126 L134 40 M152 40 L160 150 H240 L248 40 M315 40 L323 150 H403 L411 40 M455 12 L460 150 H503 L508 12"/></g><g fill="#66a9d5" opacity=".75"><path d="M42 85 L47 148 H125 L130 85Z M156 85 L161 148 H239 L244 85Z M319 85 L324 148 H402 L407 85Z M458 31 L461 148 H502 L506 31Z"/></g><text x="278" y="100" font-size="26" text-anchor="middle">→</text><g text-anchor="middle"><text x="145" y="177">동일한 양</text><text x="410" y="177">모양만 바뀜</text><text x="270" y="205" font-weight="bold">두 컵의 물의 양은 여전히 같다.</text></g></svg><div class="caption">보존 과제 개념도</div></div><p>전조작기 아동은 물의 높이나 달걀이 늘어선 길이처럼 한 가지 차원에만 집중하기 때문에 양이 달라졌다고 판단한다. 구체적 조작기에 진입하면 여러 차원을 고려하면서 보존의 법칙을 이해하게 된다.</p>
+<p><strong>교수님 강조:</strong> 보존의 법칙을 이해한다는 것은 보존이라는 용어의 정의를 암기했다는 뜻이 아니다. 실제 세계에서 보존의 법칙을 이해한 것처럼 판단하고 행동할 수 있다는 의미이다.</p>
+</div></article><article class="concept" id="c10" data-stars="3" data-week="7"><header class="concepthead"><div><span class="num">10</span><h4>자아중심성과 마음이론</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c10" aria-label="자아중심성과 마음이론 학습 완료"> 완료</label></header><div class="content"><p><strong>자아중심성(egocentrism)</strong> : 자신이 보고 알고 있는 것을 다른 사람도 동일하게 보고 알고 있다고 생각하는 경향. <strong>마음이론(theory of mind)</strong> : 타인이 자신과 다른 생각, 지식, 믿음, 마음을 가질 수 있다는 것을 이해하는 능력.</p>
+<p><strong>틀린 믿음 과제(False-belief task)</strong> : 교수님이 이해했는지를 여러 번 확인하며 상당히 길게 설명한 실험이다.</p>
+<div class="viz"><div class="chain"><span>맥시가 A 찬장에 초콜릿을 둠</span><span class="arr">→</span><span>맥시가 나감</span><span class="arr">→</span><span>다른 인물이 B로 이동</span><span class="arr">→</span><span>맥시가 돌아옴</span></div></div><div class="viz"><div class="quiz"><b>맥시는 어디에서 초콜릿을 찾을까?</b><div class="options"><button class="choice" data-result="정답. 맥시는 이동 사실을 모른다." data-correct="true">A 찬장</button><button class="choice" data-result="실제 위치와 맥시가 믿는 위치는 다르다." data-correct="false">B 찬장</button></div><p class="feedback" aria-live="polite">선택하면 해설이 표시됩니다.</p></div></div><table>
+<thead>
+<tr>
+  <th>구분</th>
+  <th>아동의 응답</th>
+  <th>이유</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>약 3세 아동</td>
+  <td>B 찬장</td>
+  <td>자신이 아는 정보를 맥시도 안다고 생각</td>
+</tr>
+<tr>
+  <td>약 5세 아동</td>
+  <td>A 찬장</td>
+  <td>맥시는 이동 사실을 모른다는 것을 이해</td>
+</tr>
+</tbody>
+</table>
+<p>핵심은 실제 초콜릿의 위치가 아니라 <strong>맥시의 마음에 표상된 초콜릿의 위치</strong>이다. 타인은 객관적인 현실 그 자체가 아니라 자신이 알고 있는 현실에 기초하여 행동한다. 마음이론 획득에 영향을 미치는 요인: 형제자매 수, 역할놀이 빈도, 상상의 친구, 가족의 사회경제적 지위, 문화, 언어 기술. 교수님은 그중 <strong>언어 기술</strong>을 가장 영향력 있는 요인으로 강조했다. 언어는 대상을 마음속에 표상하는 상징이기 때문이다.</p>
+</div></article></section><section class="week" id="w8" data-week="8"><header class="weekhead"><span>WEEK 08</span><h2>8주차 — 제10장 발달</h2></header><h3 class="lesson" id="w8l1">1차시 · 중간고사</h3><div class="note"><p>수업 자료가 없는 것이 정상임. 개념 정리 대상에서 제외.</p>
+</div><h3 class="lesson" id="w8l2">2차시</h3><article class="concept" id="c11" data-stars="0" data-week="8"><header class="concepthead"><div><span class="num">11</span><h4>피아제의 인지 발달 이론에 대한 비판</h4></div><label class="check"><input type="checkbox" data-check="c11" aria-label="피아제의 인지 발달 이론에 대한 비판 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>피아제의 관점</th>
+  <th>현대 심리학자의 관점</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>인지 발달은 단계적이다.</td>
+  <td>인지 발달은 보다 연속적이다.</td>
+</tr>
+<tr>
+  <td>특정 단계에 도달해야 특정 능력을 획득한다.</td>
+  <td>피아제가 생각했던 것보다 일찍 능력을 획득할 수 있다.</td>
+</tr>
+</tbody>
+</table>
+<p>앞에서 배운 4개월 영아의 대상 영속성 실험이 대표적인 사례이다.</p>
+</div></article><article class="concept" id="c12" data-stars="3" data-week="8"><header class="concepthead"><div><span class="num">12</span><h4>비고츠키의 인지 발달 이론</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c12" aria-label="비고츠키의 인지 발달 이론 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>구분</th>
+  <th>피아제</th>
+  <th>비고츠키</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>아동에 대한 관점</td>
+  <td>외로운 과학자</td>
+  <td>사회적 존재</td>
+</tr>
+<tr>
+  <td>상호작용 대상</td>
+  <td>외부 세계의 사물</td>
+  <td>문화와 사회 구성원</td>
+</tr>
+<tr>
+  <td>인지 발달 방식</td>
+  <td>직접적인 탐색과 경험</td>
+  <td>사회적 상호작용</td>
+</tr>
+</tbody>
+</table>
+<p><strong>사회적 상호작용의 세 가지 기술</strong> — 교수님이 직접 세 가지 기술 모두 매우 중요하다고 강조했다.</p>
+<table>
+<thead>
+<tr>
+  <th>개념</th>
+  <th>정의</th>
+  <th>핵심 문장</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>공동 주의</td>
+  <td>타인이 주의를 기울이는 대상에 주의를 기울이는 것</td>
+  <td>당신이 보는 것을 본다.</td>
+</tr>
+<tr>
+  <td>모방</td>
+  <td>타인의 행동과 의도를 따라 하는 것</td>
+  <td>당신이 하는 것을 한다.</td>
+</tr>
+<tr>
+  <td>사회적 참조</td>
+  <td>타인의 반응을 참고하여 자신의 행동을 결정하는 것</td>
+  <td>당신이 생각하는 것을 생각한다.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>공동 주의(joint attention)</strong> : 양육자가 고개를 돌리거나 다른 곳을 바라보면 아이도 그 방향을 바라보는 것. 타인이 발견한 정보를 획득할 수 있다는 점에서 생존에 유리하다. <strong>모방(imitation)</strong> : 단순히 행동을 복제하는 것이 아니라 타인의 의도를 파악하고 따라 하는 것. 성인이 병뚜껑을 열려고 시도하다 실패하더라도 18개월 아동은 실패한 행동이 아니라 병뚜껑을 열려는 의도를 모방한다. <strong>사회적 참조(social referencing)</strong> : 새로운 물건을 발견한 아이가 양육자의 표정을 확인하고, 양육자가 미소를 지으면 안전하다고 판단하여 탐색하는 것.</p>
+<p>※ 공동 주의에서 머리를 따라가는 영아는 3개월, 시선을 따라가는 영아는 교수님 발화에서 6개월, PPT에서 9개월로 차이가 있다. 시험에서는 PPT 기준인 9개월을 우선 참고하는 것이 좋다.</p>
+</div></article><article class="concept" id="c13" data-stars="0" data-week="8"><header class="concepthead"><div><span class="num">13</span><h4>사회 발달과 각인</h4></div><label class="check"><input type="checkbox" data-check="c13" aria-label="사회 발달과 각인 학습 완료"> 완료</label></header><div class="content"><p><strong>각인(imprinting)</strong> : 갓 태어난 동물이 처음 접한 움직이고 소리를 내는 대상을 따라가게 되는 현상. 콘라트 로렌츠는 갓 태어난 오리들이 어미 오리 대신 자신을 따라다니는 현상을 연구했다.</p>
+<table>
+<thead>
+<tr>
+  <th>동물의 새끼</th>
+  <th>인간의 영아</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>새끼가 어미를 따라간다.</td>
+  <td>울음, 미소 등으로 양육자를 불러들인다.</td>
+</tr>
+</tbody>
+</table>
+<p>두 행동 모두 양육자와 유대 관계를 형성하여 생존 가능성을 높인다는 공통점이 있다.</p>
+</div></article><article class="concept" id="c14" data-stars="3" data-week="8"><header class="concepthead"><div><span class="num">14</span><h4>애착 형성 — 존 보울비</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c14" aria-label="애착 형성 — 존 보울비 학습 완료"> 완료</label></header><div class="content"><p><strong>애착(attachment)</strong> : 영아가 주 양육자에게 형성하는 정서적 유대 관계. 주 양육자는 영아에게 정서적 세계의 중심이 되는 사람이다. 반드시 생물학적 어머니일 필요는 없다. 영아는 처음에는 여러 사람에게 신호를 보내지만, 약 6개월이 되면 자신의 신호에 가장 빠르고 적절하게 반응하는 특정 양육자에게 집중적으로 신호를 보낸다.</p>
+<p>교수님은 특히 <strong>생후 첫 1년의 애착 형성</strong>을 반복하여 강조했다. 이 시기의 사회적 접촉과 정서적 유대 결핍은 이후 신체적·인지적·정서적 발달에 부정적인 영향을 미칠 수 있다.</p>
+</div></article><article class="concept" id="c15" data-stars="3" data-week="8"><header class="concepthead"><div><span class="num">15</span><h4>해리 할로우의 원숭이 실험</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c15" aria-label="해리 할로우의 원숭이 실험 학습 완료"> 완료</label></header><div class="content"><p>애착이 먹이를 제공받기 때문에 형성되는지, 신체적인 접촉과 따뜻함 때문에 형성되는지 확인한 실험이다.</p>
+<div class="viz"><svg role="img" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" fill="none" stroke-width="2"><circle cx="145" cy="38" r="25"/><path d="M110 66 H180 L190 170 H100Z M113 90 H182 M110 115 H185 M106 140 H188 M130 66 L125 170 M160 66 L165 170"/><rect x="177" y="79" width="15" height="30" rx="5" fill="#e9c174"/><circle cx="395" cy="38" r="25" fill="#c8ad8e"/><rect x="352" y="65" width="86" height="105" rx="22" fill="#c8ad8e"/><circle cx="348" cy="113" r="15" fill="#7b5e4b"/><ellipse cx="357" cy="143" rx="20" ry="25" fill="#7b5e4b"/><path d="M344 130 L375 100 M354 148 L389 152" stroke="#7b5e4b" stroke-width="12" stroke-linecap="round"/></g><g text-anchor="middle"><text x="145" y="192">철사 대리 엄마 · 먹이</text><text x="395" y="192">천 대리 엄마 · 접촉</text></g></svg><div class="caption">실험 장치의 단순화된 모식도(실제 사진 아님)</div></div><p><strong>실험 결과:</strong> 새끼 원숭이는 먹이가 필요할 때 철사 대리 엄마에게 접근했지만, 대부분의 시간은 천 대리 엄마에게 매달려 보냈다. <strong>실험의 의의:</strong> 애착 형성에는 단순한 영양 공급보다 신체적인 접촉과 정서적 안정감이 중요하다. 생후 첫 6개월 동안 사회적 접촉을 박탈당한 원숭이에게서는 비정상적인 행동, 사회적 상호작용의 어려움, 학습 및 성적 행동의 문제가 나타났다.</p>
+</div></article><article class="concept" id="c16" data-stars="3" data-week="8"><header class="concepthead"><div><span class="num">16</span><h4>애착의 네 가지 유형</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c16" aria-label="애착의 네 가지 유형 학습 완료"> 완료</label></header><div class="content"><p>이 부분은 교수님이 양육자가 떠날 때와 돌아올 때의 반응을 각각 설명하면서 반복적으로 구분한 내용이다. 낯선 환경에서 주 양육자가 아이를 두고 떠났다가 다시 돌아오는 상황을 제시하여 아이의 반응을 관찰한다.</p>
+<table>
+<thead>
+<tr>
+  <th>애착 유형</th>
+  <th>떠날 때</th>
+  <th>돌아왔을 때</th>
+  <th>비율(강의)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>안정 애착</td>
+  <td>고통을 느끼거나 느끼지 않음</td>
+  <td>긍정적 반응</td>
+  <td>60%</td>
+</tr>
+<tr>
+  <td>양가 애착</td>
+  <td>고통을 느낌</td>
+  <td>거부·저항 등 부정적 반응</td>
+  <td>15%</td>
+</tr>
+<tr>
+  <td>회피 애착</td>
+  <td>뚜렷한 고통을 보이지 않음</td>
+  <td>무관심하거나 회피</td>
+  <td>20%</td>
+</tr>
+<tr>
+  <td>혼란 애착</td>
+  <td>일관되지 않음</td>
+  <td>일관되지 않음</td>
+  <td>5%</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><div class="quiz"><b>양육자가 떠날 때 울고, 돌아왔을 때 위로를 구하면서도 저항한다. 어떤 애착인가?</b><div class="options"><button class="choice" data-result="복귀 시 긍정적 반응이 핵심이다." data-correct="false">안정 애착</button><button class="choice" data-result="정답. 분리 고통 + 복귀 시 저항." data-correct="true">양가 애착</button><button class="choice" data-result="분리·복귀 시 뚜렷한 반응이 적다." data-correct="false">회피 애착</button><button class="choice" data-result="반응 양식이 일관되지 않다." data-correct="false">혼란 애착</button></div><p class="feedback" aria-live="polite">선택하면 해설이 표시됩니다.</p></div></div><p><strong>주의:</strong> 안정 애착은 양육자가 떠날 때 반드시 울어야 하는 것이 아니다. 양육자가 <strong>돌아왔을 때 긍정적으로 반응하는가</strong>가 핵심이다. 반응 양식 자체가 혼란스럽고 일관되지 않은 경우에는 혼란 애착으로 구분한다.</p>
+</div></article><article class="concept" id="c17" data-stars="3" data-week="8"><header class="concepthead"><div><span class="num">17</span><h4>애착 형성에 영향을 미치는 요인</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c17" aria-label="애착 형성에 영향을 미치는 요인 학습 완료"> 완료</label></header><div class="content"><p><strong>기질(temperament)</strong> : 생물학적 기반을 가지고 태어나는 주의 및 정서적 반응성의 양식. 애착 유형은 아동의 선천적 기질과 양육 환경 모두의 영향을 받는다. 교수님은 그중 주 양육자의 행동이 미치는 영향을 강조했다.</p>
+<p><strong>양육자 훈련 실험:</strong> 예민하고 까다로운 기질을 가진 6개월 영아의 양육자들을 대상으로, 영아의 정서적 신호를 이해하고 적절하게 반응하도록 교육했다. 교육을 받은 양육자의 영아들이 교육받지 않은 양육자의 영아들보다 안정 애착을 형성할 가능성이 높았다. 즉, 불안정 애착을 형성할 가능성이 높은 기질을 가지고 태어나더라도 적절한 환경을 통해 안정 애착을 형성할 수 있다.</p>
+</div></article><article class="concept" id="c18" data-stars="3" data-week="8"><header class="concepthead"><div><span class="num">18</span><h4>내적 작동 모델</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c18" aria-label="내적 작동 모델 학습 완료"> 완료</label></header><div class="content"><p><strong>내적 작동 모델(internal working model)</strong> : 자신과 타인의 관계가 어떻게 작동하는지에 대한 신념의 집합. 피아제의 도식이 세상 전반에 대한 이해의 틀이라면, 내적 작동 모델은 특히 <strong>대인관계에 대한 이해의 틀</strong>이다.</p>
+<div class="viz"><div class="chain"><span>양육자와 상호작용</span><span class="arr">→</span><span>애착 유형 형성</span><span class="arr">→</span><span>내적 작동 모델</span><span class="arr">→</span><span>이후 사회적 관계에 영향</span></div></div><table>
+<thead>
+<tr>
+  <th>애착 유형</th>
+  <th>내적 작동 모델</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>안정 애착</td>
+  <td>내가 도움을 필요로 하면 상대방이 반응할 것이다.</td>
+</tr>
+<tr>
+  <td>회피 애착</td>
+  <td>내가 도움을 요청해도 상대방은 반응하지 않을 것이다.</td>
+</tr>
+<tr>
+  <td>양가 애착</td>
+  <td>상대방이 어떻게 반응할지 모르겠다.</td>
+</tr>
+<tr>
+  <td>혼란 애착</td>
+  <td>양육자와의 관계 자체가 혼란스럽다.</td>
+</tr>
+</tbody>
+</table>
+<p>교수님은 이러한 신념이 반드시 의식적인 사고를 통해 형성되는 것이 아니라 <strong>경험을 통해 몸으로 익힌 믿음</strong>이라는 점을 반복해서 강조했다.</p>
+</div></article><article class="concept" id="c19" data-stars="0" data-week="8"><header class="concepthead"><div><span class="num">19</span><h4>안정 애착의 장기적 효과</h4></div><label class="check"><input type="checkbox" data-check="c19" aria-label="안정 애착의 장기적 효과 학습 완료"> 완료</label></header><div class="content"><p>안정 애착을 형성한 아동은 불안정 애착을 형성한 아동보다 평균적으로 학업 성취, 인지적 기능, 심리적 안녕감, 성인기의 성공, 정서적 적응에서 더 좋은 결과를 보인다. 다만 평균적인 연구 결과이므로 모든 개인에게 동일하게 적용되거나 이후의 삶이 결정된다는 의미는 아니다.</p>
+</div></article></section><section class="week" id="w9" data-week="9"><header class="weekhead"><span>WEEK 09</span><h2>9주차 — 제10장 발달 / 제11장 성격</h2></header><h3 class="lesson" id="w9l1">1차시</h3><article class="concept" id="c20" data-stars="0" data-week="9"><header class="concepthead"><div><span class="num">20</span><h4>도덕 발달</h4></div><label class="check"><input type="checkbox" data-check="c20" aria-label="도덕 발달 학습 완료"> 완료</label></header><div class="content"><p>이 강의에서 다루는 도덕 발달은 주로 <strong>도덕적 사고 또는 도덕적 추론의 발달</strong>을 의미한다. 아동은 자신의 즐거움이 타인의 즐거움과 일치하지 않을 수 있음을 깨닫는다. 자신의 욕구와 타인의 욕구 사이에 균형을 맞추면서 옳고 그름을 구별하게 된다. <strong>주의:</strong> 도덕적 추론과 실제 도덕적 행동은 반드시 일치하지 않는다.</p>
+</div></article><article class="concept" id="c21" data-stars="3" data-week="9"><header class="concepthead"><div><span class="num">21</span><h4>피아제의 도덕 발달 이론</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c21" aria-label="피아제의 도덕 발달 이론 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>발달 이전</th>
+  <th>발달 이후</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>현실주의</td>
+  <td>상대주의</td>
+</tr>
+<tr>
+  <td>지침 중심</td>
+  <td>원리 중심</td>
+</tr>
+<tr>
+  <td>결과 중심</td>
+  <td>의도 중심</td>
+</tr>
+</tbody>
+</table>
+<p><strong>현실주의 → 상대주의:</strong> 도덕을 인간이 바꿀 수 없는 절대적이고 신성불가침한 것으로 보는 입장에서, 인간이 만든 것이며 필요에 따라 변경하거나 폐기할 수 있는 것으로 이해하게 된다. 교수님이 특히 현실주의라는 용어의 의미를 상당히 길게 설명했다. 여기서 현실주의는 일상적으로 말하는 현실적이고 실리적인 태도가 아니라, 도덕이 인간의 의지와 무관하게 실재한다는 관점이다.</p>
+<p><strong>지침 → 원리:</strong> 특정 상황에서 지켜야 할 구체적인 규칙을 따르는 것에서 공정성, 공평성 등 추상적이고 보편적인 원리에 근거해 판단하는 것으로 변화한다.</p>
+<p><strong>결과 → 의도:</strong> 행동이 초래한 손실의 크기로 판단하는 것에서 행동의 의도를 고려하는 것으로 변화한다.</p>
+<table>
+<thead>
+<tr>
+  <th>상황</th>
+  <th>결과 중심 판단</th>
+  <th>의도 중심 판단</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>실수로 컵 10개를 깨뜨림</td>
+  <td>더 나쁜 행동</td>
+  <td>상대적으로 덜 나쁜 행동</td>
+</tr>
+<tr>
+  <td>고의로 컵 1개를 깨뜨림</td>
+  <td>덜 나쁜 행동</td>
+  <td>더 나쁜 행동</td>
+</tr>
+</tbody>
+</table>
+</div></article><article class="concept" id="c22" data-stars="3" data-week="9"><header class="concepthead"><div><span class="num">22</span><h4>콜버그의 도덕 발달 이론</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c22" aria-label="콜버그의 도덕 발달 이론 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>단계</th>
+  <th>판단 기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>전인습적 단계</td>
+  <td>자신에게 돌아오는 상과 벌</td>
+</tr>
+<tr>
+  <td>인습적 단계</td>
+  <td>사회적 규칙과 규범</td>
+</tr>
+<tr>
+  <td>후인습적 단계</td>
+  <td>보편적 가치와 도덕적 원리</td>
+</tr>
+</tbody>
+</table>
+<p><strong>하인츠 딜레마:</strong> 아내가 심각한 병에 걸렸으나 치료약을 살 돈이 없다. 아내를 살리기 위해 약을 훔치는 것이 옳은가?</p>
+<div class="viz"><div class="quiz"><b>후인습적 단계에 해당하는 판단을 고르세요.</b><div class="options"><button class="choice" data-result="전인습적: 상벌 중심." data-correct="false">훔치면 감옥에 가니까 안 된다.</button><button class="choice" data-result="인습적: 사회 규범 중심." data-correct="false">법을 어기는 행동이므로 안 된다.</button><button class="choice" data-result="후인습적: 보편적 가치 중심." data-correct="true">생명이 재산권보다 중요하다.</button></div><p class="feedback" aria-live="polite">선택하면 해설이 표시됩니다.</p></div></div><p><strong>교수님 강조:</strong> 약을 훔칠 것인지 아닌지가 중요한 것이 아니다. <strong>왜 그러한 판단을 내렸는지</strong>에 따라 도덕적 추론의 단계를 구분한다.</p>
+</div></article><article class="concept" id="c23" data-stars="0" data-week="9"><header class="concepthead"><div><span class="num">23</span><h4>도덕성의 진화론적 관점</h4></div><label class="check"><input type="checkbox" data-check="c23" aria-label="도덕성의 진화론적 관점 학습 완료"> 완료</label></header><div class="content"><p>아주 어린 영아도 타인을 돕는 행동이나 돕는 대상을 선호하는 경향을 보인다. 강의에서는 16개월 영아가 다른 인형을 돕는 인형에게 손을 뻗는 실험과 1세 아동이 성인이 찾는 물건의 위치를 알려주는 사례를 소개했다. 도덕성의 기초가 모두 후천적으로 학습되는 것이 아니라, 생존과 협력에 유리한 진화적 유산일 가능성이 있다는 관점이다.</p>
+</div></article><article class="concept" id="c24" data-stars="0" data-week="9"><header class="concepthead"><div><span class="num">24</span><h4>청소년기</h4></div><label class="check"><input type="checkbox" data-check="c24" aria-label="청소년기 학습 완료"> 완료</label></header><div class="content"><p>청소년기는 성적 성숙이 시작되는 약 11~14세부터 성인기가 시작되는 약 18~21세까지의 발달 단계이다. 청소년기의 핵심은 <strong>신체적인 성숙과 인지적·사회적 성숙 사이의 간격</strong>이다. 사춘기 직전에는 시냅스가 급증하고 사춘기 동안에는 가지치기가 일어난다. 감각과 지각을 담당하는 뇌 영역에 비해 비판적 사고와 충동 통제를 담당하는 전두엽의 성숙은 늦게 이루어진다.</p>
+</div></article><article class="concept" id="c25" data-stars="2" data-week="9"><header class="concepthead"><div><span class="num">25</span><h4>청소년기의 연장</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c25" aria-label="청소년기의 연장 학습 완료"> 완료</label></header><div class="content"><p>현대사회에서는 영양 상태 등의 영향으로 신체적 성숙이 빨라지는 반면, 교육 기간 연장과 사회적 역할 변화로 성인으로서의 책임을 맡는 시기는 늦어졌다. 이에 따라 청소년기의 기간이 길어지고 있다. 강의에서는 사춘기 시기를 앞당길 수 있는 요인으로 식단, 체지방, 스트레스 등을 소개했다.</p>
+<div class="viz"><svg role="img" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg"><text x="15" y="35">과거</text><rect x="100" y="20" width="410" height="18" rx="9" fill="#d8e1ea"/><rect x="255" y="20" width="112" height="18" rx="9" fill="#3074bd"/><text x="255" y="59" text-anchor="middle">신체 성숙</text><text x="367" y="76" text-anchor="middle">성인 역할</text><text x="15" y="120">현대</text><rect x="100" y="105" width="410" height="18" rx="9" fill="#d8e1ea"/><rect x="175" y="105" width="270" height="18" rx="9" fill="#18836d"/><text x="175" y="145" text-anchor="middle">신체 성숙</text><text x="445" y="145" text-anchor="middle">성인 역할</text><text x="310" y="187" text-anchor="middle" font-weight="bold">청소년기 연장</text></svg><div class="caption">시기 변화의 방향을 보여주는 도식</div></div></div></article><article class="concept" id="c26" data-stars="3" data-week="9"><header class="concepthead"><div><span class="num">26</span><h4>청소년의 의사결정과 또래의 영향</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c26" aria-label="청소년의 의사결정과 또래의 영향 학습 완료"> 완료</label></header><div class="content"><p>청소년이 반드시 비합리적인 결정을 내리는 것은 아니다. 적절한 정보를 가지고 있다면 현명한 결정을 내릴 수 있다. 다만 또래와 함께 있을 때 위험한 행동을 선택할 가능성이 높아진다.</p>
+<p><strong>운전 게임 실험:</strong> 혼자 게임을 할 때는 청소년과 성인의 충돌 횟수 차이가 크지 않았지만, 친구와 함께할 때 청소년의 충돌 횟수가 크게 증가했다. <strong>핵심:</strong> 청소년의 위험 행동을 설명할 때 개인의 인지 능력뿐 아니라 사회적 상황과 또래의 영향도 고려해야 한다.</p>
+<div class="viz"><div class="bars"><div class="bar-row"><span>청소년 · 혼자</span><div class="bar-bg"><div style="width:30%;background:#3074bd"></div></div><b></b></div><div class="bar-row"><span>청소년 · 친구</span><div class="bar-bg"><div style="width:78%;background:#be6332"></div></div><b></b></div><div class="bar-row"><span>성인 · 혼자</span><div class="bar-bg"><div style="width:30%;background:#3074bd"></div></div><b></b></div><div class="bar-row"><span>성인 · 친구</span><div class="bar-bg"><div style="width:32%;background:#be6332"></div></div><b></b></div></div><div class="caption">충돌 횟수의 상대적 경향 · 실제 측정값 아님</div></div></div></article><article class="concept" id="c27" data-stars="0" data-week="9"><header class="concepthead"><div><span class="num">27</span><h4>성의 발현과 성적 지향</h4></div><label class="check"><input type="checkbox" data-check="c27" aria-label="성의 발현과 성적 지향 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>개념</th>
+  <th>정의</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>섹스(sex)</td>
+  <td>생물학적·신체적 성</td>
+</tr>
+<tr>
+  <td>젠더(gender)</td>
+  <td>성에 대한 정체성</td>
+</tr>
+<tr>
+  <td>성적 지향(sexual orientation)</td>
+  <td>어떤 사람에게 성적·정서적 매력을 느끼는가</td>
+</tr>
+<tr>
+  <td>성적 행동</td>
+  <td>실제로 선택하고 수행하는 성적 행동</td>
+</tr>
+</tbody>
+</table>
+<p>성적 지향과 성적 행동은 서로 구분해야 한다. 교수님은 성적 지향에 생물학적·유전적 요인이 관여할 수 있다는 설명을 제시했다.</p>
+</div></article><article class="concept" id="c28" data-stars="2" data-week="9"><header class="concepthead"><div><span class="num">28</span><h4>에릭슨의 심리사회적 발달</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c28" aria-label="에릭슨의 심리사회적 발달 학습 완료"> 완료</label></header><div class="content"><p>에릭 에릭슨(Erik Erikson)은 인생의 각 발달 단계마다 해결해야 하는 주요 과업이 있다고 보았다. <strong>청소년기의 주요 과업은 성인 정체성의 형성이다.</strong> 청소년기에 들어서면 부모의 영향력은 상대적으로 감소하고 또래의 영향력은 증가한다. 또래의 평가, 인정, 부정적인 피드백에 민감해지는 특징을 보인다.</p>
+</div></article><article class="concept" id="c29" data-stars="2" data-week="9"><header class="concepthead"><div><span class="num">29</span><h4>성인기의 능력 변화</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c29" aria-label="성인기의 능력 변화 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>능력</th>
+  <th>연령 증가에 따른 특징</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>신체적 능력</td>
+  <td>20대에 정점에 도달한 후 점차 쇠퇴</td>
+</tr>
+<tr>
+  <td>작업기억</td>
+  <td>상대적으로 빠르게 쇠퇴</td>
+</tr>
+<tr>
+  <td>일화기억</td>
+  <td>의미기억보다 쇠퇴가 크게 나타남</td>
+</tr>
+<tr>
+  <td>의미기억</td>
+  <td>어휘와 상식 등 일부 과제에서 중년기까지 향상</td>
+</tr>
+</tbody>
+</table>
+<p>※ 기억 유형별 변화는 제10장 성인기에서 직접 다룬 내용이므로 포함했다. <strong>두뇌의 보상 작용:</strong> 나이가 들면서 특정 뇌 영역의 기능이 쇠퇴하면 다른 뇌 영역이 그 기능을 보완한다. 젊은 성인은 기억 과제에서 한쪽 반구가 상대적으로 활성화되지만, 나이 든 성인은 양쪽 반구를 함께 활용하는 경향을 보인다.</p>
+</div></article><article class="concept" id="c30" data-stars="2" data-week="9"><header class="concepthead"><div><span class="num">30</span><h4>성인기의 목표 변화</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c30" aria-label="성인기의 목표 변화 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>젊은 성인</th>
+  <th>나이 든 성인</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>미래 지향적</td>
+  <td>현재 지향적</td>
+</tr>
+<tr>
+  <td>새로운 지식과 경험 추구</td>
+  <td>현재의 정서적 만족 추구</td>
+</tr>
+<tr>
+  <td>새로운 인간관계 형성</td>
+  <td>가족 및 가까운 친구와의 깊은 관계</td>
+</tr>
+<tr>
+  <td>장기적 목표 중시</td>
+  <td>긍정적인 경험과 감정 중시</td>
+</tr>
+</tbody>
+</table>
+<p>교수님은 이러한 변화가 남아 있는 삶의 시간에 대한 인식과 관련 있다는 점을 반복해서 설명했다.</p>
+</div></article><article class="concept" id="c31" data-stars="0" data-week="9"><header class="concepthead"><div><span class="num">31</span><h4>성인기의 역할 변화</h4></div><label class="check"><input type="checkbox" data-check="c31" aria-label="성인기의 역할 변화 학습 완료"> 완료</label></header><div class="content"><p>청소년기에 시작된 부모로부터의 심리적 분리는 성인기에 물리적·경제적 독립으로 이어진다. 결혼, 부모 되기 등 새로운 사회적 역할을 경험할 수 있다.</p>
+</div></article><h3 class="lesson" id="w9l2">2차시 전반부 · 발달 마무리</h3><article class="concept" id="c32" data-stars="3" data-week="9"><header class="concepthead"><div><span class="num">32</span><h4>결혼과 행복의 관계</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c32" aria-label="결혼과 행복의 관계 학습 완료"> 완료</label></header><div class="content"><p>결혼한 사람들은 결혼하지 않은 사람들보다 평균적으로 행복도가 높게 나타난다. 그러나 이를 설명하는 방향은 두 가지일 수 있다.</p>
+<div class="viz"><div class="chain"><span>결혼</span><span class="arr">→</span><span>행복 증가 / 높은 행복도</span><span class="arr">→</span><span>결혼 가능성 증가</span></div></div><p>결혼이 행복의 원인일 수도 있지만, 행복한 사람이 결혼할 가능성이 높기 때문에 나타나는 결과일 수도 있다.</p>
+<table>
+<thead>
+<tr>
+  <th>상관연구</th>
+  <th>실험연구</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>변인 간 관련성을 확인</td>
+  <td>독립변인을 조작하고 다른 변인을 통제</td>
+</tr>
+<tr>
+  <td>인과관계 확정 불가</td>
+  <td>인과관계 규명 가능</td>
+</tr>
+</tbody>
+</table>
+<p><strong>상관관계는 인과관계를 의미하지 않는다.</strong> 결혼 여부를 연구자가 임의로 조작하는 것은 현실적·윤리적으로 어렵기 때문에 이 관계를 실험으로 검증하기가 어렵다.</p>
+</div></article><article class="concept" id="c33" data-stars="0" data-week="9"><header class="concepthead"><div><span class="num">33</span><h4>결혼 만족도의 변화</h4></div><label class="check"><input type="checkbox" data-check="c33" aria-label="결혼 만족도의 변화 학습 완료"> 완료</label></header><div class="content"><p>부부의 결혼 만족도는 일정하지 않으며 결혼 생활 중 변화한다. 강의에서는 자녀의 출생과 양육이 결혼 만족도의 감소에 일부 기여할 수 있다는 연구 결과를 소개했다. 이 역시 평균적 경향이며 모든 부부에게 해당하는 것은 아니다.</p>
+</div></article><h3 class="lesson" id="w9l3">2차시 후반부 · 제11장 성격</h3><article class="concept" id="c34" data-stars="2" data-week="9"><header class="concepthead"><div><span class="num">34</span><h4>성격의 정의와 네 가지 접근</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c34" aria-label="성격의 정의와 네 가지 접근 학습 완료"> 완료</label></header><div class="content"><p><strong>성격(personality)</strong> : 한 개인이 나타내는 특징적인 사고, 감정, 행동의 양식. 성격심리학은 성격의 유형, 형성 과정, 측정 방법 등을 연구한다.</p>
+<table>
+<thead>
+<tr>
+  <th>접근</th>
+  <th>성격을 설명하는 핵심 요인</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>특성적 접근</td>
+  <td>비교적 안정적이고 일관된 행동 특성</td>
+</tr>
+<tr>
+  <td>정신역동적 접근</td>
+  <td>무의식적 욕구와 내적 갈등</td>
+</tr>
+<tr>
+  <td>인본주의적·실존주의적 접근</td>
+  <td>인간의 성장 잠재력, 자유의지와 선택</td>
+</tr>
+<tr>
+  <td>사회인지적 접근</td>
+  <td>상황에 대한 해석, 목표와 기대</td>
+</tr>
+</tbody>
+</table>
+</div></article><article class="concept" id="c35" data-stars="2" data-week="9"><header class="concepthead"><div><span class="num">35</span><h4>성격의 측정 방법</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c35" aria-label="성격의 측정 방법 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>구분</th>
+  <th>질문지형 검사</th>
+  <th>투사검사</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>측정 방식</td>
+  <td>자신의 특성에 대해 직접 응답</td>
+  <td>모호한 자극에 반응</td>
+</tr>
+<tr>
+  <td>대표 검사</td>
+  <td>MMPI</td>
+  <td>로르샤흐, TAT</td>
+</tr>
+<tr>
+  <td>장점</td>
+  <td>표준화 및 계량화</td>
+  <td>내면의 욕구와 갈등 파악 시도</td>
+</tr>
+<tr>
+  <td>한계</td>
+  <td>응답 왜곡, 자기 이해 부족</td>
+  <td>신뢰도·타당도 문제</td>
+</tr>
+</tbody>
+</table>
+<p><strong>MMPI — 미네소타 다면적 성격검사:</strong> 성격 특성과 심리적 문제를 진단하는 데 사용되는 임상적 질문지이다. 강의 PPT에서는 338문항으로 구성된 검사를 설명했다. 임상적 문제, 신체적 문제, 내향화 문제, 외향화 문제, 대인관계 문제 등을 측정하며 타당도 검증 척도도 포함되어 있다. 검사 결과는 다른 수검자의 평균 점수 등과 비교하여 전문가가 해석한다. MMPI의 한계는 응답자가 사회적으로 바람직한 방향으로 응답하거나 자기 자신에 대해 충분히 알지 못할 수 있다는 것이다.</p>
+</div></article><article class="concept" id="c36" data-stars="3" data-week="9"><header class="concepthead"><div><span class="num">36</span><h4>신뢰도와 타당도</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c36" aria-label="신뢰도와 타당도 학습 완료"> 완료</label></header><div class="content"><p>교수님이 성격 측정 과정에서 두 개념이 매우 중요하다고 직접 강조했다.</p>
+<table>
+<thead>
+<tr>
+  <th>개념</th>
+  <th>정의</th>
+  <th>핵심 질문</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>신뢰도(reliability)</td>
+  <td>측정 결과의 일관성과 안정성</td>
+  <td>반복해도 비슷한 결과가 나오는가?</td>
+</tr>
+<tr>
+  <td>타당도(validity)</td>
+  <td>측정하려는 것을 제대로 측정하는 정도</td>
+  <td>측정하려는 것을 실제로 측정했는가?</td>
+</tr>
+<tr>
+  <td>안면타당도(face validity)</td>
+  <td>겉보기에 측정 목적에 적합해 보이는 정도</td>
+  <td>문항을 보면 무엇을 측정하는지 알 수 있는가?</td>
+</tr>
+</tbody>
+</table>
+<p>안면타당도가 높으면 응답자가 검사 목적을 쉽게 파악할 수 있기 때문에 의도적으로 응답을 왜곡할 가능성도 생긴다. <strong>신뢰도가 높다고 반드시 타당도가 높은 것은 아니다.</strong></p>
+</div></article><article class="concept" id="c37" data-stars="2" data-week="9"><header class="concepthead"><div><span class="num">37</span><h4>투사검사</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c37" aria-label="투사검사 학습 완료"> 완료</label></header><div class="content"><p><strong>투사검사(projective test)</strong> : 모호한 자극에 대한 개인의 반응을 통해 의식하지 못하는 내면의 성격 특성을 파악하려는 검사.</p>
+<table>
+<thead>
+<tr>
+  <th>로르샤흐 잉크반점검사</th>
+  <th>주제통각검사(TAT)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>비구조화된 잉크반점이 무엇처럼 보이는지, 어떤 부분을 보고 그렇게 판단했는지 질문</td>
+  <td>모호한 장면을 보여주고 등장인물의 감정, 상황 발생 이유, 이후 전개와 결말 등을 이야기하게 함</td>
+</tr>
+</tbody>
+</table>
+<p>두 검사 모두 자신의 욕구, 관심, 갈등 등을 모호한 자극에 투사한다는 가정을 바탕으로 한다. 강의에서는 신뢰도와 타당도의 검증 문제를 두 검사의 한계로 제시했다.</p>
+</div></article><article class="concept" id="c38" data-stars="0" data-week="9"><header class="concepthead"><div><span class="num">38</span><h4>과학 기술을 활용한 성격 측정</h4></div><label class="check"><input type="checkbox" data-check="c38" aria-label="과학 기술을 활용한 성격 측정 학습 완료"> 완료</label></header><div class="content"><p><strong>전자기록기(EAR)</strong> : 일상생활에서 실제 행동이나 대화를 기록하여 분석하는 장치. 자기보고에만 의존하지 않고 실제 행동을 기록함으로써 개인의 행동 특성을 확인할 수 있다. 강의에서는 여성이 남성보다 말을 많이 한다는 통념과 달리 전자기록기를 활용한 연구에서는 뚜렷한 성별 차이가 발견되지 않았다는 사례를 소개했다.</p>
+</div></article><article class="concept" id="c39" data-stars="3" data-week="9"><header class="concepthead"><div><span class="num">39</span><h4>특성적 접근 — 고든 올포트</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c39" aria-label="특성적 접근 — 고든 올포트 학습 완료"> 완료</label></header><div class="content"><p><strong>성격 특성(trait)</strong> : 개인이 특정하고 일관된 방식으로 행동하도록 만드는 비교적 변하지 않는 성향. 특성적 접근의 주요 과제는 다양한 성격 특성을 적절한 수로 축약하고, 그러한 특성이 어떤 원인에서 비롯되는지 밝히는 것이다.</p>
+<p><strong>성향과 동기의 차이:</strong> 교수님이 교재보다 자세하게 설명하면서 여러 번 비교한 부분이다.</p>
+<table>
+<thead>
+<tr>
+  <th>성향(disposition)</th>
+  <th>동기(motivation)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>특별한 목적이 없어도 나타남</td>
+  <td>특정 목적이나 지향점이 존재</td>
+</tr>
+<tr>
+  <td>여러 상황에서 일관되게 나타남</td>
+  <td>특정 유인가와 상황에서 나타남</td>
+</tr>
+<tr>
+  <td>어떻게 행동하는지 설명</td>
+  <td>왜 행동하는지 설명</td>
+</tr>
+</tbody>
+</table>
+<p>예를 들어 평소 모든 장소에서 정리정돈을 하는 사람은 정돈성이라는 성향으로 설명할 수 있다. 그러나 다른 사람에게 좋은 인상을 주기 위해 일시적으로 정리하는 행동은 동기로 설명할 수 있다.</p>
+</div></article><article class="concept" id="c40" data-stars="0" data-week="9"><header class="concepthead"><div><span class="num">40</span><h4>핵심 성격 특성에 대한 탐색</h4></div><label class="check"><input type="checkbox" data-check="c40" aria-label="핵심 성격 특성에 대한 탐색 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>연구자</th>
+  <th>주요 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>올포트</td>
+  <td>성격을 표현하는 다양한 특성 용어</td>
+</tr>
+<tr>
+  <td>카텔</td>
+  <td>16가지 성격 요인</td>
+</tr>
+<tr>
+  <td>아이젱크</td>
+  <td>외향성·내향성, 신경성의 두 차원 및 이후 정신증 차원 추가</td>
+</tr>
+<tr>
+  <td>빅 파이브</td>
+  <td>다섯 가지 핵심 성격 차원</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><div class="chain"><span>신경성</span><span class="arr">→</span><span>걱정이 많음 / 우울함 / 낮은 자존감</span><span class="arr">→</span><span>잘 울음·피드백에 민감함 등 구체적 행동</span></div></div><p>상위 성격 특성 아래에 보다 세부적인 성격 특성과 행동이 존재한다.</p>
+</div></article><article class="concept" id="c41" data-stars="3" data-week="9"><header class="concepthead"><div><span class="num">41</span><h4>빅 파이브와 요인분석</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c41" aria-label="빅 파이브와 요인분석 학습 완료"> 완료</label></header><div class="content"><p>성격을 다섯 가지 독립적인 차원으로 설명하는 이론이다. 앞 글자를 따서 <strong>OCEAN</strong>이라고 한다.</p>
+<table>
+<thead>
+<tr>
+  <th>약자</th>
+  <th>요인</th>
+  <th>의미</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>O</td>
+  <td>개방성(Openness)</td>
+  <td>새로운 경험을 받아들이는 정도</td>
+</tr>
+<tr>
+  <td>C</td>
+  <td>성실성(Conscientiousness)</td>
+  <td>계획적이고 꾸준하며 책임감 있는 정도</td>
+</tr>
+<tr>
+  <td>E</td>
+  <td>외향성(Extraversion)</td>
+  <td>사교적이고 활동적인 정도</td>
+</tr>
+<tr>
+  <td>A</td>
+  <td>동의성(Agreeableness)</td>
+  <td>타인에게 협조적이고 우호적인 정도</td>
+</tr>
+<tr>
+  <td>N</td>
+  <td>신경성(Neuroticism)</td>
+  <td>불안과 부정적 정서를 경험하는 정도</td>
+</tr>
+</tbody>
+</table>
+<p>빅 파이브는 사람을 다섯 가지 유형 중 하나로 분류하는 검사가 아니라 각 사람이 다섯 가지 차원에서 어느 정도의 특성을 가지고 있는지 나타내는 모델이다.</p>
+<p><strong>요인분석(factor analysis)</strong> : 서로 상관이 높은 측정 문항들을 묶어 공통된 요인을 찾아내는 통계적 방법. 예를 들어 새로운 음식을 먹어 보는 것을 좋아하고, 새로운 장소를 방문하는 것을 좋아하고, 새로운 경험을 회피하지 않는다는 문항들의 응답이 서로 높은 상관을 보인다면 하나의 요인으로 묶을 수 있다. 연구자는 묶인 문항들의 공통적인 내용을 파악하여 개방성과 같은 요인 이름을 부여한다. 빅 파이브의 특징은 여러 문화권에서 이러한 다섯 가지 요인 구조가 반복적으로 관찰된다는 점이다.</p>
+</div></article></section><section class="week" id="w10" data-week="10"><header class="weekhead"><span>WEEK 10</span><h2>10주차 — 제11장 성격</h2></header><h3 class="lesson" id="w10l1">1차시 · 신규 추가</h3><article class="concept" id="c42" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">42</span><h4>빅 파이브의 세부 특성과 안정성</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c42" aria-label="빅 파이브의 세부 특성과 안정성 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>요인</th>
+  <th>높은 점수</th>
+  <th>낮은 점수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>개방성</td>
+  <td>상상력이 풍부, 다양함, 독립적</td>
+  <td>실제적, 일정함, 동조적</td>
+</tr>
+<tr>
+  <td>성실성</td>
+  <td>체계적, 조심성, 자제력</td>
+  <td>비체계적, 조심성 부족, 자제력 약함</td>
+</tr>
+<tr>
+  <td>외향성</td>
+  <td>사교적, 재미있음, 싹싹함</td>
+  <td>수줍음, 진지함, 말이 적음</td>
+</tr>
+<tr>
+  <td>동의성</td>
+  <td>온건함, 신뢰, 도움 제공</td>
+  <td>과격함, 의심, 비협조적</td>
+</tr>
+<tr>
+  <td>신경성</td>
+  <td>근심, 불안정, 자학</td>
+  <td>편안함, 안정, 자족</td>
+</tr>
+</tbody>
+</table>
+<p>아동기에는 변화가 크고 청소년기를 거쳐 성인기에 안정되는 경향이 있다. 성격이 전혀 변하지 않는다는 뜻은 아니다. PPT에서는 20대의 성실성 증가, 30대의 동의성 증가, 여성의 연령 증가에 따른 신경성 감소를 소개했다.</p>
+<p><strong>교수님 반복 강조: 성실성과 외향성은 독립적 차원이다.</strong> SNS에서 메시지를 많이 주고받는 행동은 높은 외향성과 낮은 성실성 양쪽과 관련될 수 있지만 외향적인 사람이 반드시 덜 성실한 것은 아니다. 요인분석에서 상관이 낮은 특성들이 별도로 묶인 것이다. 온라인 게시물·사진·스마트폰 사용 자료에서도 성격을 추론할 단서가 발견될 수 있다.</p>
+</div></article><article class="concept" id="c43" data-stars="2" data-week="10"><header class="concepthead"><div><span class="num">43</span><h4>성격의 생물학적 기반과 유전</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c43" aria-label="성격의 생물학적 기반과 유전 학습 완료"> 완료</label></header><div class="content"><p>성격의 안정성은 뇌와 생물학적 메커니즘의 안정성과 관련된다. <strong>피니어스 게이지</strong>의 전두엽 손상 이후 사회적 적응성 및 성실성 감소, 알츠하이머병·뇌졸중·뇌종양·약물에 의한 성격 변화 사례가 소개되었다.</p>
+<div class="viz"><div class="stack"><span style="width:40%;background:#3074bd">유전 40%</span><span style="width:60%;background:#18836d">경험·기타 60%</span></div><div class="caption">강의 PPT의 개인 간 변량 설명</div></div><p>강의 PPT의 유전적 요인 40%, 경험 및 기타 요인 60%는 <strong>사람들 사이의 성격 차이의 변량</strong>에 관한 설명이다. 한 사람의 성격이 40% 유전자로 결정된다는 뜻이 아니다. 공유 가정환경만으로 성격 차이를 설명하기 어렵다는 연구도 소개되었다.</p>
+</div></article><article class="concept" id="c44" data-stars="0" data-week="10"><header class="concepthead"><div><span class="num">44</span><h4>성격의 성별 차이와 벰의 양성성</h4></div><label class="check"><input type="checkbox" data-check="c44" aria-label="성격의 성별 차이와 벰의 양성성 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>연구에서 제시한 평균 경향</th>
+  <th>내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>남성</td>
+  <td>주장성, 자존감, 자극 추구 상대적으로 높음</td>
+</tr>
+<tr>
+  <td>여성</td>
+  <td>신경성, 동의성, 성실성 상대적으로 높음</td>
+</tr>
+<tr>
+  <td>정서</td>
+  <td>남아는 분노 등 외부 지향적, 여아는 슬픔·불안 등 내부 지향적 경향</td>
+</tr>
+</tbody>
+</table>
+<p>생물학적 입장은 사춘기의 성호르몬, 사회인지적 입장은 남녀에게 부과되는 문화적 기준과 기대의 차이를 강조한다. <strong>벰(Bem)의 양성성(androgyny)</strong> : 남성적·여성적 성 역할 특성을 모두 지니는 사람이 한쪽 성 역할에만 강하게 동일시하거나 양쪽 모두에 동일시하지 않는 사람보다 적응적이라고 보는 입장. 평균적 경향을 개인에 대한 판단으로 확대하지 않는다.</p>
+</div></article><article class="concept" id="c45" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">45</span><h4>아이젱크의 각성 이론</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c45" aria-label="아이젱크의 각성 이론 학습 완료"> 완료</label></header><div class="content"><p>대뇌피질의 각성 수준 개인차로 외향성·내향성의 차이를 설명한다. 핵심 생리 기제는 <strong>망상체(reticular formation)</strong>. 사람은 적절한 각성 수준을 유지하려는 경향이 있다.</p>
+<table>
+<thead>
+<tr>
+  <th>외향적인 사람</th>
+  <th>내향적인 사람</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>망상체가 쉽게 자극되지 않음</td>
+  <td>망상체가 쉽게 자극됨</td>
+</tr>
+<tr>
+  <td>각성을 높이기 위해 외부 자극을 추구</td>
+  <td>과도한 각성을 피하기 위해 조용한 활동 선호</td>
+</tr>
+<tr>
+  <td>자극이 많은 상황에서 과제를 수행하기 유리할 수 있음</td>
+  <td>조용한 상황에서 집중 과제를 수행하기 유리할 수 있음</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><div class="mini-grid"><div><b>외향성</b><p>낮은 각성 → 자극 추구</p></div><div><b>내향성</b><p>쉽게 각성 → 자극 회피</p></div></div></div><p>강의는 레몬주스에 대한 침 분비, 소리와 전기 자극에 대한 반응 차이도 소개했다. <strong>주의:</strong> 외향성이 높은 사람이 각성이 더 쉽게 된다는 설명은 반대이다. PPT와 강의 후속 설명 기준으로 외향성은 쉽게 각성되지 않는 쪽이다.</p>
+</div></article><article class="concept" id="c46" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">46</span><h4>제프리 그레이 — BAS와 BIS</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c46" aria-label="제프리 그레이 — BAS와 BIS 학습 완료"> 완료</label></header><div class="content"><p>아이젱크 이론을 발전시켜 보상·처벌에 대한 민감성과 행동 체계로 성격을 설명했다. 교수님이 GO와 STOP이라는 표현을 반복했다.</p>
+<table>
+<thead>
+<tr>
+  <th>구분</th>
+  <th>BAS</th>
+  <th>BIS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>명칭</td>
+  <td>행동 활성화 체계</td>
+  <td>행동 억제화 체계</td>
+</tr>
+<tr>
+  <td>작동 신호</td>
+  <td>보상·긍정적 결과</td>
+  <td>처벌·부정적 결과</td>
+</tr>
+<tr>
+  <td>행동</td>
+  <td>접근, 적극적인 개입</td>
+  <td>억제, 정지</td>
+</tr>
+<tr>
+  <td>강의의 관련 성향</td>
+  <td>외향성</td>
+  <td>불안·내향성</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><div class="chain"><span>BAS: 보상 신호</span><span class="arr">→</span><span>GO·접근 행동</span></div></div><div class="viz"><div class="chain"><span>BIS: 처벌 신호</span><span class="arr">→</span><span>STOP·행동 억제</span></div></div><p>동일한 상황에도 긍정적·부정적 단서가 공존한다. 각 단서에 얼마나 민감한지가 개인에 따라 다르다. 뇌영상 연구에서는 신경성과 위협 민감성, 동의성과 타인의 심리 정보 처리, 성실성과 자기 규제, 외향성과 보상 정보 처리 관련 뇌 영역 크기의 상관을 소개했다(인과관계 확정 아님).</p>
+</div></article><article class="concept" id="c47" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">47</span><h4>정신역동적 접근 — 프로이트</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c47" aria-label="정신역동적 접근 — 프로이트 학습 완료"> 완료</label></header><div class="content"><p><strong>정신역동적 접근(psychodynamic approach)</strong> : 의식 영역 밖에서 작용하는 욕구·갈망·욕망이 성격을 형성하며 정신장애와도 관련될 수 있다고 보는 접근. 성격 특성의 거시적 분류와 달리 개인의 내면을 미시적으로 탐구한다. 말실수나 기억 오류(프로이트적 착오)에서도 무의식적 동기가 드러날 수 있다고 보았다.</p>
+</div></article><article class="concept" id="c48" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">48</span><h4>마음의 구조 — 원초아·자아·초자아</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c48" aria-label="마음의 구조 — 원초아·자아·초자아 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>구성요소</th>
+  <th>기능</th>
+  <th>핵심</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>원초아(id)</td>
+  <td>타고난 추동, 신체적·심리적 욕구, 성적·공격적 충동</td>
+  <td>즉각적 욕구 충족</td>
+</tr>
+<tr>
+  <td>자아(ego)</td>
+  <td>외부 세계와 접촉하며 발달, 현실을 처리하고 욕구 충족을 지연</td>
+  <td>현실적 조정자</td>
+</tr>
+<tr>
+  <td>초자아(superego)</td>
+  <td>부모의 권위와 문화 규범을 내면화, 양심으로 작동</td>
+  <td>죄책감·자긍심</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><div class="mini-grid"><div><b>원초아 · 욕구</b><p>지금 먹고 싶다!</p></div><div><b>초자아 · 규범</b><p>남의 음식을 빼앗으면 안 된다.</p></div></div><div class="center arr">↓　갈등 조정　↓</div><div class="center node"><b>자아 · 현실</b><br>음식을 정당하게 주문한다.</div></div><p>예: 음식점에서 배가 고파 남의 음식을 빼앗고 싶다(원초아). 그러면 안 된다는 규범이 작동한다(초자아). 정당하게 음식을 주문한다(자아). 세 성분의 상대적 강도 및 상호작용이 성격 구조를 결정한다고 보았다. 갈등에서 발생한 불안은 자아에 대한 경고 신호가 되고, 자아는 이를 줄이기 위해 방어 기제를 사용한다.</p>
+</div></article><article class="concept" id="c49" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">49</span><h4>방어 기제 8가지</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c49" aria-label="방어 기제 8가지 학습 완료"> 완료</label></header><div class="content"><p><strong>방어 기제(defense mechanisms)</strong> : 내적 갈등과 불안을 줄이기 위해 자아가 사용하는 무의식적인 심리적 과정. 교수님이 각각의 사례를 길게 비교했다.</p>
+<table>
+<thead>
+<tr>
+  <th>개념</th>
+  <th>핵심 작동 방식</th>
+  <th>대표 예시(강의 또는 설명용)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>억압(repression)</td>
+  <td>고통스러운 경험·충동을 의식 밖으로 제거</td>
+  <td>고통스러운 기억을 잊음</td>
+</tr>
+<tr>
+  <td>합리화(rationalization)</td>
+  <td>실제 동기를 숨기고 그럴듯한 이유를 붙임</td>
+  <td>어려운 수업을 포기하며 환풍기가 낡았다고 설명</td>
+</tr>
+<tr>
+  <td>반동형성(reaction formation)</td>
+  <td>위협적인 욕구와 반대되는 과장된 반응</td>
+  <td>좋아하는 사람을 유독 무뚝뚝하게 대함</td>
+</tr>
+<tr>
+  <td>투사(projection)</td>
+  <td>자신의 감정·충동을 타인의 것으로 돌림</td>
+  <td>자신의 부정직함을 타인에게서 본다고 생각</td>
+</tr>
+<tr>
+  <td>퇴행(regression)</td>
+  <td>안전했던 이전 발달 단계의 행동·상태로 돌아감</td>
+  <td>스트레스를 받을 때 어린아이처럼 말함</td>
+</tr>
+<tr>
+  <td>대치(displacement)</td>
+  <td>충동의 대상을 덜 위협적인 대상으로 바꿈</td>
+  <td>화를 낸 상대 대신 방문을 세게 닫음</td>
+</tr>
+<tr>
+  <td>동일시(identification)</td>
+  <td>강해 보이는 사람의 특성을 자신의 것으로 채택</td>
+  <td>괴롭힘을 당한 아이가 괴롭히는 행동을 따라 함</td>
+</tr>
+<tr>
+  <td>승화(sublimation)</td>
+  <td>용납되지 않는 충동을 사회적으로 가치 있는 활동으로 해소</td>
+  <td>공격 충동을 스포츠에 쏟음</td>
+</tr>
+</tbody>
+</table>
+<p><strong>구분:</strong> 억압은 무의식적이며, 의식적으로 생각을 누르는 suppression과 구별한다. 투사는 내 감정의 주체를 타인으로 바꾸는 것, 대치는 충동의 표적을 다른 것으로 바꾸는 것, 승화는 충동을 사회적으로 수용 가능한 활동으로 바꾸는 것이다. 사례 하나만으로 타인의 무의식이나 성격을 확정할 수 없다.</p>
+</div></article><article class="concept" id="c50" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">50</span><h4>프로이트의 심리성적 발달 단계</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c50" aria-label="프로이트의 심리성적 발달 단계 학습 완료"> 완료</label></header><div class="content"><div class="viz"><div class="chain"><span>구순기</span><span class="arr">→</span><span>항문기</span><span class="arr">→</span><span>남근기</span><span class="arr">→</span><span>잠복기</span><span class="arr">→</span><span>성기기</span></div></div><table>
+<thead>
+<tr>
+  <th>단계</th>
+  <th>중심 경험</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>구순기(구강기)</td>
+  <td>입, 빨기, 수유와 관련된 쾌감과 욕구불만</td>
+</tr>
+<tr>
+  <td>항문기</td>
+  <td>배변의 보류·방출 및 배변 훈련</td>
+</tr>
+<tr>
+  <td>남근기</td>
+  <td>성기 부위에 대한 관심과 갈등, 애정·질투 등(프로이트 이론)</td>
+</tr>
+<tr>
+  <td>잠복기</td>
+  <td>지능, 창조성, 대인관계, 운동 기술 발달</td>
+</tr>
+<tr>
+  <td>성기기</td>
+  <td>상호 호혜적 관계, 사랑과 일의 능력을 갖춘 성인 성격</td>
+</tr>
+</tbody>
+</table>
+<p>양육자가 쾌감 추구 행동을 허용하거나 간섭하는 과정에서 갈등이 발생하고, 이전 단계의 경험이 이후 성격에 영향을 준다는 역사적 이론이다. <strong>고착(fixation)</strong> : 특정 발달 단계에 심리적으로 머무르는 것. <strong>퇴행</strong> : 스트레스나 갈등 시 이전 발달 단계로 돌아가는 것.</p>
+<p><strong>프로이트 이론의 비판:</strong> 실증적 증거와 검증 가능한 예측이 부족하다. 발생한 일을 사후적으로 해석하는 데 그치기 쉬워 과학적으로 검증하기 어렵다는 설명을 교수님이 제시했다.</p>
+</div></article><h3 class="lesson" id="w10l2">2차시 · 기존 정리</h3><article class="concept" id="c51" data-stars="2" data-week="10"><header class="concepthead"><div><span class="num">51</span><h4>인본주의적 접근과 실존주의적 접근</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c51" aria-label="인본주의적 접근과 실존주의적 접근 학습 완료"> 완료</label></header><div class="content"><p>두 접근 모두 인간을 자신의 삶을 선택하고 만들어 나가는 주체로 바라본다. 그러나 강조하는 지점은 서로 다르다.</p>
+<table>
+<thead>
+<tr>
+  <th>인본주의적 접근</th>
+  <th>실존주의적 접근</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>인간 본성에 대한 긍정적 관점</td>
+  <td>인간에게 주어진 존재 조건에 주목</td>
+</tr>
+<tr>
+  <td>선천적인 성장 잠재력</td>
+  <td>삶의 의미 추구</td>
+</tr>
+<tr>
+  <td>자아실현</td>
+  <td>자유로운 선택과 책임</td>
+</tr>
+<tr>
+  <td>환경에 의한 성장의 촉진과 차단</td>
+  <td>죽음의 불가피성과 실존적 불안</td>
+</tr>
+</tbody>
+</table>
+</div></article><article class="concept" id="c52" data-stars="0" data-week="10"><header class="concepthead"><div><span class="num">52</span><h4>자아실현과 매슬로우의 욕구 이론</h4></div><label class="check"><input type="checkbox" data-check="c52" aria-label="자아실현과 매슬로우의 욕구 이론 학습 완료"> 완료</label></header><div class="content"><p><strong>자아실현 경향성(self-actualization)</strong> : 자신이 타고난 잠재력을 실현하고자 하는 인간의 동기.</p>
+<div class="viz"><div class="pyramid"><div style="width:32%;background:#215b80;color:white">자아실현</div><div style="width:46%;background:#377c9b;color:white">존중 욕구</div><div style="width:61%;background:#63a1ac;color:white">소속과 사랑</div><div style="width:77%;background:#b0d2d4;color:#173d43">안전 욕구</div><div style="width:94%;background:#d1e6e5;color:#173d43">생리적 욕구</div></div></div><p>매슬로우는 기본적인 욕구가 충족되어야 상위 수준의 심리적 욕구가 나타날 수 있다고 보았다. 인본주의적 접근에서는 개인의 잠재력이 환경에 의해 촉진되거나 차단되는 과정에서 성격의 차이가 발생할 수 있다고 설명한다.</p>
+</div></article><article class="concept" id="c53" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">53</span><h4>충일감(몰입, Flow)</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c53" aria-label="충일감(몰입, Flow) 학습 완료"> 완료</label></header><div class="content"><p>10주차 2차시에서 교수님이 특히 길게 설명한 개념 중 하나이다. <strong>충일감(flow)</strong> : 자신의 능력과 과제의 난이도가 적절하게 일치하여 에너지가 충만하고 과제에 완전히 집중하는 심리 상태.</p>
+<div class="viz"><div id="flow-widget"><svg viewBox="0 0 540 250"><path d="M55 15 H510 V210 H55Z" fill="var(--panel)"/><path d="M55 15 H445 L55 180Z" fill="#eac2a8" opacity=".65"/><path d="M115 210 H510 V45Z" fill="#abc8e9" opacity=".65"/><path d="M55 210 V180 L445 15 H510 V45 L115 210Z" fill="#a4d8c5" opacity=".9"/><path d="M55 15 V210 H510" class="axis"/><text x="155" y="48">불안·스트레스</text><text x="390" y="176">지루함</text><text x="278" y="114" text-anchor="middle" transform="rotate(-23 278 114)">몰입</text><text x="282" y="239" text-anchor="middle">개인의 능력</text><text x="18" y="115" transform="rotate(-90 18 115)" text-anchor="middle">과제 난이도</text><circle id="flow-dot" cx="282" cy="93" r="8" fill="#fff" stroke="#235ba3" stroke-width="4"/></svg><div class="sliderline"><label for="ability">개인의 능력 <output id="ability-val">5</output></label><input type="range" min="0" max="10" value="5" id="ability"></div><div class="sliderline"><label for="challenge">과제 난이도 <output id="challenge-val">6</output></label><input type="range" min="0" max="10" value="6" id="challenge"></div><p id="flow-result" class="feedback"></p></div><div class="caption">교육용 모형 · 임상적 측정 기준 아님</div></div><table>
+<thead>
+<tr>
+  <th>능력과 난이도의 관계</th>
+  <th>심리 상태</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>능력 &gt; 과제 난이도</td>
+  <td>지루함</td>
+</tr>
+<tr>
+  <td>능력 ≈ 과제 난이도</td>
+  <td>충일감·몰입</td>
+</tr>
+<tr>
+  <td>능력 &lt; 과제 난이도</td>
+  <td>불안감·스트레스</td>
+</tr>
+</tbody>
+</table>
+<p>교수님은 자신의 능력보다 조금 더 높은 수준의 도전적인 과제가 성취감과 몰입을 경험하는 데 도움이 된다고 설명했다. 특히 <strong>몰입은 자기 자신을 잊어버리고 자의식 없이 과제에 집중하는 것</strong>이라는 정의를 반복했다.</p>
+</div></article><article class="concept" id="c54" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">54</span><h4>실존주의적 접근</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c54" aria-label="실존주의적 접근 학습 완료"> 완료</label></header><div class="content"><p>실존주의적 접근은 인간이 자신의 존재 조건 앞에서 내리는 선택과 결정을 통해 성격이 형성된다고 본다. <strong>실존적 불안(existential anxiety)</strong> : 자신의 존재가 영원하지 않다는 사실, 삶의 의미를 발견해야 한다는 문제, 자유로운 선택에 대한 책임 등에서 발생하는 불안.</p>
+<p>교수님은 실존적 불안을 없애거나 인간의 존재 조건을 부정하려 하기보다 <strong>그 조건을 그대로 받아들이는 것</strong>이 건강한 방향이라는 점을 강조했다. 무조건적 긍정적 존중을 제공하는 지지적인 인간관계는 이러한 불안을 수용하는 데 도움이 될 수 있다.</p>
+</div></article><article class="concept" id="c55" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">55</span><h4>사회인지적 접근</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c55" aria-label="사회인지적 접근 학습 완료"> 완료</label></header><div class="content"><p>성격을 개인이 일상생활에서 접하는 상황을 어떻게 인식하고 해석하며, 그 상황에 대응하여 어떻게 행동하는지를 중심으로 설명하는 접근이다.</p>
+<div class="viz"><div class="chain"><span>과거 경험</span><span class="arr">→</span><span>현재 상황에 대한 개인적 해석</span><span class="arr">→</span><span>목표 및 기대에 따른 행동</span></div></div><p>객관적으로 동일한 상황에 놓이더라도 개인의 과거 경험이 다르면 그 상황을 서로 다르게 해석할 수 있다. 따라서 행동에도 차이가 발생한다.</p>
+</div></article><article class="concept" id="c56" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">56</span><h4>인간-상황 논쟁</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c56" aria-label="인간-상황 논쟁 학습 완료"> 완료</label></header><div class="content"><p>월터 미셸(Walter Mischel)은 성격검사로 측정한 개인의 성격 특성이 실제 행동을 언제나 잘 예측하는 것은 아니라고 주장했다. 개인의 행동을 결정하는 것이 성격 특성인지, 주어진 상황인지에 관한 논쟁이다.</p>
+<table>
+<thead>
+<tr>
+  <th>강한 상황</th>
+  <th>약한 상황</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>사회적 규범과 행동에 대한 요구가 강함</td>
+  <td>행동에 대한 사회적 제약이 약함</td>
+</tr>
+<tr>
+  <td>개인의 성격 차이가 행동에 덜 드러남</td>
+  <td>개인의 성격 차이가 행동에 잘 드러남</td>
+</tr>
+<tr>
+  <td>예: 장례식장</td>
+  <td>예: 자유로운 일상생활</td>
+</tr>
+</tbody>
+</table>
+<p>외향적이고 활발한 사람도 장례식장에서는 조용하게 행동할 수 있다. 즉, 행동을 예측할 때 개인의 성격뿐 아니라 상황을 함께 고려해야 한다.</p>
+</div></article><article class="concept" id="c57" data-stars="2" data-week="10"><header class="concepthead"><div><span class="num">57</span><h4>개인적 구성 개념</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c57" aria-label="개인적 구성 개념 학습 완료"> 완료</label></header><div class="content"><p><strong>개인적 구성 개념(personal construct)</strong> : 개인이 자신이 경험하는 상황의 의미를 해석하는 데 사용하는 잣대. 동일한 상황에서 다른 행동이 나타나는 이유는 각 개인이 상황을 해석하는 방식이 서로 다르기 때문이다. 개인적 구성 개념의 차이는 성격의 차이를 설명하는 핵심 요인이 될 수 있다.</p>
+</div></article><article class="concept" id="c58" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">58</span><h4>개인적 목표와 기대 — 통제 소재</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c58" aria-label="개인적 목표와 기대 — 통제 소재 학습 완료"> 완료</label></header><div class="content"><p><strong>성과 기대(outcome expectancy)</strong> : 자신이 특정 행동을 했을 때 발생할 결과에 대한 예상. <strong>통제 소재(locus of control)</strong> : 자신의 행동에 따른 결과나 보상에 대한 통제력이 어디에 있다고 생각하는지를 나타내는 인식 경향.</p>
+<table>
+<thead>
+<tr>
+  <th>내적 통제 소재</th>
+  <th>외적 통제 소재</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>결과를 자신의 행동과 노력으로 통제할 수 있다고 생각</td>
+  <td>결과가 운, 환경, 타인 등에 의해 결정된다고 생각</td>
+</tr>
+<tr>
+  <td>예: 공부를 열심히 해서 좋은 성적을 얻었다.</td>
+  <td>예: 운 좋게 쉬운 문제가 나와서 좋은 성적을 얻었다.</td>
+</tr>
+</tbody>
+</table>
+<p>교수님은 통제 소재를 설명하며 결과를 자신이 만들어 낼 수 있다고 보는지, 그렇지 않다고 보는지 반복해서 구분했다.</p>
+</div></article><article class="concept" id="c59" data-stars="2" data-week="10"><header class="concepthead"><div><span class="num">59</span><h4>자기(Self)와 반성적 사고</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c59" aria-label="자기(Self)와 반성적 사고 학습 완료"> 완료</label></header><div class="content"><p>약 18개월이 되면 거울 속에 비친 모습이 자기 자신임을 인식할 수 있다. <strong>반성적 사고</strong> : 자기 자신의 생각, 감정, 행동에 주의를 기울이고 자신을 사고의 대상으로 삼는 것. 여기서 반성이란 잘못된 행동에 대한 후회가 아니라 자기 자신을 돌아보고 인식하는 사고를 의미한다.</p>
+</div></article><article class="concept" id="c60" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">60</span><h4>자기개념과 자기확증</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c60" aria-label="자기개념과 자기확증 학습 완료"> 완료</label></header><div class="content"><p><strong>자기개념(self-concept)</strong> : 자신의 행동, 성격 특성 및 기타 개인적 특징에 대한 인식이 체계화된 지식. 사회적 경험을 통해 형성되며 이후 자신의 행동에 영향을 미친다.</p>
+<table>
+<thead>
+<tr>
+  <th>구성 방식</th>
+  <th>의미</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>자기서사</td>
+  <td>자신의 과거와 경험을 해석하여 구성한 이야기</td>
+</tr>
+<tr>
+  <td>추상적인 성격 특성</td>
+  <td>자신이 어떤 사람인지에 대한 일반적 인식</td>
+</tr>
+</tbody>
+</table>
+<p>예를 들어 나는 어릴 때부터 새로운 것에 도전해 왔다는 것은 자기서사에 해당하고, 나는 도전적인 사람이라는 것은 추상적 성격 특성에 해당한다. <strong>자기확증(self-verification)</strong> : 기존의 자기개념을 지지하는 증거를 찾으려는 성향. 자기확증은 다양한 상황에서 자신의 행동을 일관되게 유지하도록 하는 역할을 한다.</p>
+</div></article><article class="concept" id="c61" data-stars="3" data-week="10"><header class="concepthead"><div><span class="num">61</span><h4>자존감</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c61" aria-label="자존감 학습 완료"> 완료</label></header><div class="content"><p><strong>자존감(self-esteem)</strong> : 자기 자신을 좋아하고, 가치 있게 여기며, 수용하는 정도. 자존감은 자신을 비교하는 대상이 누구인지에 따라 영향을 받을 수 있다. 실제의 자기와 자신이 바라는 모습 사이의 차이를 인식하면 불안감과 초조감을 경험할 수 있다.</p>
+<div class="viz"><div class="chain"><span>사회적 지위 · 소속감 · 안정감 ↔ 자존감과 상관</span></div></div><p>교수님은 자존감과 세 요인 사이에 상관관계가 나타난다는 것이 반드시 자존감이 그 요인들의 원인이라는 뜻은 아니라고 반복해서 강조했다. 세 번째 요인은 PPT에서 안정감, 교수님 발화에서는 안전감으로 표현되었다. <strong>로젠스버그의 자존감 척도</strong>는 10개 문항으로 구성된 자기보고식 자존감 측정 도구이다.</p>
+</div></article><article class="concept" id="c62" data-stars="2" data-week="10"><header class="concepthead"><div><span class="num">62</span><h4>자기봉사 편향과 자기애</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c62" aria-label="자기봉사 편향과 자기애 학습 완료"> 완료</label></header><div class="content"><p><strong>자기봉사 편향(self-serving bias)</strong> : 성공은 자신의 능력과 노력 덕분이라고 생각하고, 실패는 자신의 책임이 아닌 외부의 탓으로 돌리려는 경향.</p>
+<table>
+<thead>
+<tr>
+  <th>상황</th>
+  <th>자기봉사 편향의 예</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>시험을 잘 봄</td>
+  <td>내가 열심히 공부했기 때문</td>
+</tr>
+<tr>
+  <td>시험을 못 봄</td>
+  <td>교수님이 문제를 이상하게 출제했기 때문</td>
+</tr>
+</tbody>
+</table>
+<p><strong>자기애(narcissism)</strong> : 자신을 대단한 사람으로 여기고 타인이 자신을 경탄하기를 바라며, 타인을 이용하려는 성격 특성. 자존감이 높은 것과 자기애가 강한 것은 동일한 개념이 아니다.</p>
+</div></article><article class="concept" id="c63" data-stars="0" data-week="10"><header class="concepthead"><div><span class="num">63</span><h4>자기 관련 개념 최종 구분</h4></div><label class="check"><input type="checkbox" data-check="c63" aria-label="자기 관련 개념 최종 구분 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>개념</th>
+  <th>핵심</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>자기개념</td>
+  <td>나는 어떤 사람인가?</td>
+</tr>
+<tr>
+  <td>자기서사</td>
+  <td>나는 어떤 삶을 살아왔다고 생각하는가?</td>
+</tr>
+<tr>
+  <td>자존감</td>
+  <td>나는 나를 얼마나 가치 있게 여기는가?</td>
+</tr>
+<tr>
+  <td>자기확증</td>
+  <td>기존의 나에 대한 인식을 확인하려는 경향</td>
+</tr>
+<tr>
+  <td>자기봉사 편향</td>
+  <td>자신에게 유리하게 성공과 실패를 해석하는 경향</td>
+</tr>
+<tr>
+  <td>자기애</td>
+  <td>과도한 자기 중요성 및 타인의 경탄 추구</td>
+</tr>
+</tbody>
+</table>
+</div></article></section><section class="week" id="w11" data-week="11"><header class="weekhead"><span>WEEK 11</span><h2>11주차 — 제12장 사회심리학</h2></header><h3 class="lesson" id="w11l1">1차시</h3><article class="concept" id="c64" data-stars="0" data-week="11"><header class="concepthead"><div><span class="num">64</span><h4>사회심리학의 정의</h4></div><label class="check"><input type="checkbox" data-check="c64" aria-label="사회심리학의 정의 학습 완료"> 완료</label></header><div class="content"><p><strong>사회심리학(social psychology)</strong> : 사회성의 원인과 결과를 연구하는 심리학 분야. 집단 속에서 개인이 어떻게 사고하고 행동하는지, 사람들이 서로 어떻게 영향을 주고받는지를 연구한다.</p>
+<table>
+<thead>
+<tr>
+  <th>연구 분야</th>
+  <th>주요 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>대인 상호작용</td>
+  <td>공격, 협동, 이타 행동</td>
+</tr>
+<tr>
+  <td>대인 매력</td>
+  <td>상대자 선택, 매력, 사랑</td>
+</tr>
+<tr>
+  <td>대인 지각</td>
+  <td>타인의 특성과 행동에 대한 추론</td>
+</tr>
+<tr>
+  <td>대인 영향</td>
+  <td>설득, 집단 압력, 권위에 대한 복종</td>
+</tr>
+</tbody>
+</table>
+</div></article><article class="concept" id="c65" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">65</span><h4>사회성의 진화론적 관점</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c65" aria-label="사회성의 진화론적 관점 학습 완료"> 완료</label></header><div class="content"><p>교수님이 사회심리학 전반에 걸쳐 가장 반복적으로 언급하는 내용은 <strong>생존과 번식</strong>이다. 인간의 사회적 행동을 진화론적 관점에서 이해할 때 생존과 번식에 어떠한 적응적 가치가 있었는지를 고려해야 한다.</p>
+<div class="viz"><div class="chain"><span>생존과 번식</span><span class="arr">→</span><span>제한된 자원</span><span class="arr">→</span><span>공격 / 협동</span></div></div><p>인간은 사회적 관계를 통해 생존에 필요한 도움을 얻을 수 있지만, 집단 내 경쟁이나 갈등으로 인해 비용을 치르기도 한다. 사회적 고립은 심리적 안녕감뿐 아니라 신체적 건강에도 부정적인 영향을 미친다.</p>
+</div></article><article class="concept" id="c66" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">66</span><h4>공격 행동</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c66" aria-label="공격 행동 학습 완료"> 완료</label></header><div class="content"><p><strong>공격(aggression)</strong> : 타인에게 해를 가하는 행동. <strong>욕구불만-공격 가설(frustration-aggression hypothesis)</strong> : 개인이 자신의 목표를 달성하는 과정에서 방해받을 때 공격 행동이 나타날 수 있다는 원리.</p>
+<table>
+<thead>
+<tr>
+  <th>구분</th>
+  <th>선제적 공격</th>
+  <th>반응적 공격</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>발생 원인</td>
+  <td>목표 달성</td>
+  <td>부정적 감정</td>
+</tr>
+<tr>
+  <td>계획성</td>
+  <td>계획적</td>
+  <td>충동적</td>
+</tr>
+<tr>
+  <td>이득과 비용</td>
+  <td>이득이 비용보다 클 때</td>
+  <td>비용이 이득보다 커도 발생</td>
+</tr>
+<tr>
+  <td>분노 필요 여부</td>
+  <td>반드시 필요하지 않음</td>
+  <td>부정적 감정과 관련</td>
+</tr>
+<tr>
+  <td>예시</td>
+  <td>이익을 얻기 위해 계획적으로 타인을 위협</td>
+  <td>화가 나서 주변 사람에게 화풀이</td>
+</tr>
+</tbody>
+</table>
+<p>특히 반응적 공격은 부정적 감정을 유발한 원인과 관계없는 대상에게도 나타날 수 있다.</p>
+</div></article><article class="concept" id="c67" data-stars="0" data-week="11"><header class="concepthead"><div><span class="num">67</span><h4>공격 행동에 영향을 미치는 요인</h4></div><label class="check"><input type="checkbox" data-check="c67" aria-label="공격 행동에 영향을 미치는 요인 학습 완료"> 완료</label></header><div class="content"><p>공격 행동은 환경적·생물학적·문화적 요인의 영향을 받는다. <strong>환경적 요인:</strong> 기온이 높아질수록 실외에서 공격적 사건이 증가하는 경향이 관찰되었다. 다만 상관연구 결과이므로 기온이 직접적인 원인이라고 확정할 수는 없다. <strong>생물학적 요인:</strong> 테스토스테론은 대인 갈등에서 상대를 제압할 수 있다는 자신감, 도발에 대한 민감성 등에 영향을 줄 수 있다.</p>
+<div class="viz"><div class="bars"><div class="bar-row"><span>위약 집단</span><div class="bar-bg"><div style="width:43%;background:#3074bd"></div></div><b>43%</b></div><div class="bar-row"><span>테스토스테론 집단</span><div class="bar-bg"><div style="width:51%;background:#be6332"></div></div><b>51%</b></div></div><div class="caption">무서운 표정으로 판단하기까지 필요한 변화 비율 · 이전 강의 정리 기준</div></div><p>테스토스테론 집단은 상대방의 표정이 더 위협적으로 변화한 이후에야 무서운 표정이라고 판단했다.</p>
+</div></article><article class="concept" id="c68" data-stars="0" data-week="11"><header class="concepthead"><div><span class="num">68</span><h4>공격 행동의 성별 차이</h4></div><label class="check"><input type="checkbox" data-check="c68" aria-label="공격 행동의 성별 차이 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>공격 유형</th>
+  <th>강의에서 제시된 평균적 경향</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>신체적 공격</td>
+  <td>남성 &gt; 여성</td>
+</tr>
+<tr>
+  <td>언어적 공격</td>
+  <td>남성 ≈ 여성</td>
+</tr>
+<tr>
+  <td>사이버폭력</td>
+  <td>남성 ≈ 여성</td>
+</tr>
+<tr>
+  <td>따돌림, 악성 소문 등 사회적 공격</td>
+  <td>여성 &gt; 남성</td>
+</tr>
+</tbody>
+</table>
+<p>교수님은 남성과 여성 모두 공격을 도구로 사용할 수 있지만, 공격을 표출하는 방식에는 차이가 있을 수 있다고 설명했다. 이는 집단 평균에 관한 설명이지 모든 남성과 여성에게 적용되는 절대적인 특성이 아니다.</p>
+</div></article><article class="concept" id="c69" data-stars="2" data-week="11"><header class="concepthead"><div><span class="num">69</span><h4>문화와 공격 행동</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c69" aria-label="문화와 공격 행동 학습 완료"> 완료</label></header><div class="content"><p>공격 행동은 생물학적 요인뿐 아니라 사회화와 문화의 영향을 받는다. 강의에서는 미국 남부와 북부 문화를 비교한 연구를 소개했다.</p>
+<table>
+<thead>
+<tr>
+  <th>남부 문화</th>
+  <th>북부 문화</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>명예와 지위를 강조하는 문화</td>
+  <td>제도적 갈등 해결을 강조</td>
+</tr>
+<tr>
+  <td>자신의 명예에 대한 모욕에 직접 대응하도록 학습</td>
+  <td>갈등을 경찰 등 관계기관을 통해 해결하도록 학습</td>
+</tr>
+</tbody>
+</table>
+<p>모욕을 당한 이후 남부 출신 참가자가 북부 출신 참가자보다 공격적인 반응을 보이는 경향이 나타났다. 공격 행동이 허용되거나 장려되는 문화에서는 공격 행동의 발생 가능성이 커질 수 있다.</p>
+</div></article><article class="concept" id="c70" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">70</span><h4>협동</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c70" aria-label="협동 학습 완료"> 완료</label></header><div class="content"><p><strong>협동(cooperation)</strong> : 둘 이상의 사람들이 함께 행동하여 상호 호혜적인 이익을 얻는 것. 협동을 통해 혼자 행동할 때보다 많은 이익을 얻을 수 있지만, 상대방이 협동하지 않고 자신의 이익만 추구하면 손실을 입을 위험도 있다.</p>
+</div></article><article class="concept" id="c71" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">71</span><h4>죄수의 딜레마</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c71" aria-label="죄수의 딜레마 학습 완료"> 완료</label></header><div class="content"><p>협동의 이익과 위험성을 보여주는 대표적인 실험 모형이다. 교수님이 각각의 경우에 발생하는 결과를 하나씩 반복적으로 설명했다.</p>
+<div class="viz"><div id="prison"><p>각 셀은 A, B가 받는 징역 연수(작을수록 유리). 선택해 결과를 비교하세요.</p><table class="matrix"><thead><tr><th></th><th>B 협동</th><th>B 배신</th></tr></thead><tbody><tr><th>A 협동</th><td><button data-prison="1,1">1, 1</button></td><td><button data-prison="3,0">3, 0</button></td></tr><tr><th>A 배신</th><td><button data-prison="0,3">0, 3</button></td><td><button data-prison="2,2">2, 2</button></td></tr></tbody></table><p id="prison-result" class="feedback">둘 다 협동: 전체 손실이 최소.</p></div><div class="caption">이전 정리의 교육용 보수 행렬</div></div><p>둘 다 협동하면 전체적인 이익이 가장 크지만, 자신만 협동하고 상대방이 배신하면 가장 큰 손실을 입게 된다. <strong>핵심: 협동에는 상대방의 배신으로 인한 위험이 내재되어 있다.</strong></p>
+</div></article><article class="concept" id="c72" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">72</span><h4>집단과 편견</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c72" aria-label="집단과 편견 학습 완료"> 완료</label></header><div class="content"><p><strong>집단(group)</strong> : 다른 사람들과 구별되는 공통적인 특징을 가지고 있는 사람들의 집합체. <strong>편견(prejudice)</strong> : 특정 개인이 소속되어 있는 집단에 근거하여 그 개인에 대해 가지는 긍정적 또는 부정적 평가. 사람들은 자신의 집단에 속한 사람에게 더 호의적으로 행동하는 경향이 있다. 심지어 의미 없는 기준에 따라 무작위로 집단을 나누더라도 자기 집단의 구성원에게 더 잘해 주는 현상이 나타날 수 있다. 이러한 집단 내 신뢰와 호의는 협동 과정에서 발생하는 위험을 줄여 주는 역할을 할 수 있다.</p>
+</div></article><h3 class="lesson" id="w11l2">2차시</h3><article class="concept" id="c73" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">73</span><h4>집단 의사결정의 세 가지 문제</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c73" aria-label="집단 의사결정의 세 가지 문제 학습 완료"> 완료</label></header><div class="content"><p>11주차 1차시 마지막과 2차시 시작 부분에서 연속으로 다룬 내용이다.</p>
+<table>
+<thead>
+<tr>
+  <th>개념</th>
+  <th>정의</th>
+  <th>예시</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>공통 지식 효과</td>
+  <td>구성원 모두가 공유하는 정보에 집중하는 현상</td>
+  <td>전문가 한 명만 알고 있는 중요한 정보가 무시됨</td>
+</tr>
+<tr>
+  <td>집단 극화</td>
+  <td>집단 토론 이후 기존 의견이 더욱 극단적으로 변하는 현상</td>
+  <td>약한 찬성 의견이 강력한 찬성으로 변화</td>
+</tr>
+<tr>
+  <td>집단 사고</td>
+  <td>집단의 결속과 합의를 유지하기 위해 반대 의견을 억제하는 현상</td>
+  <td>잘못된 결정을 알고도 분위기를 깨지 않기 위해 침묵</td>
+</tr>
+</tbody>
+</table>
+<p>세 개념을 구분하는 기준은 각각 <strong>정보의 공유 여부, 의견의 극단화, 반대 의견의 억제</strong>이다.</p>
+</div></article><article class="concept" id="c74" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">74</span><h4>집단 속에서 나타나는 문제 행동</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c74" aria-label="집단 속에서 나타나는 문제 행동 학습 완료"> 완료</label></header><div class="content"><p>혼자 있을 때는 하지 않을 행동도 집단 속에서는 과감하게 나타날 수 있다. 이를 설명하는 두 가지 핵심 개념이 있다.</p>
+<table>
+<thead>
+<tr>
+  <th>자아 정체성 망각</th>
+  <th>책임감 분산</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>개인으로서의 정체성과 가치관이 약해짐</td>
+  <td>자신의 행동에 대한 책임이 여러 사람에게 분산됨</td>
+</tr>
+<tr>
+  <td>자신을 잊어버림</td>
+  <td>다른 사람도 책임이 있다고 생각</td>
+</tr>
+<tr>
+  <td>개인적 규범의 영향 감소</td>
+  <td>개인적 책임 의식 감소</td>
+</tr>
+</tbody>
+</table>
+<p>책임감 분산은 집단적인 공격 행동뿐 아니라 이타 행동의 감소도 설명할 수 있다. 예를 들어 길거리에 쓰러진 사람이 있을 때 주변에 다른 사람이 많으면 누군가 도와줄 것이라고 생각하여 직접 도움을 주지 않을 가능성이 생긴다.</p>
+</div></article><article class="concept" id="c75" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">75</span><h4>이타 행동</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c75" aria-label="이타 행동 학습 완료"> 완료</label></header><div class="content"><p><strong>이타 행동(altruism)</strong> : 자신의 손실을 감수하면서 다른 사람을 이롭게 하는 행동. 인간의 생존과 번식을 중시하는 진화론적 관점에서는 자신의 이익을 포기하면서 타인을 돕는 행동이 왜 나타나는지 설명할 필요가 있다.</p>
+<table>
+<thead>
+<tr>
+  <th>구분</th>
+  <th>친족 선택</th>
+  <th>상호적 이타 행동</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>도움의 대상</td>
+  <td>유전자를 공유하는 친족</td>
+  <td>친족이 아니어도 가능</td>
+</tr>
+<tr>
+  <td>적응적 가치</td>
+  <td>공유하는 유전자의 생존 가능성 증가</td>
+  <td>미래에 도움을 돌려받을 가능성 증가</td>
+</tr>
+<tr>
+  <td>핵심</td>
+  <td>유전자 공유</td>
+  <td>호혜성</td>
+</tr>
+</tbody>
+</table>
+<p><strong>친족 선택(kin selection)</strong> : 자신과 유전자를 공유하는 친족을 도움으로써 해당 유전자가 후대에 전달될 가능성을 높이는 진화의 과정. 교수님은 인간이 가족을 도울 때 의식적으로 자신의 유전자 보존을 계산한다는 뜻이 아니라는 점을 강조했다. <strong>상호적 이타 행동(reciprocal altruism)</strong> : 미래에 보답받을 가능성이나 기대를 바탕으로 타인을 이롭게 하는 행동. 문화에 따라 개인의 이익과 다수의 이익을 평가하는 방식에도 차이가 나타날 수 있다.</p>
+</div></article><article class="concept" id="c76" data-stars="0" data-week="11"><header class="concepthead"><div><span class="num">76</span><h4>대인 매력과 성적 상대자의 선택</h4></div><label class="check"><input type="checkbox" data-check="c76" aria-label="대인 매력과 성적 상대자의 선택 학습 완료"> 완료</label></header><div class="content"><p>진화론적 접근에서는 성적 상대자의 선택이 생존과 번식에 영향을 미치므로 상대방을 선택하는 방식에도 적응적 가치가 있다고 설명한다. 강의에서는 임신·출산에 따르는 비용과 위험의 차이 등을 근거로 여성이 성적 상대자를 더욱 까다롭게 선택하는 경향을 설명했다. 장기적인 배우자를 선택하는 상황에서는 남성 역시 까다롭게 상대방을 선택할 수 있다고 덧붙였다. 이는 강의에서 제시한 진화론적 설명이며 개인 모두의 행동을 결정하는 법칙은 아니다.</p>
+</div></article><article class="concept" id="c77" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">77</span><h4>대인 매력을 결정하는 세 가지 요인</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c77" aria-label="대인 매력을 결정하는 세 가지 요인 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>요인</th>
+  <th>주요 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>상황적 요인</td>
+  <td>가까움, 친숙함</td>
+</tr>
+<tr>
+  <td>신체적 요인</td>
+  <td>체형, 대칭성, 나이</td>
+</tr>
+<tr>
+  <td>심리적 요인</td>
+  <td>유사성</td>
+</tr>
+</tbody>
+</table>
+<p><strong>단순 접촉 효과(mere exposure effect)</strong> : 특정 대상과 반복적으로 접촉할수록 그 대상에 대한 호감이 증가하는 경향.</p>
+<div class="viz"><svg role="img" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg"><path d="M55 15 V175 H520" class="axis"/><text x="288" y="208" text-anchor="middle">접촉 횟수</text><text x="17" y="95" transform="rotate(-90 17 95)" text-anchor="middle">호감도</text><path d="M60 158 Q150 58 250 40 T510 25" fill="none" stroke="#18836d" stroke-width="3.5" stroke-linecap="round"/><text x="340" y="54" fill="#18836d">호감 증가</text></svg><div class="caption">개념도 · 실제 측정값 아님</div></div><p><strong>유사성(similarity)</strong> : 자신과 성격, 태도, 신념, 가치관, 능력 등이 유사한 상대방에게 더 큰 매력을 느끼는 경향이다. 교수님은 심리적 요인 중 유사성을 가장 중요하게 설명했다.</p>
+</div></article><article class="concept" id="c78" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">78</span><h4>열정적 사랑과 동반자적 사랑</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c78" aria-label="열정적 사랑과 동반자적 사랑 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>열정적 사랑</th>
+  <th>동반자적 사랑</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>강렬한 감정과 성적 매력</td>
+  <td>애정, 친밀감, 신뢰</td>
+</tr>
+<tr>
+  <td>비교적 빠르게 발생</td>
+  <td>비교적 천천히 형성</td>
+</tr>
+<tr>
+  <td>시간이 지나며 감소할 수 있음</td>
+  <td>시간이 지나면서 성장 가능</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><svg role="img" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg"><path d="M55 15 V175 H520" class="axis"/><text x="288" y="208" text-anchor="middle">시간</text><text x="17" y="95" transform="rotate(-90 17 95)" text-anchor="middle">사랑 강도</text><path d="M60 164 C100 -25 174 0 240 80 S430 155 510 156" fill="none" stroke="#be6332" stroke-width="3.5" stroke-linecap="round"/><text x="153" y="44" fill="#be6332">열정적 사랑</text><path d="M60 165 C170 165 225 90 305 68 S430 35 510 27" fill="none" stroke="#3074bd" stroke-width="3.5" stroke-linecap="round"/><text x="374" y="24" fill="#3074bd">동반자적 사랑</text></svg><div class="caption">개념도 · 실제 측정값 아님</div></div><p>교수님은 지속적인 관계를 위해서는 신체적 매력뿐 아니라 동반자적 사랑이 중요하며, 상대방에 대한 애정, 신뢰, 존경 등이 필요하다고 설명했다.</p>
+</div></article><article class="concept" id="c79" data-stars="0" data-week="11"><header class="concepthead"><div><span class="num">79</span><h4>대인 지각과 사회인지</h4></div><label class="check"><input type="checkbox" data-check="c79" aria-label="대인 지각과 사회인지 학습 완료"> 완료</label></header><div class="content"><p><strong>사회인지(social cognition)</strong> : 다른 사람에 대해 알아가는 과정. 타인의 생각, 감정, 욕구, 능력, 의도 등을 직접 확인하기는 어렵기 때문에 사람들은 주로 두 가지 정보를 통해 이를 추론한다.</p>
+<table>
+<thead>
+<tr>
+  <th>사회적 범주</th>
+  <th>개인적 행동</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>상대방이 속한 집단에 대한 정보</td>
+  <td>상대방이 실제로 보이는 행동</td>
+</tr>
+<tr>
+  <td>고정관념화와 관련</td>
+  <td>행동에 근거한 추론과 관련</td>
+</tr>
+</tbody>
+</table>
+</div></article><article class="concept" id="c80" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">80</span><h4>고정관념화</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c80" aria-label="고정관념화 학습 완료"> 완료</label></header><div class="content"><p><strong>고정관념화(stereotyping)</strong> : 상대방이 속한 범주에 대한 지식을 근거로 그 개인의 특성을 추론하는 과정. 고정관념은 반드시 부정적일 필요는 없다. 제한된 정보를 바탕으로 다른 사람을 신속하게 판단할 수 있게 해 준다는 점에서 유용할 수 있다. 그러나 범주에 대한 정보를 개인에게 무분별하게 적용하면 오류가 발생할 수 있다.</p>
+<table>
+<thead>
+<tr>
+  <th>고정관념의 네 가지 속성</th>
+  <th>의미</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>부정확성</td>
+  <td>실제로 존재하지 않는 관계를 존재한다고 생각할 수 있음</td>
+</tr>
+<tr>
+  <td>남용 가능성</td>
+  <td>집단의 특성을 모든 개인에게 그대로 적용할 수 있음</td>
+</tr>
+<tr>
+  <td>자가 지속성</td>
+  <td>기존 고정관념을 확인하고 강화하는 경향</td>
+</tr>
+<tr>
+  <td>자동성</td>
+  <td>의식적인 의지와 무관하게 자동적으로 작동할 수 있음</td>
+</tr>
+</tbody>
+</table>
+</div></article><article class="concept" id="c81" data-stars="2" data-week="11"><header class="concepthead"><div><span class="num">81</span><h4>없는 관계가 있는 것으로 보이는 현상</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c81" aria-label="없는 관계가 있는 것으로 보이는 현상 학습 완료"> 완료</label></header><div class="content"><p>실제로 두 집단의 부정적 행동 비율이 같더라도 소수집단과 부정적인 행동 사이에 관계가 있다고 잘못 판단할 수 있다. 다음은 이해를 위한 예시이다(실제 실험 수치 아님).</p>
+<table>
+<thead>
+<tr>
+  <th>구분</th>
+  <th>긍정적 행동</th>
+  <th>부정적 행동</th>
+  <th>부정적 행동 비율</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>다수집단 A</td>
+  <td>80건</td>
+  <td>20건</td>
+  <td>20%</td>
+</tr>
+<tr>
+  <td>소수집단 B</td>
+  <td>20건</td>
+  <td>5건</td>
+  <td>20%</td>
+</tr>
+</tbody>
+</table>
+<p>두 집단의 부정적 행동 비율은 동일하다. 그러나 소수집단의 구성원이 부정적 행동을 하는 드문 사례가 더 인상적으로 기억되면서, 소수집단이 부정적 행동을 더 많이 한다는 잘못된 관계를 형성할 수 있다. 이러한 현상은 <strong>착각상관(illusory correlation)</strong> 으로 이해할 수 있다.</p>
+</div></article><article class="concept" id="c82" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">82</span><h4>범주 내 변산성의 과소평가</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c82" aria-label="범주 내 변산성의 과소평가 학습 완료"> 완료</label></header><div class="content"><p><strong>범주 내 변산성 과소평가</strong> : 사람들을 특정 집단으로 분류하면 그 집단 내부의 개인차를 실제보다 작게 판단하는 현상.</p>
+<div class="viz"><div id="category"><div class="center"><button id="category-btn">범주 구분 표시</button></div><svg viewBox="0 0 540 190"><g id="cat-rect" visibility="hidden"><rect x="16" y="15" width="245" height="150" rx="8" fill="#3074bd" opacity=".1"/><rect x="279" y="15" width="245" height="150" rx="8" fill="#be6332" opacity=".1"/><text x="135" y="37" text-anchor="middle">집단 A</text><text x="400" y="37" text-anchor="middle">집단 B</text></g><rect class="cat-bar" x="30" y="125" width="22" height="30" rx="2" fill="#8996a4"/><rect class="cat-bar" x="96" y="115" width="22" height="40" rx="2" fill="#8996a4"/><rect class="cat-bar" x="162" y="105" width="22" height="50" rx="2" fill="#8996a4"/><rect class="cat-bar" x="228" y="95" width="22" height="60" rx="2" fill="#8996a4"/><rect class="cat-bar" x="294" y="85" width="22" height="70" rx="2" fill="#8996a4"/><rect class="cat-bar" x="360" y="75" width="22" height="80" rx="2" fill="#8996a4"/><rect class="cat-bar" x="426" y="65" width="22" height="90" rx="2" fill="#8996a4"/><rect class="cat-bar" x="492" y="55" width="22" height="100" rx="2" fill="#8996a4"/><path d="M15 155 H525" class="axis"/></svg><p id="category-result" class="feedback">각 막대의 크기는 일정하게 차이 난다.</p></div><div class="caption">범주가 제시되어도 실제 막대의 크기는 변하지 않음</div></div><p>집단 내 개인차가 크더라도 범주화하는 과정 자체가 개인 간 차이를 작게 느끼게 만들 수 있다. 이는 고정관념의 유용성을 과대평가하게 하는 원인이 된다.</p>
+</div></article><article class="concept" id="c83" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">83</span><h4>고정관념의 자가 지속</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c83" aria-label="고정관념의 자가 지속 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>개념</th>
+  <th>정의</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>지각 확증</td>
+  <td>자신이 보기를 기대하는 것을 보는 경향</td>
+</tr>
+<tr>
+  <td>행동 확증</td>
+  <td>타인에 대한 기대가 실제로 타인의 행동을 변화시키는 현상</td>
+</tr>
+<tr>
+  <td>고정관념 위협감</td>
+  <td>부정적 고정관념을 증명할 수 있다는 불안으로 수행이 떨어지는 현상</td>
+</tr>
+</tbody>
+</table>
+<p><strong>지각 확증(perceptual confirmation)</strong> : 동일한 농구 경기 중계 내용을 들려주더라도 선수에 대한 기존 고정관념에 따라 신체적 능력을 높게 평가하거나 경기 운영 능력을 높게 평가하는 차이가 나타날 수 있다. 즉, 동일한 행동을 기존 고정관념에 맞추어 다르게 해석하는 것이다.</p>
+<p><strong>행동 확증(behavioral confirmation)</strong> : 자기실현적 예언이라고도 한다. 상대방이 불친절할 것이라고 생각하여 차갑게 대하면 상대방도 실제로 불친절하게 반응할 수 있다.</p>
+<div class="viz"><div class="chain"><span>상대방에 대한 부정적 기대</span><span class="arr">→</span><span>상대방을 부정적으로 대함</span><span class="arr">→</span><span>상대의 실제 부정적 반응</span><span class="arr">→</span><span>기존 고정관념 강화</span></div></div><p><strong>고정관념 위협감(stereotype threat)</strong> : 자신이 속한 집단에 대한 부정적 고정관념을 의식하게 되면서, 자신이 그 고정관념을 증명하게 될까 봐 불안해지고 실제 수행이 낮아지는 현상이다. <strong>반드시 구분:</strong> 지각 확증은 내가 상대의 행동을 다르게 해석하는 것이고, 행동 확증은 상대방의 실제 행동이 달라지는 것이다. 고정관념 위협감은 부정적 고정관념의 대상이 된 사람의 불안과 수행 변화에 초점을 맞춘다.</p>
+</div></article><article class="concept" id="c84" data-stars="3" data-week="11"><header class="concepthead"><div><span class="num">84</span><h4>고정관념의 무의식화와 자동화</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c84" aria-label="고정관념의 무의식화와 자동화 학습 완료"> 완료</label></header><div class="content"><p>고정관념은 개인의 의식적인 의지와 무관하게 자동적으로 활성화될 수 있다. 고정관념을 사용하지 않으려고 지나치게 의식적으로 노력하면 오히려 해당 고정관념이 더 자주 떠오를 수도 있다. 교수님은 흰곰을 생각하지 말라고 하면 오히려 흰곰을 생각하게 되는 사례를 활용했다.</p>
+<p><strong>암묵적 연합 검사(IAT)</strong> : 두 개념을 얼마나 쉽게 연관 지어 처리하는지 측정하는 검사. 직접적인 자기보고를 통해 드러나지 않는 자동적 연합이나 편향을 확인하는 데 사용된다.</p>
+<p><strong>비디오 게임 실험:</strong> 참가자에게 서로 다른 인종의 인물이 총 또는 카메라를 들고 있는 장면을 짧게 제시하고 신속하게 판단하도록 했다. 판단에는 인물이 들고 있는 물건만 중요하지만, 실험 결과 인종에 따라 오류가 발생하는 양상에 차이가 나타났다. 이 실험은 고정관념이 명시적인 의식이나 의도와 무관하게 자동적으로 판단에 영향을 미칠 수 있음을 보여주는 사례로 소개되었다.</p>
+</div></article></section><section class="week" id="w12" data-week="12"><header class="weekhead"><span>WEEK 12</span><h2>12주차 — 제12장 사회심리학</h2></header><h3 class="lesson" id="w12l1">1차시 · 신규 추가</h3><article class="concept" id="c85" data-stars="2" data-week="12"><header class="concepthead"><div><span class="num">85</span><h4>고정관념의 부정적인 효과를 피하는 방법</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c85" aria-label="고정관념의 부정적인 효과를 피하는 방법 학습 완료"> 완료</label></header><div class="content"><p>고정관념이 자동적으로 작동한다고 해서 부정적인 효과가 피할 수 없는 것은 아니다. 일반적인 지식 전달이나 추상적인 교육보다 <strong>구체적인 행동 훈련, 고정관념의 대상이 되는 사람들과의 공동 과제</strong>가 효과적일 수 있다고 강의에서는 설명한다. 과학자들이 모든 해결책을 알고 있는 것은 아니다. (00:00)</p>
+</div></article><article class="concept" id="c86" data-stars="3" data-week="12"><header class="concepthead"><div><span class="num">86</span><h4>귀인 — 성향 귀인과 상황 귀인</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c86" aria-label="귀인 — 성향 귀인과 상황 귀인 학습 완료"> 완료</label></header><div class="content"><p><strong>귀인(attribution)</strong> : 사람이 하는 행동의 원인에 대한 추리. 교수님은 이후 두 귀인 오류를 설명하면서 상황과 성향의 차이를 반복했다.</p>
+<table>
+<thead>
+<tr>
+  <th>성향 귀인</th>
+  <th>상황 귀인</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>개인의 내적 경향성·능력·자질을 원인으로 판단</td>
+  <td>개인이 처한 환경·상황을 원인으로 판단</td>
+</tr>
+<tr>
+  <td>늦은 이유: 성실하지 않아서</td>
+  <td>늦은 이유: 교통이 혼잡해서</td>
+</tr>
+</tbody>
+</table>
+</div></article><article class="concept" id="c87" data-stars="3" data-week="12"><header class="concepthead"><div><span class="num">87</span><h4>대응 추리 편향</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c87" aria-label="대응 추리 편향 학습 완료"> 완료</label></header><div class="content"><p><strong>대응 추리 편향(correspondence bias)</strong> : 상황 귀인이 맞는데도 성향 귀인을 하는 경향.</p>
+<p><strong>퀴즈 실험(04:30):</strong> 참가자를 무작위로 문제 출제자와 응답자로 배정했다. 출제자는 자신이 아는 문제를 내고, 응답자는 무슨 문제를 받을지 모른다. 관찰자들은 무작위 배정 사실을 알고도 출제자를 더 지적으로 유능하다고 평가했다.</p>
+<div class="viz"><div class="chain"><span>무작위로 역할 배정</span><span class="arr">→</span><span>출제자에게 유리한 상황</span><span class="arr">→</span><span>관찰자는 출제자가 더 똑똑하다고 판단</span></div></div><p><strong>핵심:</strong> 상황이 만든 차이를 개인의 성향 차이라고 해석하는 오류.</p>
+</div></article><article class="concept" id="c88" data-stars="3" data-week="12"><header class="concepthead"><div><span class="num">88</span><h4>행위자-관찰자 효과와 자기봉사 편향</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c88" aria-label="행위자-관찰자 효과와 자기봉사 편향 학습 완료"> 완료</label></header><div class="content"><p><strong>행위자-관찰자 효과(actor-observer effect)</strong> : 자신의 행동에는 상황 귀인을, 타인의 행동에는 성향 귀인을 하는 경향. (07:00) 자신의 행동을 할 때는 주변 상황이 주의의 중심에 있고, 다른 사람을 볼 때는 그 사람이 주의의 중심에 있다는 설명이다.</p>
+<table>
+<thead>
+<tr>
+  <th>개념</th>
+  <th>구분 기준</th>
+  <th>예시</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>대응 추리 편향</td>
+  <td>상황 대신 성향으로 설명</td>
+  <td>무작위로 배정된 퀴즈 출제자가 더 똑똑하다고 판단</td>
+</tr>
+<tr>
+  <td>행위자-관찰자 효과</td>
+  <td>자기 vs 타인의 행동</td>
+  <td>나는 교통 때문에 지각, 친구는 게을러서 지각</td>
+</tr>
+<tr>
+  <td>자기봉사 편향</td>
+  <td>성공 vs 실패의 결과</td>
+  <td>내 A+는 노력 덕분, 실패는 문제 탓</td>
+</tr>
+</tbody>
+</table>
+<p><strong>주의:</strong> 행위자-관찰자 효과는 행동 결과의 긍정·부정 여부를 통제한 일반적 경향이라는 교수님의 설명이 있다. 성공과 실패에 따라 귀인이 달라질 수 있다.</p>
+</div></article><article class="concept" id="c89" data-stars="3" data-week="12"><header class="concepthead"><div><span class="num">89</span><h4>대인 영향 — 사회적 영향력의 세 가지 동기</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c89" aria-label="대인 영향 — 사회적 영향력의 세 가지 동기 학습 완료"> 완료</label></header><div class="content"><p><strong>사회적 영향력(social influence)</strong> : 다른 사람의 행동을 변화시키고 지시하는 능력. 교수님은 세 동기를 여러 차례 다시 언급했다. (13:00)</p>
+<table>
+<thead>
+<tr>
+  <th>기본 동기</th>
+  <th>핵심 욕구</th>
+  <th>영향력 행사 방식</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>안락 추구</td>
+  <td>즐거움·편안함 추구, 고통 회피</td>
+  <td>보상과 처벌</td>
+</tr>
+<tr>
+  <td>인정 추구</td>
+  <td>배척보다 집단의 수용을 원함</td>
+  <td>규범적 영향, 동조, 복종</td>
+</tr>
+<tr>
+  <td>정확성 추구</td>
+  <td>맞는 것을 알고 믿으려 함</td>
+  <td>정보적 영향, 설득</td>
+</tr>
+</tbody>
+</table>
+</div></article><article class="concept" id="c90" data-stars="3" data-week="12"><header class="concepthead"><div><span class="num">90</span><h4>안락 추구 — 과잉 정당화 효과와 반발심</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c90" aria-label="안락 추구 — 과잉 정당화 효과와 반발심 학습 완료"> 완료</label></header><div class="content"><p>보상과 처벌을 이용해 타인의 행동을 바꿀 수 있다. 그러나 보상과 처벌은 항상 의도대로 작동하지 않는다.</p>
+<p><strong>과잉 정당화 효과(overjustification effect)</strong> : 원래 내재적 동기로 하던 활동에 외적 보상이 주어질 때 내재적 동기가 감소할 수 있는 현상. 컬러 펜으로 그림 그리기를 좋아하는 아동에게 보상을 제공하자 다음 날 자유롭게 그림 그리는 시간이 줄어드는 실험을 소개했다.</p>
+<div class="viz"><div class="bars"><div class="bar-row"><span>보상 없음</span><div class="bar-bg"><div style="width:75%;background:#3074bd"></div></div><b></b></div><div class="bar-row"><span>보상 경험</span><div class="bar-bg"><div style="width:40%;background:#be6332"></div></div><b></b></div></div><div class="caption">이후 자유롭게 그림을 그린 시간의 경향 · 실제 수치 아님</div></div><p><strong>반발심(reactance)</strong> : 자유를 제한받는다고 느낄 때 금지나 처벌에 오히려 반발하는 현상. 강한 낙서 금지 문구와 정중한 부탁을 비교하는 사례가 나왔다. 슬라이드의 반발심 항목에는 과잉 정당화 설명이 중복되어 있으므로 구두 설명을 기준으로 정리했다. (15:30~18:00)</p>
+</div></article><article class="concept" id="c91" data-stars="3" data-week="12"><header class="concepthead"><div><span class="num">91</span><h4>인정 추구 — 규범적 영향과 상호성 규범</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c91" aria-label="인정 추구 — 규범적 영향과 상호성 규범 학습 완료"> 완료</label></header><div class="content"><p><strong>규범(norm)</strong> : 한 문화권 구성원에게 널리 공유되는 관습상의 행위 기준. <strong>규범적 영향(normative influence)</strong> : 타인의 행동이 무엇이 합당하고 수용되는 행동인지 알려주어 행동에 영향을 주는 현상. <strong>상호성 규범</strong> : 자신에게 은혜를 베푼 사람에게 그 은혜를 갚아야 한다는 불문율.</p>
+<p>연결 관계의 위험성 연구: 가까운 친구, 배우자, 형제자매의 비만과 자신의 비만 위험이 관련될 수 있다고 제시했다. 강의의 친구 57%, 아주 친한 친구 171% 등은 연구에서 제시된 상대적 위험 증가 수치이며 인과관계나 개인의 발병률이 아니다. 주변 사람의 실제 행동뿐 아니라 내가 그 행동을 어떻게 인식하는지가 중요하다.</p>
+</div></article><article class="concept" id="c92" data-stars="3" data-week="12"><header class="concepthead"><div><span class="num">92</span><h4>동조 — 애쉬의 선분 판단 실험</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c92" aria-label="동조 — 애쉬의 선분 판단 실험 학습 완료"> 완료</label></header><div class="content"><p><strong>동조(conformity)</strong> : 다른 사람이 하는 것을 따라 하는 경향. 정답이 명백한 선분 길이 비교 과제에서 실험 보조자들이 모두 오답을 말하면 실제 참가자도 오답을 따라 말할 수 있다. 집단의 크기와 응답의 일치성이 동조에 영향을 준다. (28:30)</p>
+<div class="viz"><svg role="img" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg"><g stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M95 35 V155 M225 75 V155 M335 35 V155 M445 15 V155"/></g><g text-anchor="middle"><text x="95" y="182">기준</text><text x="225" y="182">A</text><text x="335" y="182">B</text><text x="445" y="182">C</text></g></svg><div class="caption">애쉬 실험의 간략한 재구성</div></div><div class="viz"><div class="quiz"><b>다른 참가자 모두 A라고 답했을 때, 실제 정답은?</b><div class="options"><button class="choice" data-result="길이가 다르다. 집단의 반응과 정답을 구분하자." data-correct="false">A</button><button class="choice" data-result="정답. 기준과 길이가 같다." data-correct="true">B</button><button class="choice" data-result="기준보다 길다." data-correct="false">C</button></div><p class="feedback" aria-live="polite">선택하면 해설이 표시됩니다.</p></div></div><p>강의의 다른 사례: 엘리베이터에서 다른 사람의 방향을 따라 돌아서기, 시트콤의 웃음소리, 이웃 전기 사용량 비교, 음주량 규범 캠페인. 학생들이 또래 음주량을 과대평가할 때 실제 규범을 알려 주어 과음을 줄인 마이클 헤인즈의 사례를 소개했다.</p>
+</div></article><article class="concept" id="c93" data-stars="3" data-week="12"><header class="concepthead"><div><span class="num">93</span><h4>복종 — 밀그램의 실험</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c93" aria-label="복종 — 밀그램의 실험 학습 완료"> 완료</label></header><div class="content"><p><strong>복종(obedience)</strong> : 권위자가 하라고 말하는 것을 이행하는 경향. 스탠리 밀그램의 실험에서 참가자는 교사 역할, 보조자는 학생 역할을 맡았다. 학생이 틀리면 충격을 준다고 믿는 상황에서 학생의 고통스러운 반응에도 실험자가 계속하라고 지시하자 상당수의 참가자가 계속했다. 강의 발화에는 75%가 제시되었으나 정확한 최고 단계 수치와 조건은 전사에서 불확실하므로 실험의 원리 중심으로 학습한다. (40:00~44:00)</p>
+<p><strong>동조 vs 복종:</strong> 동조는 주변의 행동을 따라 하는 것, 복종은 권위자의 지시를 이행하는 것이다. 교수님은 '악의 평범성'을 연결하여 평범한 사람의 행동도 상황에 따라 달라질 수 있다는 점을 강조했다. 복종이 집단의 질서·협력에 기여할 수 있는 측면과 위험한 측면을 함께 제시했다.</p>
+</div></article><article class="concept" id="c94" data-stars="3" data-week="12"><header class="concepthead"><div><span class="num">94</span><h4>정확성 추구 — 정보적 영향, 태도와 신념</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c94" aria-label="정확성 추구 — 정보적 영향, 태도와 신념 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>개념</th>
+  <th>핵심</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>태도(attitude)</td>
+  <td>대상에 대한 지속적인 긍정적·부정적 평가</td>
+</tr>
+<tr>
+  <td>신념(belief)</td>
+  <td>대상에 대한 지속적인 지식</td>
+</tr>
+<tr>
+  <td>규범적 영향</td>
+  <td>무엇이 사회적으로 합당한가 — 인정 추구</td>
+</tr>
+<tr>
+  <td>정보적 영향</td>
+  <td>무엇이 맞고 좋은가 — 정확성 추구</td>
+</tr>
+</tbody>
+</table>
+<p>예: 화재 상황에서 어디로 대피할지 잘 모를 때 다른 사람들의 행동을 정보로 삼는 것은 정보적 영향이다. (47:00~48:30)</p>
+</div></article><article class="concept" id="c95" data-stars="3" data-week="12"><header class="concepthead"><div><span class="num">95</span><h4>설득 — 체계적 설득과 간편적 설득</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c95" aria-label="설득 — 체계적 설득과 간편적 설득 학습 완료"> 완료</label></header><div class="content"><p><strong>설득(persuasion)</strong> : 한 사람의 태도나 신념이 다른 사람과의 의사소통을 통해 영향을 받는 현상.</p>
+<table>
+<thead>
+<tr>
+  <th>체계적 설득</th>
+  <th>간편적 설득</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>이성에 호소</td>
+  <td>습관·감정에 호소</td>
+</tr>
+<tr>
+  <td>메시지 논리성 중시</td>
+  <td>연사의 지위, 매력 등 단서 중시</td>
+</tr>
+<tr>
+  <td>동기가 높을 때 중요</td>
+  <td>동기가 낮을 때 중요</td>
+</tr>
+</tbody>
+</table>
+<p>졸업제도 변경 실험: 학생들에게 바로 적용될 때(높은 동기) 메시지 논리성이 중요했고, 졸업 후 적용될 때(낮은 동기) 연사의 지위 영향이 커졌다. (51:30)</p>
+<div class="viz"><div class="mini-grid"><div><b>동기가 높을 때</b><p>논리성이 강한 메시지 → 체계적 설득</p></div><div><b>동기가 낮을 때</b><p>연사의 지위·매력 → 간편적 설득</p></div></div></div></div></article><article class="concept" id="c96" data-stars="3" data-week="12"><header class="concepthead"><div><span class="num">96</span><h4>일관성, 인지 부조화, 두 가지 설득 기법</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c96" aria-label="일관성, 인지 부조화, 두 가지 설득 기법 학습 완료"> 완료</label></header><div class="content"><p><strong>인지 부조화(cognitive dissonance)</strong> : 자신의 행동·태도·신념 간 불일치를 인식할 때 느끼는 불편한 심리 상태. 이미 한 행동을 바꾸기 어려울 때 태도나 신념을 변경하여 불일치를 줄이기도 한다.</p>
+<table>
+<thead>
+<tr>
+  <th>문간에 발 들여놓기 기법</th>
+  <th>문전박대 기법</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>작은 요구 수용 → 큰 요구</td>
+  <td>큰 요구 거절 → 작은 요구</td>
+</tr>
+<tr>
+  <td>일관성을 유지하려는 경향</td>
+  <td>거절 후 작은 요구가 수용되기 쉬워짐</td>
+</tr>
+<tr>
+  <td>안전 운전 캠페인 서명 후 큰 표지판 설치 부탁</td>
+  <td>용돈 10만원 요청 거절 후 5만원 요청</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><div class="mini-grid"><div><b>작게 → 크게</b><p>문간에 발 들여놓기: 작은 요구를 먼저 수용</p></div><div><b>크게 → 작게</b><p>문전박대: 큰 요구를 먼저 거절</p></div></div></div><p>핵심: 행동은 태도·신념의 결과일 뿐 아니라, 태도·신념을 변화시키는 원인이 될 수도 있다. (56:30~01:01:00)</p>
+</div></article><h3 class="lesson" id="w12l2">2차시 · 첨부 없음</h3><div class="note"><p>12주차 2차시 파일은 이번 업로드 목록에 없다. 13주차 1차시 첫 부분에서 정신장애의 원인과 연구분야 기준 프로젝트(RDoC)를 앞서 배웠다고 언급한다. 해당 내용은 상세 자료가 없으므로 임의로 보충하지 않았다. 제13장은 첨부 자료에서 확인되지 않으며 12주차 1차시 마지막에 제14장으로 넘어간다고 공지했다.</p>
+</div></section><section class="week" id="w13" data-week="13"><header class="weekhead"><span>WEEK 13</span><h2>13주차 — 제14장 정신장애</h2></header><h3 class="lesson" id="w13l1">1차시 · 신규 추가</h3><article class="concept" id="c97" data-stars="2" data-week="13"><header class="concepthead"><div><span class="num">97</span><h4>정신장애의 평가·진단·치료</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c97" aria-label="정신장애의 평가·진단·치료 학습 완료"> 완료</label></header><div class="content"><p>평가는 면담, 자기보고, 관찰, 심리검사에 기초한다. 평가 결과를 바탕으로 진단하고, 치료 이후 다시 평가하여 효과를 확인하는 순환 과정이다. (00:20)</p>
+<div class="viz"><div class="chain"><span>면담·자기보고·관찰·심리검사</span><span class="arr">→</span><span>평가</span><span class="arr">→</span><span>진단</span><span class="arr">→</span><span>치료</span><span class="arr">→</span><span>지속적 평가</span></div></div><p><strong>낙인의 위험:</strong> 치료 기피, 불필요한 입원, 부정적 자아관을 초래할 수 있다. 강의는 약 60%가 치료를 받으려 하지 않는다는 자료와, 정신질환을 가장하여 병원에 들어간 연구자의 사례를 소개했다. 수치와 세부 기간은 최신 검증을 하지 않았으며 전사상 불명확한 기간은 제외했다.</p>
+</div></article><article class="concept" id="c98" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">98</span><h4>불안장애 — 순기능과 역기능</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c98" aria-label="불안장애 — 순기능과 역기능 학습 완료"> 완료</label></header><div class="content"><p><strong>불안장애(anxiety disorders)</strong> : 현저한 불안을 특징으로 하는 정신장애. 불안 자체는 위험에 대비하고 준비하도록 하는 적응적 기능이 있다. 교수님은 불안과 두려움이 <strong>과도해져 일상생활을 방해하는 경우</strong> 문제라는 점을 반복했다. 불안장애와 우울장애의 공병률이 높을 수 있다. (07:40)</p>
+<table>
+<thead>
+<tr>
+  <th>유형</th>
+  <th>핵심 특징</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>특정 공포증</td>
+  <td>특정 대상·상황에 대한 실제 위협에 비례하지 않는 공포</td>
+</tr>
+<tr>
+  <td>사회불안장애</td>
+  <td>사회적 상황이나 수행 상황에서 부정적 평가에 대한 두려움</td>
+</tr>
+<tr>
+  <td>범불안장애(GAD)</td>
+  <td>특정 대상과 연결되지 않는 만성적인 과도한 걱정</td>
+</tr>
+<tr>
+  <td>공황장애</td>
+  <td>갑작스럽게 몰려오는 극심한 공포와 신체적 증상</td>
+</tr>
+<tr>
+  <td>광장공포증</td>
+  <td>탈출이 어렵거나 도움을 받기 어려울 수 있는 상황에 대한 공포</td>
+</tr>
+</tbody>
+</table>
+<p><strong>교수님 직접 정정:</strong> 강박장애(OCD)는 DSM-5에서 불안장애와 별도의 범주이다.</p>
+</div></article><article class="concept" id="c99" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">99</span><h4>공포증과 준비된 이론</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c99" aria-label="공포증과 준비된 이론 학습 완료"> 완료</label></header><div class="content"><p><strong>공포증(phobia)</strong> : 특정 대상, 상황, 활동에 대한 지속적이고 과도한 공포. <strong>준비된 이론(preparedness theory)</strong> : 진화 과정에서 생존에 위협이 되는 대상(뱀, 높은 곳 등)에 대한 두려움을 쉽게 획득할 수 있도록 준비되어 있다는 이론. 공포 자체에는 적응적 가치가 있지만 지나치면 역기능을 일으킨다. 고전적 조건형성을 통해서도 공포증을 학습할 수 있다. (15:40)</p>
+</div></article><article class="concept" id="c100" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">100</span><h4>공황장애와 광장공포증</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c100" aria-label="공황장애와 광장공포증 학습 완료"> 완료</label></header><div class="content"><p>공황발작은 갑작스럽고 극심한 공포, 가슴 답답함, 호흡 곤란 등의 심리적·생리적 증상을 동반한다. 공황장애는 <strong>공포에 대한 공포</strong>로도 설명된다. 발작이 또 생길까 두려워하는 것이다. 광장공포증은 도움이 어렵거나 탈출하기 힘든 상황을 회피하는 양상으로 나타날 수 있다.</p>
+<div class="viz"><div class="chain"><span>신체적 불안 신호</span><span class="arr">→</span><span>위험하다고 해석</span><span class="arr">→</span><span>극심한 공포</span><span class="arr">→</span><span>다시 발작이 올까 걱정·회피</span></div></div><p>젖산나트륨 실험에서는 공황장애가 있는 사람의 불안과 관련된 신체적 징후에 대한 과민성을 설명했다. 공황발작 경험 자체와 공황장애 진단은 구분한다. 강의 발화의 2%와 PPT의 22%는 동일한 지표가 아니므로 단순 비교하지 않는다. (26:00~30:00)</p>
+</div></article><article class="concept" id="c101" data-stars="2" data-week="13"><header class="concepthead"><div><span class="num">101</span><h4>범불안장애(GAD)</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c101" aria-label="범불안장애(GAD) 학습 완료"> 완료</label></header><div class="content"><p>특정한 대상 없이 지속되는 과도한 걱정이 특징. 강의 PPT에서는 안절부절못함, 피로, 집중력 문제, 민감함, 근육 긴장, 수면 문제 중 세 가지 이상이 수반되는 만성적 과도한 걱정으로 소개했다. 생물학적·심리적 요소, 예측 불가능한 환경이 관련될 수 있다. (32:20)</p>
+</div></article><article class="concept" id="c102" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">102</span><h4>강박장애(OCD) — 강박관념과 강박행동</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c102" aria-label="강박장애(OCD) — 강박관념과 강박행동 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>강박관념(obsession)</th>
+  <th>강박행동(compulsion)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>반복적·침투적 사고</td>
+  <td>사고로 인한 불안을 줄이려는 반복적·의례적 행동</td>
+</tr>
+<tr>
+  <td>오염되었을지 모른다는 걱정</td>
+  <td>반복적인 손 씻기</td>
+</tr>
+</tbody>
+</table>
+<p>확인 자체는 적응적이지만 지나치게 반복되어 기능을 심각하게 저해하면 문제가 된다. <strong>일시적인 안도감이 강박행동의 반복에 기여할 수 있다.</strong> (35:40~39:40)</p>
+<div class="viz"><div class="cycle"><div>① 불안</div><span>→</span><div>② 강박행동</div><span>↓</span><div>④ 강박관념 재등장</div><span>←</span><div>③ 일시적 안도</div></div><div class="center caption">↻ 순환이 반복될 수 있다</div></div><p>DSM-5에서 강박장애는 불안장애와 별도로 분류된다. 강박성 성격장애와도 별개의 진단이다(14주차 참조).</p>
+</div></article><article class="concept" id="c103" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">103</span><h4>외상후 스트레스 장애(PTSD)</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c103" aria-label="외상후 스트레스 장애(PTSD) 학습 완료"> 완료</label></header><div class="content"><p>외상 사건 이후의 지속적인 생리적 각성, 원하지 않는 기억·이미지의 반복, 외상 사건을 연상시키는 상황의 회피가 특징이다. 강의 뇌영상 연구는 편도체 과활성, 내측 전전두엽 활동 감소, 해마 크기 감소를 소개했다. (44:40~49:20)</p>
+<p><strong>일란성 쌍둥이 연구:</strong> PTSD가 있는 참전 용사와 참전하지 않은 그의 일란성 쌍둥이 형제 모두 상대적으로 작은 해마를 보였다. PTSD가 없는 참전 용사와 쌍둥이 형제는 상대적으로 큰 해마를 보였다.</p>
+<div class="viz"><div class="mini-grid"><div><b>PTSD 있는 참전 용사</b><p>작은 해마 ↔ 참전하지 않은 쌍둥이도 작음</p></div><div><b>PTSD 없는 참전 용사</b><p>상대적으로 큰 해마 ↔ 쌍둥이도 큼</p></div></div></div><div class="viz"><div class="chain"><span>참전하지 않은 쌍둥이의 차이</span><span class="arr">→</span><span>기존 취약성 가능성</span></div></div><p><strong>교수님 강조:</strong> 해마가 작은 것이 PTSD의 결과인가, 발병 이전의 취약성인가? 참전하지 않은 쌍둥이도 작은 해마를 보였으므로 기존 취약성일 가능성을 지지한다. 단독 원인임을 확정하는 것은 아니다. 강의 PPT의 이라크전 참전 후 PTSD 기준 충족 수치는 12%이다(발화에서 정정).</p>
+</div></article><article class="concept" id="c104" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">104</span><h4>우울장애 — 주요우울장애와 지속성 우울장애</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c104" aria-label="우울장애 — 주요우울장애와 지속성 우울장애 학습 완료"> 완료</label></header><div class="content"><p><strong>기분장애(mood disorder)</strong> : 기분상의 문제를 특징으로 하는 정신장애. 우울은 정상적인 정서일 수 있으나 과도하고 지속적인 경우 기능을 저해할 수 있다. 주요우울장애는 우울한 기분, 즐거움 상실, 무가치함, 무기력, 수면 및 섭식 문제 등을 동반할 수 있다.</p>
+<table>
+<thead>
+<tr>
+  <th>주요우울장애(MDD)</th>
+  <th>지속성 우울장애(PDD)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>심한 우울 기분 또는 흥미 상실</td>
+  <td>경도·중등도 우울한 기분이 장기간 지속</td>
+</tr>
+<tr>
+  <td>최소 2주</td>
+  <td>최소 2년(강의의 성인 기준)</td>
+</tr>
+<tr>
+  <td>비교적 깊은 하강을 예시</td>
+  <td>완만하지만 장기간 지속되는 하강을 예시</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><svg role="img" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg"><path d="M55 15 V175 H520" class="axis"/><text x="288" y="208" text-anchor="middle">시간</text><text x="17" y="95" transform="rotate(-90 17 95)" text-anchor="middle">기분</text><path d="M60 65 C110 65 120 167 230 164 S335 65 510 65" fill="none" stroke="#be6332" stroke-width="3.5" stroke-linecap="round"/><text x="195" y="155" fill="#be6332">주요우울장애</text><path d="M60 65 C100 100 180 106 510 106" fill="none" stroke="#3074bd" stroke-width="3.5" stroke-linecap="round"/><text x="337" y="97" fill="#3074bd">지속성 우울장애</text><path d="M55 65 H520" class="dash"/><text x="390" y="56">정상 기분 기준</text></svg><div class="caption">개념도 · 실제 측정값 아님</div></div><p>두 장애의 구분은 기간과 증상 양상을 중심으로 기억한다. 그림은 강의의 예시이며 실제 개인의 경과나 완전한 진단 기준이 아니다. (50:40~56:20)</p>
+</div></article><article class="concept" id="c105" data-stars="2" data-week="13"><header class="concepthead"><div><span class="num">105</span><h4>계절성 기분장애와 산후우울증</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c105" aria-label="계절성 기분장애와 산후우울증 학습 완료"> 완료</label></header><div class="content"><p><strong>계절성 기분장애(SAD)</strong> : 계절에 따라 반복되는 우울 에피소드. 강의는 겨울철 일조량이 적은 지역에서 더 흔한 경향을 소개했다. <strong>산후우울증</strong> : 출산 이후 나타날 수 있는 우울장애. 호르몬 변화와 새로운 사회적 역할·환경에 대한 부담을 관련 요인으로 설명했다. 우울의 성별 차이는 집단 평균에 관한 내용이며 개인을 단정하지 않는다.</p>
+</div></article><article class="concept" id="c106" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">106</span><h4>우울장애의 생물학적·사회적 요인과 취약성-스트레스 모델</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c106" aria-label="우울장애의 생물학적·사회적 요인과 취약성-스트레스 모델 학습 완료"> 완료</label></header><div class="content"><p>노르에피네프린, 세로토닌과 관련된 신경전달물질 연구가 소개되었다. 그러나 <strong>생물화학적 모델만으로 모든 우울장애를 설명할 수는 없다.</strong> 유전적 취약성과 환경적 스트레스가 상호작용할 수 있다. 뇌영상 자료에서는 부적 자극을 볼 때 정서 정보 처리 영역의 활동 증가, 인지 통제 영역의 활동 감소를 소개했다. (59:40~01:02:40)</p>
+<div class="viz"><div class="chain"><span>생물학적·심리적 취약성 + 환경적 스트레스</span><span class="arr">→</span><span>발병 위험 변화</span></div></div></div></article><article class="concept" id="c107" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">107</span><h4>벡의 인지적 삼요인 모델</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c107" aria-label="벡의 인지적 삼요인 모델 학습 완료"> 완료</label></header><div class="content"><p>아론 벡(Aaron T. Beck)은 부정적인 인식과 비기능적 태도가 우울한 기분의 발생 및 유지에 기여한다고 보았다. (01:04:20)</p>
+<div class="viz"><div class="mini-grid"><div><b>자기</b><p>나는 무능하다.</p></div><div><b>세계</b><p>세상은 부정적이다.</p></div><div><b>미래</b><p>앞으로도 나아지지 않을 것이다.</p></div></div><div class="center node">세 가지 부정적 인식 → 우울의 발생·유지</div><div class="caption">벡의 인지적 삼요인 · 개념 설명용 예시</div></div><table>
+<thead>
+<tr>
+  <th>부정적 경험의 귀인 방식</th>
+  <th>의미</th>
+  <th>예시</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>내적(internal)</td>
+  <td>자신에게 원인이 있다고 판단</td>
+  <td>내 탓이야</td>
+</tr>
+<tr>
+  <td>안정적(stable)</td>
+  <td>원인이 쉽게 변하지 않는다고 판단</td>
+  <td>앞으로도 변하지 않을 거야</td>
+</tr>
+<tr>
+  <td>전반적(global)</td>
+  <td>여러 생활 영역에 영향을 준다고 판단</td>
+  <td>나는 모든 일을 못해</td>
+</tr>
+</tbody>
+</table>
+<p>부정적인 귀인 양식이 우울과 관련될 수 있다는 설명이며, 단순히 내적 귀인을 하는 것만으로 우울을 뜻하는 것은 아니다.</p>
+</div></article><article class="concept" id="c108" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">108</span><h4>학습된 무기력</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c108" aria-label="학습된 무기력 학습 완료"> 완료</label></header><div class="content"><p><strong>학습된 무기력(learned helplessness)</strong> : 반복적인 통제 불가능한 좌절을 경험하여 자신의 노력으로 상황을 바꿀 수 없다고 학습하고, 이후 시도를 포기하는 경향. 셀리그먼의 이론을 소개했다. 교수님은 반복적으로 실패한 동물 사례를 비유로 들었으나 그 예시가 셀리그먼의 원래 실험 절차인지는 확인되지 않는다. (01:04:20 이후)</p>
+<div class="viz"><div class="chain"><span>통제 불가능한 좌절 반복</span><span class="arr">→</span><span>노력해도 바뀌지 않는다는 학습</span><span class="arr">→</span><span>이후 시도 감소·무기력</span></div></div></div></article><h3 class="lesson" id="w13l2">2차시 · 신규 추가</h3><article class="concept" id="c109" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">109</span><h4>양극성 장애(bipolar disorder)</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c109" aria-label="양극성 장애(bipolar disorder) 학습 완료"> 완료</label></header><div class="content"><p>비정상적으로 고양된 기분인 조증과 저조한 기분인 우울 삽화가 나타나는 기분장애. 강의는 유전적 요인의 공유, 스트레스 사건의 영향, 재발 가능성, 가족 환경을 설명했다. <strong>표출된 정서(expressed emotion)</strong> : 가족의 적대감·비난·과도한 감정적 몰입을 측정하는 지표. 점수가 높은 가족 환경에서 재발 위험이 높게 나타날 수 있다고 제시했다.</p>
+<table>
+<thead>
+<tr>
+  <th>제1형 양극성 장애</th>
+  <th>제2형 양극성 장애</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>조증 삽화가 특징</td>
+  <td>경조증과 주요 우울 삽화가 특징</td>
+</tr>
+<tr>
+  <td>극단적으로 올라간 기분을 예시</td>
+  <td>가볍게 고양된 기분과 심한 우울을 예시</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><svg role="img" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg"><path d="M55 15 V175 H520" class="axis"/><text x="288" y="208" text-anchor="middle">시간</text><text x="17" y="95" transform="rotate(-90 17 95)" text-anchor="middle">기분</text><path d="M60 100 C90 100 100 15 155 25 S210 155 250 105 S305 10 365 25 S450 148 510 100" fill="none" stroke="#18836d" stroke-width="3.5" stroke-linecap="round"/><text x="110" y="18" fill="#18836d">제1형: 조증</text><path d="M60 100 C100 72 135 80 165 102 S205 170 260 168 S320 75 365 80 S430 168 510 155" fill="none" stroke="#8358a9" stroke-width="3.5" stroke-linecap="round"/><text x="270" y="165" fill="#8358a9">제2형: 경조증·우울</text><path d="M55 100 H520" class="dash"/><text x="410" y="92">정상 기분</text></svg><div class="caption">개념도 · 실제 측정값 아님</div></div><p>교수님의 그래프 설명은 두 유형의 대표적 양상을 비교한 것으로 제1형이 항상 조증에 머물거나 심한 우울이 없다는 뜻은 아니다. (00:00~04:40)</p>
+</div></article><article class="concept" id="c110" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">110</span><h4>조현병과 정신증</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c110" aria-label="조현병과 정신증 학습 완료"> 완료</label></header><div class="content"><p><strong>조현병(schizophrenia)</strong> : 기본 정신 과정의 심각한 손상, 현실에 대한 왜곡된 지각, 변화하거나 무뎌진 정서, 사고·동기·행동의 장애를 특징으로 한다. 교수님은 의식에 나타나는 세계와 객관적 현실을 구분하는 철학적 관점을 길게 설명했다. 이는 환각이나 망상의 내용을 사실로 판단하라는 의미는 아니다. (06:00)</p>
+</div></article><article class="concept" id="c111" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">111</span><h4>조현병의 정적·부적·인지적 증상</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c111" aria-label="조현병의 정적·부적·인지적 증상 학습 완료"> 완료</label></header><div class="content"><p>교수님이 유독 반복한 구분: <strong>정적(positive)은 없는 것이 더해진 것, 부적(negative)은 있어야 하는 기능이 부족한 것.</strong> 긍정적·부정적 가치 평가가 아니다.</p>
+<table>
+<thead>
+<tr>
+  <th>정적 증상(양성)</th>
+  <th>부적 증상(음성)</th>
+  <th>인지적 증상</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>기능의 과잉·왜곡</td>
+  <td>기능의 결함·감소</td>
+  <td>인지 통제의 어려움</td>
+</tr>
+<tr>
+  <td>망상, 환각, 와해된 언어·행동</td>
+  <td>무감동, 정서 표현·동기·말·사회적 행동 감소</td>
+  <td>실행 기능, 주의, 작업기억 결함</td>
+</tr>
+</tbody>
+</table>
+<p>PPT의 DSM-5 주요 증상 다섯 가지: 망상, 환각, 와해된 언어, 와해된 행동, 부적 증상. 슬라이드는 두 가지 이상이며 처음 세 가지 중 하나 이상을 포함해야 한다고 제시했다. 실제 진단에는 기간·기능 등 추가 기준이 필요하다. (19:00~22:40)</p>
+</div></article><article class="concept" id="c112" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">112</span><h4>망상과 환각</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c112" aria-label="망상과 환각 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>망상(delusion)</th>
+  <th>환각(hallucination)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>현실에 대한 부정확한 추론에 기초한 잘못된 믿음</td>
+  <td>외부 자극이 없는데도 감각적 지각이 일어나는 경험</td>
+</tr>
+<tr>
+  <td>사고·신념의 문제</td>
+  <td>지각의 문제</td>
+</tr>
+<tr>
+  <td>과대망상·피해망상</td>
+  <td>환청·환시 등</td>
+</tr>
+</tbody>
+</table>
+<p>환각은 청각적 경험이 흔하다고 소개되었다. <strong>믿음과 감각 경험을 구별할 것.</strong> (25:00)</p>
+</div></article><article class="concept" id="c113" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">113</span><h4>와해된 언어와 과잉 점화</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c113" aria-label="와해된 언어와 과잉 점화 학습 완료"> 완료</label></header><div class="content"><p><strong>와해된 언어:</strong> 생각과 생각의 연결이 논리적이지 않고 주제가 급격히 변화하며 이해하기 어려운 내용이 나타나는 증상. <strong>의미 연합의 이완</strong>(느슨한 연합)과 <strong>소리 연합</strong>(발음이 비슷한 말로 이어짐)이 소개되었다.</p>
+<p><strong>과잉 점화(hyperpriming) 가설</strong> : 의미망의 활성화가 지나치게 넓게 퍼져 멀리 떨어진 연관어까지 떠오르며, 이를 걸러내는 억제 기능이 약화된다는 설명. (29:00~36:00)</p>
+<div class="viz"><svg role="img" viewBox="0 0 540 220" xmlns="http://www.w3.org/2000/svg"><g stroke="#9ba9b6" stroke-width="2"><path d="M270 105 L105 55 M270 105 L105 155 M270 105 L435 55 M270 105 L435 155"/></g><g fill="var(--panel)" stroke="#3074bd" stroke-width="2"><circle cx="270" cy="105" r="38" fill="#d1e6fa"/><circle cx="105" cy="55" r="30"/><circle cx="105" cy="155" r="30"/><circle cx="435" cy="55" r="30"/><circle cx="435" cy="155" r="30"/></g><g text-anchor="middle"><text x="270" y="110">중심 단어</text><text x="105" y="60">연관어</text><text x="105" y="160">연관어</text><text x="435" y="60">먼 연관어</text><text x="435" y="160">먼 연관어</text></g></svg><div class="caption">의미망 활성화가 넓게 퍼지고 억제가 약해진다는 설명 가설</div></div><p>와해된 행동에는 상황에 적절한 행동·자기 돌봄의 어려움이 포함될 수 있으며, 긴장 행동에는 장시간 특정 자세로 움직이지 않는 사례가 소개되었다. 겉모습이나 행동 하나만으로 개인을 진단할 수 없다.</p>
+</div></article><article class="concept" id="c114" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">114</span><h4>실행 기능 — 억제·전환·갱신</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c114" aria-label="실행 기능 — 억제·전환·갱신 학습 완료"> 완료</label></header><div class="content"><p><strong>실행 기능(executive functioning)</strong> : 목표를 설정하고 이를 위해 생각·행동을 계획, 감시, 조절하는 고차 인지 통제 능력. 지각·기억·언어를 지휘하는 관리자와 같으며 주로 전전두엽(특히 배외측 전전두엽, DLPFC)과 관련된다. 교수님이 세 가지 기능 및 각 검사 과제를 자세히 설명했다. (38:40~47:20)</p>
+<table>
+<thead>
+<tr>
+  <th>구성요소</th>
+  <th>정의</th>
+  <th>대표 과제</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>억제(inhibition)</td>
+  <td>자동적·습관적 반응을 누름</td>
+  <td>스트룹 과제</td>
+</tr>
+<tr>
+  <td>전환(shifting)</td>
+  <td>규칙·관점 변화에 따라 전략을 바꿈</td>
+  <td>위스콘신 카드분류검사(WCST)</td>
+</tr>
+<tr>
+  <td>갱신(updating)</td>
+  <td>작업기억의 정보를 감시하고 새 정보로 교체</td>
+  <td>n-back 과제</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><div class="mini-grid"><div><b>억제 · 스트룹</b><p style="font-size:24px;font-weight:bold;color:#3074bd">빨강</p><p>글자 뜻이 아니라 잉크 색을 말하기.</p></div><div><b>전환 · WCST</b><p style="font-size:23px">● ▲ ■</p><p>색 기준에서 모양 기준으로 규칙을 바꾸기.</p></div><div><b>갱신 · 2-back</b><p style="font-size:23px">A B A</p><p>현재 자극이 두 칸 앞과 같은가?</p></div></div></div><div class="viz"><div class="quiz"><b>스트룹 과제에서 핵심적으로 요구되는 기능은?</b><div class="options"><button class="choice" data-result="규칙 변화에 대응하는 기능." data-correct="false">전환</button><button class="choice" data-result="정답. 자동적인 읽기 반응을 억제한다." data-correct="true">억제</button><button class="choice" data-result="작업기억 정보를 교체하는 기능." data-correct="false">갱신</button></div><p class="feedback" aria-live="polite">선택하면 해설이 표시됩니다.</p></div></div><p><strong>보속 오류(perseverative error)</strong> : WCST에서 규칙이 바뀌었는데도 기존 규칙을 계속 적용하는 오류. <strong>저전두엽성(hypofrontality)</strong> : n-back 과제에서 배외측 전전두엽 활성이 낮게 나타날 수 있다는 연구 결과를 소개했다.</p>
+</div></article><article class="concept" id="c115" data-stars="2" data-week="13"><header class="concepthead"><div><span class="num">115</span><h4>조현병의 생리적 요소 — 유전과 뇌 변화</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c115" aria-label="조현병의 생리적 요소 — 유전과 뇌 변화 학습 완료"> 완료</label></header><div class="content"><p>강의의 친족별 위험도 그림은 일반 집단 약 1%, 이란성 쌍둥이 약 17%, 일란성 쌍둥이 약 48%, 부모 모두 조현병인 경우 자녀 약 46% 등 유전적 관련성이 높을수록 위험이 높아지는 경향을 보여주었다(막대 길이에서 읽은 근삿값). 동일한 유전자를 가진 일란성 쌍둥이도 위험이 100%가 아니라는 점이 중요하다. 청소년 조현병 환자의 뇌 영상 비교에서는 조직의 변화가 소개되었다. (50:00~52:20)</p>
+</div></article><article class="concept" id="c116" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">116</span><h4>도파민 가설의 변화</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c116" aria-label="도파민 가설의 변화 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>단계</th>
+  <th>핵심</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>초기 가설</td>
+  <td>도파민 작용의 과활성에 초점, D2 수용체 차단 능력과 약물의 효과 관련성</td>
+</tr>
+<tr>
+  <td>경로별 가설</td>
+  <td>중변연계 과활성 → 정적 증상, 중피질 경로 저활성 → 부적·인지적 증상</td>
+</tr>
+<tr>
+  <td>시냅스 전 기능 중심</td>
+  <td>선조체의 시냅스 전 도파민 합성·방출 능력 증가, 여러 위험 요인의 수렴</td>
+</tr>
+</tbody>
+</table>
+<p><strong>이상 현출성(aberrant salience)</strong> : 자극에 중요하다는 표지를 붙이는 도파민 체계가 과활성화되면 평범한 자극에 비정상적인 중요성이 부여될 수 있다는 가설. 이는 망상·환각 등의 정신증 증상을 설명하는 데 사용된다. (53:00)</p>
+<div class="viz"><div class="chain"><span>도파민 조절 이상</span><span class="arr">→</span><span>사소한 자극에 과도한 중요성 부여</span><span class="arr">→</span><span>비정상적 의미 부여·정신증 가능성</span></div></div></div></article><article class="concept" id="c117" data-stars="3" data-week="13"><header class="concepthead"><div><span class="num">117</span><h4>정신병(psychosis)과 조현병의 차이</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c117" aria-label="정신병(psychosis)과 조현병의 차이 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>정신병(psychosis, 정신증)</th>
+  <th>조현병(schizophrenia)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>현실 검증력 손상과 관련된 상태·증상군</td>
+  <td>특정 진단명</td>
+</tr>
+<tr>
+  <td>기분장애, 약물·물질, 신체질환 등에서도 나타날 수 있음</td>
+  <td>정신증 외에도 부적·인지적 증상 등이 나타날 수 있음</td>
+</tr>
+</tbody>
+</table>
+<p><strong>정신증이 있다고 해서 반드시 조현병인 것은 아니다.</strong> 취약성-스트레스 모델은 유전적·생물학적 취약성과 환경 스트레스의 상호작용을 강조한다. 가족 환경의 갈등과 의사소통 문제도 연구되지만 가족 형태 자체를 원인으로 단정하지 않는다. 엘린 색스 사례는 치료와 대처 기술을 통해 삶의 기능과 성취를 유지할 수 있다는 가능성을 보여 준다. (56:00~01:00:40)</p>
+</div></article></section><section class="week" id="w14" data-week="14"><header class="weekhead"><span>WEEK 14</span><h2>14주차 — 제14장 정신장애</h2></header><h3 class="lesson" id="w14l1">1차시 · 신규 추가</h3><article class="concept" id="c118" data-stars="2" data-week="14"><header class="concepthead"><div><span class="num">118</span><h4>아동기와 청소년기의 장애</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c118" aria-label="아동기와 청소년기의 장애 학습 완료"> 완료</label></header><div class="content"><p>아동기·청소년기에 시작하는 장애의 대표 사례는 자폐 스펙트럼 장애, ADHD, 품행장애이다. 강의는 추가로 다음 신경발달장애의 특징을 비교했다. (00:00~03:20)</p>
+<table>
+<thead>
+<tr>
+  <th>유형</th>
+  <th>핵심 특징</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>지적장애</td>
+  <td>지적 기능 및 적응 기능의 결함</td>
+</tr>
+<tr>
+  <td>의사소통장애</td>
+  <td>언어 습득·말·의사소통 및 사회적 규칙의 어려움</td>
+</tr>
+<tr>
+  <td>자폐 스펙트럼 장애</td>
+  <td>사회적 의사소통·상호작용의 어려움, 제한적·반복적 행동</td>
+</tr>
+<tr>
+  <td>ADHD</td>
+  <td>부주의, 과잉행동, 충동성이 기능 저하로 이어짐</td>
+</tr>
+<tr>
+  <td>특정학습장애</td>
+  <td>읽기·수학·쓰기 등 특정 학업 기술의 어려움</td>
+</tr>
+<tr>
+  <td>운동장애</td>
+  <td>운동·음성 틱, 운동 기술 발달·조정의 어려움</td>
+</tr>
+</tbody>
+</table>
+<p>특정학습장애는 전반적인 지적 기능의 저하와 동일하지 않다.</p>
+</div></article><article class="concept" id="c119" data-stars="3" data-week="14"><header class="concepthead"><div><span class="num">119</span><h4>자폐 스펙트럼 장애(ASD)</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c119" aria-label="자폐 스펙트럼 장애(ASD) 학습 완료"> 완료</label></header><div class="content"><p>스펙트럼은 한 가지 형태가 아니라 다양한 양상과 정도가 존재한다는 의미이다. 핵심은 지속적인 사회적 의사소통·상호작용의 어려움과 제한적·반복적 행동 및 관심이다. 익숙한 일과·물건 배치의 변화가 어려울 수 있다.</p>
+<p>DSM-5는 이전에 구분했던 자폐증, 아스퍼거 장애, 아동기 붕괴성 장애, 달리 명시되지 않은 전반적 발달장애를 ASD에 포함한다. 아동기 붕괴성 장애는 발달하던 기능이 이후 퇴행하는 과거의 진단 범주이다.</p>
+<p><strong>시선 추적 연구:</strong> 강의 사례에서 일반적으로 발달하는 두 살 아동과 ASD가 있는 아동의 사람·사물에 대한 주시 위치 차이를 비교했다. 시선 패턴만으로 개인을 진단할 수 없다. 템플 그랜딘 사례는 특정 영역에서 뛰어난 재능을 보일 수 있고 적절한 행동 개입이 기능 향상에 도움을 줄 수 있음을 설명한다. (05:20~11:20)</p>
+</div></article><article class="concept" id="c120" data-stars="3" data-week="14"><header class="concepthead"><div><span class="num">120</span><h4>ADHD — 주의력결핍 과잉행동장애</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c120" aria-label="ADHD — 주의력결핍 과잉행동장애 학습 완료"> 완료</label></header><div class="content"><p><strong>ADHD(attention-deficit/hyperactivity disorder)</strong> : 부주의·과잉행동·충동성으로 사회적 또는 학업적 기능에 상당한 어려움이 나타나는 장애. 강의 표에서는 12세 이전에 시작한다고 제시했다. 일시적인 집중력 저하와는 구분한다.</p>
+<div class="viz"><div class="mini-grid"><div><b>부주의</b><p>주의 유지의 어려움</p></div><div><b>과잉행동</b><p>활동 수준 조절의 어려움</p></div><div><b>충동성</b><p>반응을 기다리거나 억제하는 어려움</p></div></div></div><p>강의 PPT는 전두피질하 연결망의 구조적·기능적 결함 가능성 및 약물치료 효과, 남아 약 10%·여아 약 4% 진단 수치를 소개했다. 수치는 당시 자료의 연구 결과이지 현재 유병률이나 개인의 진단 기준이 아니다. (12:40)</p>
+</div></article><article class="concept" id="c121" data-stars="3" data-week="14"><header class="concepthead"><div><span class="num">121</span><h4>품행장애(conduct disorder)</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c121" aria-label="품행장애(conduct disorder) 학습 완료"> 완료</label></header><div class="content"><p>타인·동물에 대한 공격, 기물 파손, 거짓말·도둑질, 심각한 규정 위반과 같은 행동 패턴이 특징이다. 뇌 구조·기능과 환경의 상호작용이 관련될 수 있다고 설명했다.</p>
+<p><strong>교수님 강조:</strong> 강의 PPT는 15개 증상 중 3개 이상을 제시했다. 증상 조합이 다양하므로 같은 진단명을 가진 사람이라도 증상 양상이 다를 수 있다. 15개 중 정확히 3개를 고르는 경우는 455개, 3개 이상은 32,647개로 구별한다(조합의 개수이지 독립된 진단 유형의 수는 아님). 진단에는 추가 조건이 필요하다. (16:00)</p>
+</div></article><article class="concept" id="c122" data-stars="3" data-week="14"><header class="concepthead"><div><span class="num">122</span><h4>성격장애의 정의와 세 가지 군집</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c122" aria-label="성격장애의 정의와 세 가지 군집 학습 완료"> 완료</label></header><div class="content"><p><strong>성격장애(personality disorder)</strong> : 문화적 기대 수준에서 벗어난 사고, 감정, 타인과의 관계 형성, 충동 통제의 양상이 기능장애 또는 디스트레스를 초래하는 상태. 성격 특성이 조금 있다고 성격장애인 것은 아니다. (19:20~22:00)</p>
+<table>
+<thead>
+<tr>
+  <th>군집</th>
+  <th>대표 특징</th>
+  <th>유형 수</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>A군</td>
+  <td>이상하고 독특한</td>
+  <td>3</td>
+</tr>
+<tr>
+  <td>B군</td>
+  <td>연극적·감정적·변덕스러운</td>
+  <td>4</td>
+</tr>
+<tr>
+  <td>C군</td>
+  <td>불안하고 두려워하거나 억제된</td>
+  <td>3</td>
+</tr>
+</tbody>
+</table>
+<div class="viz"><div class="mini-grid"><div><b>A · 3가지</b><p>편집성 / 조현성 / 조현형</p></div><div><b>B · 4가지</b><p>반사회성 / 경계성 / 연극성 / 자기애성</p></div><div><b>C · 3가지</b><p>회피성 / 의존성 / 강박성</p></div></div></div></div></article><article class="concept" id="c123" data-stars="3" data-week="14"><header class="concepthead"><div><span class="num">123</span><h4>성격장애 10가지 — 반드시 구분</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c123" aria-label="성격장애 10가지 — 반드시 구분 학습 완료"> 완료</label></header><div class="content"><table>
+<thead>
+<tr>
+  <th>군집</th>
+  <th>유형</th>
+  <th>핵심 특징</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>A</td>
+  <td>편집성</td>
+  <td>불신, 의심</td>
+</tr>
+<tr>
+  <td>A</td>
+  <td>조현성</td>
+  <td>사회적 관계에서의 거리감, 제한된 정서 표현</td>
+</tr>
+<tr>
+  <td>A</td>
+  <td>조현형</td>
+  <td>특이한 사고·외관·행동, 사회적 관계에서 심한 불편함</td>
+</tr>
+<tr>
+  <td>B</td>
+  <td>반사회성</td>
+  <td>타인의 권리 무시·침해</td>
+</tr>
+<tr>
+  <td>B</td>
+  <td>경계성</td>
+  <td>기분·대인관계·자기 이미지 불안정, 충동성</td>
+</tr>
+<tr>
+  <td>B</td>
+  <td>연극성</td>
+  <td>과도한 정서 표현, 관심 추구</td>
+</tr>
+<tr>
+  <td>B</td>
+  <td>자기애성</td>
+  <td>과대성, 찬사 욕구, 공감 부족</td>
+</tr>
+<tr>
+  <td>C</td>
+  <td>회피성</td>
+  <td>사회적 억제, 부적절감, 비판에 민감</td>
+</tr>
+<tr>
+  <td>C</td>
+  <td>의존성</td>
+  <td>복종적·매달리는 행동, 과도한 돌봄 욕구</td>
+</tr>
+<tr>
+  <td>C</td>
+  <td>강박성</td>
+  <td>완벽주의, 질서·통제에 몰두</td>
+</tr>
+</tbody>
+</table>
+<p><strong>반드시 구분:</strong> 조현성·조현형 성격장애는 조현병이 아니다. 강박성 성격장애는 강박장애(OCD)와 다르다. 경계성 성격장애는 B군에 속하며 해리성 정체성 장애와 다르다. 교수님이 각각의 명칭과 분류를 반복해서 확인했다. (22:00~28:40, 37:00)</p>
+</div></article><article class="concept" id="c124" data-stars="3" data-week="14"><header class="concepthead"><div><span class="num">124</span><h4>반사회성 성격장애(APD)</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c124" aria-label="반사회성 성격장애(APD) 학습 완료"> 완료</label></header><div class="content"><p>아동기 또는 초기 청소년기부터 성인기까지 타인의 권리를 무시하거나 침해하는 지속적인 패턴이 특징이다. 강의는 15세 이전 품행장애의 역사와 성인기 기준 일부를 제시했다. 부정적 정서 관련 자극에 대한 편도체·해마 활동 감소 연구도 소개했다.</p>
+<p>사이코패스·소시오패스와 연관된 특성(후회·죄책감의 부족 등)을 설명했으나 두 용어가 반사회성 성격장애와 완전히 동일한 진단명이라는 뜻은 아니다. 외모나 매력, 단편적 행동만으로 판단할 수 없다. (28:40~32:00)</p>
+</div></article><article class="concept" id="c125" data-stars="3" data-week="14"><header class="concepthead"><div><span class="num">125</span><h4>해리성 장애 — 기억·정체성·의식의 단절</h4><span class="stars" title="중요도 3">★★★</span></div><label class="check"><input type="checkbox" data-check="c125" aria-label="해리성 장애 — 기억·정체성·의식의 단절 학습 완료"> 완료</label></header><div class="content"><p><strong>해리성 장애(dissociative disorders)</strong> : 자기감(sense of self), 정체성, 기억, 의식적 자각에 혼란 또는 단절이 나타나는 장애.</p>
+<table>
+<thead>
+<tr>
+  <th>유형</th>
+  <th>핵심 특징</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>해리성 기억상실</td>
+  <td>개인적 사실에 관한 기억의 단절</td>
+</tr>
+<tr>
+  <td>해리성 둔주</td>
+  <td>드물고 극단적인 기억상실 형태, 다른 장소로 이동하거나 새로운 정체성을 취할 수 있음</td>
+</tr>
+<tr>
+  <td>해리성 정체성 장애(DID)</td>
+  <td>한 개인에게 두 가지 이상의 구별되는 정체성이 나타남</td>
+</tr>
+</tbody>
+</table>
+<p><strong>교수님 반복 정정:</strong> 다중 성격장애(MPD)는 해리성 정체성 장애의 옛 명칭이며 성격장애가 아니다. 강의의 정체성별 필체 사례는 설명용이며 필체만으로 진단할 수 없다. (33:20~36:00)</p>
+</div></article><article class="concept" id="c126" data-stars="2" data-week="14"><header class="concepthead"><div><span class="num">126</span><h4>자기위해 행동 — 자살 행동과 비자살 자기위해 행동</h4><span class="stars" title="중요도 2">★★</span></div><label class="check"><input type="checkbox" data-check="c126" aria-label="자기위해 행동 — 자살 행동과 비자살 자기위해 행동 학습 완료"> 완료</label></header><div class="content"><p>강의는 자기위해 행동을 별도의 연구가 필요한 영역으로 소개했다. 자살 행동과 비자살 자기위해 행동(NSSI)의 구분 기준은 죽으려는 의도의 유무이다. NSSI는 죽으려는 의도 없이 자신의 신체에 직접적·의도적으로 해를 가하는 행동이다. 강의는 청소년기의 증가 양상과 부정적 사건에 대한 강한 정서적 반응을 설명했다. 당시 자료의 통계는 현재의 한국 또는 미국 통계로 일반화하지 않는다. (37:20~39:40)</p>
+</div></article><h3 class="lesson" id="w14l2">강의 종료</h3><div class="note"><p>14주차 1차시 마지막에 교수님이 제14장까지 수업하며 제15장 치료는 시간상 다루지 않는다고 공지했다. 이번 학습 자료는 여기서 끝난다.</p>
+</div></section><section class="review" id="review"><h2>★★★ 최우선 복습 체크리스트</h2><p id="review-progress" class="progress-info"></p><label><input type="checkbox" data-check="c1"><a href="#c1" data-jump="c1">7주차 · 발달심리학의 정의</a></label><label><input type="checkbox" data-check="c4"><a href="#c4" data-jump="c4">7주차 · 영아기의 지각 발달 — 습관화</a></label><label><input type="checkbox" data-check="c6"><a href="#c6" data-jump="c6">7주차 · 피아제의 인지 발달 이론</a></label><label><input type="checkbox" data-check="c7"><a href="#c7" data-jump="c7">7주차 · 도식, 동화, 조절</a></label><label><input type="checkbox" data-check="c8"><a href="#c8" data-jump="c8">7주차 · 대상 영속성</a></label><label><input type="checkbox" data-check="c9"><a href="#c9" data-jump="c9">7주차 · 보존의 법칙</a></label><label><input type="checkbox" data-check="c10"><a href="#c10" data-jump="c10">7주차 · 자아중심성과 마음이론</a></label><label><input type="checkbox" data-check="c12"><a href="#c12" data-jump="c12">8주차 · 비고츠키의 인지 발달 이론</a></label><label><input type="checkbox" data-check="c14"><a href="#c14" data-jump="c14">8주차 · 애착 형성 — 존 보울비</a></label><label><input type="checkbox" data-check="c15"><a href="#c15" data-jump="c15">8주차 · 해리 할로우의 원숭이 실험</a></label><label><input type="checkbox" data-check="c16"><a href="#c16" data-jump="c16">8주차 · 애착의 네 가지 유형</a></label><label><input type="checkbox" data-check="c17"><a href="#c17" data-jump="c17">8주차 · 애착 형성에 영향을 미치는 요인</a></label><label><input type="checkbox" data-check="c18"><a href="#c18" data-jump="c18">8주차 · 내적 작동 모델</a></label><label><input type="checkbox" data-check="c21"><a href="#c21" data-jump="c21">9주차 · 피아제의 도덕 발달 이론</a></label><label><input type="checkbox" data-check="c22"><a href="#c22" data-jump="c22">9주차 · 콜버그의 도덕 발달 이론</a></label><label><input type="checkbox" data-check="c26"><a href="#c26" data-jump="c26">9주차 · 청소년의 의사결정과 또래의 영향</a></label><label><input type="checkbox" data-check="c32"><a href="#c32" data-jump="c32">9주차 · 결혼과 행복의 관계</a></label><label><input type="checkbox" data-check="c36"><a href="#c36" data-jump="c36">9주차 · 신뢰도와 타당도</a></label><label><input type="checkbox" data-check="c39"><a href="#c39" data-jump="c39">9주차 · 특성적 접근 — 고든 올포트</a></label><label><input type="checkbox" data-check="c41"><a href="#c41" data-jump="c41">9주차 · 빅 파이브와 요인분석</a></label><label><input type="checkbox" data-check="c42"><a href="#c42" data-jump="c42">10주차 · 빅 파이브의 세부 특성과 안정성</a></label><label><input type="checkbox" data-check="c45"><a href="#c45" data-jump="c45">10주차 · 아이젱크의 각성 이론</a></label><label><input type="checkbox" data-check="c46"><a href="#c46" data-jump="c46">10주차 · 제프리 그레이 — BAS와 BIS</a></label><label><input type="checkbox" data-check="c47"><a href="#c47" data-jump="c47">10주차 · 정신역동적 접근 — 프로이트</a></label><label><input type="checkbox" data-check="c48"><a href="#c48" data-jump="c48">10주차 · 마음의 구조 — 원초아·자아·초자아</a></label><label><input type="checkbox" data-check="c49"><a href="#c49" data-jump="c49">10주차 · 방어 기제 8가지</a></label><label><input type="checkbox" data-check="c50"><a href="#c50" data-jump="c50">10주차 · 프로이트의 심리성적 발달 단계</a></label><label><input type="checkbox" data-check="c53"><a href="#c53" data-jump="c53">10주차 · 충일감(몰입, Flow)</a></label><label><input type="checkbox" data-check="c54"><a href="#c54" data-jump="c54">10주차 · 실존주의적 접근</a></label><label><input type="checkbox" data-check="c55"><a href="#c55" data-jump="c55">10주차 · 사회인지적 접근</a></label><label><input type="checkbox" data-check="c56"><a href="#c56" data-jump="c56">10주차 · 인간-상황 논쟁</a></label><label><input type="checkbox" data-check="c58"><a href="#c58" data-jump="c58">10주차 · 개인적 목표와 기대 — 통제 소재</a></label><label><input type="checkbox" data-check="c60"><a href="#c60" data-jump="c60">10주차 · 자기개념과 자기확증</a></label><label><input type="checkbox" data-check="c61"><a href="#c61" data-jump="c61">10주차 · 자존감</a></label><label><input type="checkbox" data-check="c65"><a href="#c65" data-jump="c65">11주차 · 사회성의 진화론적 관점</a></label><label><input type="checkbox" data-check="c66"><a href="#c66" data-jump="c66">11주차 · 공격 행동</a></label><label><input type="checkbox" data-check="c70"><a href="#c70" data-jump="c70">11주차 · 협동</a></label><label><input type="checkbox" data-check="c71"><a href="#c71" data-jump="c71">11주차 · 죄수의 딜레마</a></label><label><input type="checkbox" data-check="c72"><a href="#c72" data-jump="c72">11주차 · 집단과 편견</a></label><label><input type="checkbox" data-check="c73"><a href="#c73" data-jump="c73">11주차 · 집단 의사결정의 세 가지 문제</a></label><label><input type="checkbox" data-check="c74"><a href="#c74" data-jump="c74">11주차 · 집단 속에서 나타나는 문제 행동</a></label><label><input type="checkbox" data-check="c75"><a href="#c75" data-jump="c75">11주차 · 이타 행동</a></label><label><input type="checkbox" data-check="c77"><a href="#c77" data-jump="c77">11주차 · 대인 매력을 결정하는 세 가지 요인</a></label><label><input type="checkbox" data-check="c78"><a href="#c78" data-jump="c78">11주차 · 열정적 사랑과 동반자적 사랑</a></label><label><input type="checkbox" data-check="c80"><a href="#c80" data-jump="c80">11주차 · 고정관념화</a></label><label><input type="checkbox" data-check="c82"><a href="#c82" data-jump="c82">11주차 · 범주 내 변산성의 과소평가</a></label><label><input type="checkbox" data-check="c83"><a href="#c83" data-jump="c83">11주차 · 고정관념의 자가 지속</a></label><label><input type="checkbox" data-check="c84"><a href="#c84" data-jump="c84">11주차 · 고정관념의 무의식화와 자동화</a></label><label><input type="checkbox" data-check="c86"><a href="#c86" data-jump="c86">12주차 · 귀인 — 성향 귀인과 상황 귀인</a></label><label><input type="checkbox" data-check="c87"><a href="#c87" data-jump="c87">12주차 · 대응 추리 편향</a></label><label><input type="checkbox" data-check="c88"><a href="#c88" data-jump="c88">12주차 · 행위자-관찰자 효과와 자기봉사 편향</a></label><label><input type="checkbox" data-check="c89"><a href="#c89" data-jump="c89">12주차 · 대인 영향 — 사회적 영향력의 세 가지 동기</a></label><label><input type="checkbox" data-check="c90"><a href="#c90" data-jump="c90">12주차 · 안락 추구 — 과잉 정당화 효과와 반발심</a></label><label><input type="checkbox" data-check="c91"><a href="#c91" data-jump="c91">12주차 · 인정 추구 — 규범적 영향과 상호성 규범</a></label><label><input type="checkbox" data-check="c92"><a href="#c92" data-jump="c92">12주차 · 동조 — 애쉬의 선분 판단 실험</a></label><label><input type="checkbox" data-check="c93"><a href="#c93" data-jump="c93">12주차 · 복종 — 밀그램의 실험</a></label><label><input type="checkbox" data-check="c94"><a href="#c94" data-jump="c94">12주차 · 정확성 추구 — 정보적 영향, 태도와 신념</a></label><label><input type="checkbox" data-check="c95"><a href="#c95" data-jump="c95">12주차 · 설득 — 체계적 설득과 간편적 설득</a></label><label><input type="checkbox" data-check="c96"><a href="#c96" data-jump="c96">12주차 · 일관성, 인지 부조화, 두 가지 설득 기법</a></label><label><input type="checkbox" data-check="c98"><a href="#c98" data-jump="c98">13주차 · 불안장애 — 순기능과 역기능</a></label><label><input type="checkbox" data-check="c99"><a href="#c99" data-jump="c99">13주차 · 공포증과 준비된 이론</a></label><label><input type="checkbox" data-check="c100"><a href="#c100" data-jump="c100">13주차 · 공황장애와 광장공포증</a></label><label><input type="checkbox" data-check="c102"><a href="#c102" data-jump="c102">13주차 · 강박장애(OCD) — 강박관념과 강박행동</a></label><label><input type="checkbox" data-check="c103"><a href="#c103" data-jump="c103">13주차 · 외상후 스트레스 장애(PTSD)</a></label><label><input type="checkbox" data-check="c104"><a href="#c104" data-jump="c104">13주차 · 우울장애 — 주요우울장애와 지속성 우울장애</a></label><label><input type="checkbox" data-check="c106"><a href="#c106" data-jump="c106">13주차 · 우울장애의 생물학적·사회적 요인과 취약성-스트레스 모델</a></label><label><input type="checkbox" data-check="c107"><a href="#c107" data-jump="c107">13주차 · 벡의 인지적 삼요인 모델</a></label><label><input type="checkbox" data-check="c108"><a href="#c108" data-jump="c108">13주차 · 학습된 무기력</a></label><label><input type="checkbox" data-check="c109"><a href="#c109" data-jump="c109">13주차 · 양극성 장애(bipolar disorder)</a></label><label><input type="checkbox" data-check="c110"><a href="#c110" data-jump="c110">13주차 · 조현병과 정신증</a></label><label><input type="checkbox" data-check="c111"><a href="#c111" data-jump="c111">13주차 · 조현병의 정적·부적·인지적 증상</a></label><label><input type="checkbox" data-check="c112"><a href="#c112" data-jump="c112">13주차 · 망상과 환각</a></label><label><input type="checkbox" data-check="c113"><a href="#c113" data-jump="c113">13주차 · 와해된 언어와 과잉 점화</a></label><label><input type="checkbox" data-check="c114"><a href="#c114" data-jump="c114">13주차 · 실행 기능 — 억제·전환·갱신</a></label><label><input type="checkbox" data-check="c116"><a href="#c116" data-jump="c116">13주차 · 도파민 가설의 변화</a></label><label><input type="checkbox" data-check="c117"><a href="#c117" data-jump="c117">13주차 · 정신병(psychosis)과 조현병의 차이</a></label><label><input type="checkbox" data-check="c119"><a href="#c119" data-jump="c119">14주차 · 자폐 스펙트럼 장애(ASD)</a></label><label><input type="checkbox" data-check="c120"><a href="#c120" data-jump="c120">14주차 · ADHD — 주의력결핍 과잉행동장애</a></label><label><input type="checkbox" data-check="c121"><a href="#c121" data-jump="c121">14주차 · 품행장애(conduct disorder)</a></label><label><input type="checkbox" data-check="c122"><a href="#c122" data-jump="c122">14주차 · 성격장애의 정의와 세 가지 군집</a></label><label><input type="checkbox" data-check="c123"><a href="#c123" data-jump="c123">14주차 · 성격장애 10가지 — 반드시 구분</a></label><label><input type="checkbox" data-check="c124"><a href="#c124" data-jump="c124">14주차 · 반사회성 성격장애(APD)</a></label><label><input type="checkbox" data-check="c125"><a href="#c125" data-jump="c125">14주차 · 해리성 장애 — 기억·정체성·의식의 단절</a></label><p><button id="reset">전체 학습 기록 초기화</button></p></section><section class="foot" id="sources"><h2>자료 범위 및 유의점</h2><table><tr><th>7주차</th><td>W7_1_corrected.txt · W7_2_corrected.ko.srt</td></tr><tr><th>8주차</th><td>W8_2_corrected.txt</td></tr><tr><th>9주차</th><td>W9_1_corrected.txt · W9_2_corrected.txt</td></tr><tr><th>10주차</th><td>W10_1_corrected.txt · W10_2_corrected.txt</td></tr><tr><th>11주차</th><td>W11_1_corrected.txt · W11_2_corrected.txt</td></tr><tr><th>12주차</th><td>W12_1_corrected.txt</td></tr><tr><th>13주차</th><td>W13_1_corrected.txt · W13_2_corrected.txt</td></tr><tr><th>14주차</th><td>W14_1_corrected.txt</td></tr></table><p>8주차 1차시는 중간고사. 12주차 2차시 첨부 없음(정신장애 원인 및 RDoC 상세 내용 누락). 14주차 1차시에서 제14장까지 강의를 종료한다고 공지하였다. 이전 답변의 문장·표·사례는 가능한 범위에서 유지했으나, HTML 구조에 맞게 일부 문단을 합치고 이미지 및 인터랙션을 자체 도식으로 재구성하였다. 강의 내용의 외부 사실 검증은 하지 않았다. 제14장 내용은 시험 대비 학습용이며 개인의 진단·치료 기준으로 사용하지 않는다. 그래프는 별도 수치가 표시된 경우를 제외하고 개념도이다.</p></section></main></div><script>
+const concepts=[...document.querySelectorAll('.concept')], key='psych-final-7-14-v1';let saved={};try{saved=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){};function store(){try{localStorage.setItem(key,JSON.stringify(saved))}catch(e){}}function renderProgress(){document.querySelectorAll('[data-check]').forEach(x=>x.checked=!!saved[x.dataset.check]);concepts.forEach(x=>x.classList.toggle('done',!!saved[x.id]));let done=concepts.filter(x=>saved[x.id]).length;document.querySelector('#progress-fill').style.width=100*done/concepts.length+'%';document.querySelector('#progress-info').textContent=`${done} / ${concepts.length} 개념 완료 · ${Math.round(100*done/concepts.length)}%`;document.querySelectorAll('[data-nav]').forEach(x=>{let list=concepts.filter(c=>c.dataset.week===x.dataset.nav);x.textContent=list.filter(c=>saved[c.id]).length+'/'+list.length});document.querySelector('#review-progress').textContent=concepts.filter(c=>c.dataset.stars==='3'&&saved[c.id]).length+' / '+concepts.filter(c=>c.dataset.stars==='3').length+' 핵심 개념 완료';}
+function filter(){let q=document.querySelector('#search').value.trim().toLowerCase(),mode=document.querySelector('#filter').value,count=0;concepts.forEach(c=>{let ok=(!q||c.textContent.toLowerCase().includes(q))&&(mode==='all'||mode==='top'&&c.dataset.stars==='3'||mode==='important'&&+c.dataset.stars>=2||mode==='todo'&&!saved[c.id]);c.hidden=!ok;if(ok)count++});document.querySelectorAll('.week').forEach(w=>{w.hidden=!w.querySelector('.concept:not([hidden])')&&(q||mode!=='all');w.querySelectorAll('.lesson').forEach(h=>{let next=h.nextElementSibling,has=false;while(next&&!next.classList.contains('lesson')){if(next.classList.contains('concept')&&!next.hidden||next.classList.contains('note')&&mode==='all'&&!q)has=true;next=next.nextElementSibling}h.hidden=!has});w.querySelectorAll('.note').forEach(x=>x.hidden=!!q||mode!=='all')});document.querySelector('#results').textContent=`${count}개 개념 표시 중`;document.querySelector('#empty').hidden=count>0;}
+document.addEventListener('change',e=>{if(e.target.matches('[data-check]')){saved[e.target.dataset.check]=e.target.checked;store();renderProgress();filter()}});document.querySelector('#search').addEventListener('input',filter);document.querySelector('#filter').addEventListener('change',filter);document.querySelector('#reset').addEventListener('click',()=>{if(confirm('학습 완료 기록을 초기화할까요?')){saved={};store();renderProgress();filter()}});document.querySelector('#theme').addEventListener('click',()=>{let dark=document.documentElement.dataset.theme!=='dark';document.documentElement.dataset.theme=dark?'dark':'light';try{localStorage.setItem(key+'-theme',dark?'dark':'light')}catch(e){}});try{document.documentElement.dataset.theme=localStorage.getItem(key+'-theme')||'light'}catch(e){}document.querySelector('#print').addEventListener('click',()=>window.print());document.querySelectorAll('[data-jump]').forEach(a=>a.addEventListener('click',()=>{document.querySelector('#filter').value='all';document.querySelector('#search').value='';filter()}));document.querySelectorAll('.choice').forEach(b=>b.addEventListener('click',()=>{let parent=b.closest('.quiz');parent.querySelectorAll('.choice').forEach(x=>x.classList.remove('selected'));b.classList.add('selected');parent.querySelector('.feedback').textContent=b.dataset.result}));const a=document.querySelector('#ability'),ch=document.querySelector('#challenge');function flowUpdate(){let av=+a.value,cv=+ch.value;document.querySelector('#ability-val').textContent=av;document.querySelector('#challenge-val').textContent=cv;document.querySelector('#flow-dot').setAttribute('cx',55+45.5*av);document.querySelector('#flow-dot').setAttribute('cy',210-19.5*cv);document.querySelector('#flow-result').textContent=cv-av>1?'불안·스트레스 — 난이도가 능력보다 높음':av-cv>1?'지루함 — 능력에 비해 과제가 너무 쉬움':'충일감(몰입)에 좋은 조건 — 능력과 난이도가 비슷함';}a.addEventListener('input',flowUpdate);ch.addEventListener('input',flowUpdate);flowUpdate();document.querySelectorAll('[data-prison]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-prison]').forEach(x=>x.classList.remove('active'));b.classList.add('active');let [a,bv]=b.dataset.prison.split(',').map(Number);document.querySelector('#prison-result').textContent=`A: ${a?a+'년':'석방'} / B: ${bv?bv+'년':'석방'} — `+(a===bv?(a===1?'서로 협동, 전체 손실 최소':'서로 배신, 협동보다 손실 증가'):'배신자가 개인적으로 유리하고 협동자는 큰 손실을 입음')}));let cat=false;document.querySelector('#category-btn').addEventListener('click',()=>{cat=!cat;document.querySelector('#cat-rect').setAttribute('visibility',cat?'visible':'hidden');document.querySelectorAll('.cat-bar').forEach((x,i)=>x.setAttribute('fill',cat?(i<4?'#3074bd':'#be6332'):'#8996a4'));document.querySelector('#category-btn').textContent=cat?'범주 구분 제거':'범주 구분 표시';document.querySelector('#category-result').textContent=cat?'같은 집단의 막대는 더 비슷하게 느껴질 수 있지만 실제 길이는 그대로다.':'각 막대의 크기는 일정하게 차이 난다.'});renderProgress();filter();
+</script></body></html>
